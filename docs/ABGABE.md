@@ -102,7 +102,16 @@ Legal herunterladen: Google Fonts https://fonts.google.com/specimen/Archivo («G
 - Sicherheitsnachweis: Bild läuft links bis an den Bildschirmrand (1–6, klebt beim Scrollen), Text rechts schmal (8–12).
 - Team: Peter gross (1–7), Andreas kleiner (9–12) deutlich tiefer gesetzt.
 - Kontakt: Telefonnummer als typografisches Bild (1–7), Formular schmal rechts (9–12).
-- Feine Haarlinien gliedern statt Boxen; keine Karten, keine Schatten, keine Rundungen.
+- Feine Haarlinien gliedern statt Boxen; keine Karten, keine Schatten.
+
+**Formen (Version 3, weicher):** Runde Enden wie bei Kabeln, Klemmen und Aderendhülsen statt harter Kanten.
+- Leistungen (Graphit), Störung (Gelb) und Bildband liegen als eingerückte Tafeln mit grossem Radius (24–44 px) auf dem Kalkgrund. Der Hero endet unten gerundet, der dunkle Kontaktbereich beginnt oben gerundet.
+- Fotos mit Radius 14–22 px, die Aufdeck-Animation folgt der Rundung.
+- Knöpfe sind Pillen mit einem runden «Kontaktpunkt» rechts (Telefon- oder Brief-Symbol). Beim Hover füllt sich die Pille von links (nur `transform`), das Symbol kippt leicht.
+- Telefon und Menü im Kopf als Pillen mit feiner Kontur; Plus-Zeichen der Fachtexte im Kreis; Adern und Messzeiger mit runden Enden.
+- Formularfelder als weiche Flächen mit Kontur (Radius 14 px) statt nur Unterstrich.
+- Handy-Leiste schwebt als Pille mit Abstand zum Rand.
+- Titel etwas breiter und leichter (Breite 66–70 % statt 62–64 %), dadurch weniger hart.
 
 **Animationen (nur transform/opacity, bei `prefers-reduced-motion` aus, ohne JavaScript ist alles sichtbar):**
 - Hero: Titelzeilen schieben aus einer Maske, Bild zoomt langsam ein; beim Scrollen gleitet der Text schneller weg als das Bild (Parallaxe).
@@ -118,8 +127,8 @@ Legal herunterladen: Google Fonts https://fonts.google.com/specimen/Archivo («G
 **Entfernt, weil KI-typisch:** grosse Zahlen mit kleinem Label als Selbstzweck, nummerierte Schrittliste, gleiches «Einblenden von unten» überall, Floskeln («aus einer Hand», «von … bis …»), Gedankenstrich-Ketten, gelbe Status-Punkte, Grauzeilen unter Überschriften, Meta-Spalte im Intro.
 
 **Wichtigste Handlungen:**
-- Handy: feste Leiste unten «Anrufen» (gelb) + «Anfrage», erscheint nach dem Hero, verschwindet im Kontaktbereich.
-- Desktop: Telefonnummer immer in der Kopfzeile, gelber Punkt als Signal.
+- Handy: schwebende Leiste unten «Anrufen» (gelb) + «Anfrage», erscheint nach dem Hero, verschwindet im Störungs- und Kontaktbereich.
+- Desktop: Telefonnummer immer in der Kopfzeile als Pille.
 - «Sicherheitsnachweis anfragen» wählt im Formular das Anliegen gleich vor.
 
 ---

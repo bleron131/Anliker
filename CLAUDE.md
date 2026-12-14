@@ -41,4 +41,5 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.
 - **Offen (Platzhalter):** Bürozeiten, vertretungsberechtigte Personen, UID/Handelsregister, MWST-Nr., ESTI-Bewilligung, Hosting-Anbieter, E-Mail-Anbieter.
 - **Animationen (V2):** Licht-an-Text im Intro, Stromimpuls in den Adern, gelber Störungs-Block, Stromkreis-Ablauf, Messskala für Kontrollperioden, Bild-Aufdeckung, Hero-Parallaxe, Telefonnummer ziffernweise.
-- **Status:** Demo-Entwurf V2 fertig und getestet (Dezember 2026), Betrieb noch nicht kontaktiert.
+- **Formen (V3):** weicher: eingerückte Tafeln mit grossem Radius, runde Bilder, Pillen-Knöpfe mit rundem Symbol-Punkt, schwebende Handy-Leiste, weiche Formularfelder, Titel breiter (66–70 %).
+- **Status:** Demo-Entwurf V3 fertig und getestet (Dezember 2026), Betrieb noch nicht kontaktiert.
