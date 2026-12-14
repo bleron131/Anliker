@@ -25,6 +25,12 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
   Deployment, Tests, SEO, Formulare). Prüfe damit, ob es einen passenden, gut bewerteten
   Skill gibt, und schlag ihn dem Nutzer vor, statt alles von Grund auf selbst zu bauen.
 
+## Mit jeder Website besser werden (gilt für alle Chats)
+
+- **Vor** jedem neuen Website-Projekt `docs/LERNEN.md` ganz lesen und die Punkte schon in Version 1 umsetzen.
+- **Nach** jedem Projekt und nach jeder Rückmeldung des Nutzers neue Erkenntnisse dort ergänzen: was er bemängelt hat, was gut ankam, was beim Testen oder Veröffentlichen schiefging.
+- Bei einem neuen Kunden-Repo `docs/LERNEN.md` aus dem letzten Projekt mitnehmen und weiterführen.
+
 ## E-Mail an Betriebe
 
 Für Anfragen an Betriebe immer `vorlage-email.md` verwenden und nur wenig anpassen.
