@@ -1,14 +1,10 @@
-# Kunden-Website-Vorlage
+# Elektro Peter Anliker AG – Demo-Entwurf
 
-Vorlage für neue Kunden-Websites. Enthält schon:
+Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website von https://elektro-anliker.ch/.
 
-- **UI/UX Pro Max**: Design-Wissen (Farben, Schriften, Layouts, UX-Regeln)
-- **21st**: fertige Bausteine für Webseiten
+- `site/` – die fertige Website (reines HTML, CSS, JavaScript). Lokal ansehen: `site/index.html` doppelklicken.
+- `docs/ABGABE.md` – Analyse, Vorbilder, Konzept, Bildquellen, Vorher/Nachher, Checkliste.
+- `docs/vorher-nachher.png` – Vergleich alte und neue Startseite.
+- `elektro-anliker-demo.zip` – alle Website-Dateien zum Hochladen.
 
-## Neue Kunden-Website anlegen
-
-1. Oben auf **„Use this template“** → **„Create a new repository“** klicken.
-2. Einen Namen vergeben, z. B. `website-baeckerei-mueller`, und **Private** wählen.
-3. In Claude Code einen neuen Chat mit diesem neuen Projekt starten
-   und als Umgebung **BMWeb** auswählen (sonst funktioniert 21st nicht).
-4. Schreiben, was gebaut werden soll, z. B. „Bau eine Website für eine Bäckerei“.
+Hosting: Inhalt von `site/` hochladen. Netlify nutzt `_headers`, Apache nutzt `.htaccess`.
