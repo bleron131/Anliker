@@ -1,7 +1,7 @@
 # Elektro Peter Anliker AG – Abgabe Demo-Entwurf
 
 Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website. Stand: 14. Dezember 2026.
-Bisherige Website: https://elektro-anliker.ch/ · Neue Dateien: Ordner `site/` bzw. `elektro-anliker-demo.zip`
+Bisherige Website: https://elektro-anliker.ch/ · Neue Dateien: Hauptordner des Repositorys bzw. `elektro-anliker-demo.zip` · Live: https://bleron131.github.io/Anliker/
 
 Betrieb: Elektro Peter Anliker AG · Elektriker / Sicherheitsnachweise · Zürich (Dübendorfstrasse 312, 8051) und Flaach (Steig 2, 8416) · Schweiz
 
@@ -136,7 +136,7 @@ Legal herunterladen: Google Fonts https://fonts.google.com/specimen/Archivo («G
 ## 4. Dateien
 
 ```
-site/
+(Hauptordner)
 ├── index.html
 ├── impressum.html
 ├── datenschutz.html
@@ -146,7 +146,8 @@ site/
 ├── img/ (WebP in mehreren Grössen, favicon.svg)
 ├── _headers        (Netlify)
 ├── .htaccess       (Apache)
-└── robots.txt      (Demo: nicht indexieren)
+├── robots.txt      (Demo: nicht indexieren)
+└── .nojekyll       (GitHub Pages: Dateien unverändert ausliefern)
 ```
 
 **Welche Datei bei welchem Hosting:** Bei **Netlify** (oder Cloudflare Pages) wirkt nur die Datei `_headers`; die `.htaccess` wird ignoriert. Bei klassischem **Apache-Webhosting** (z. B. Hostpoint, Cyon, Infomaniak) wirkt nur die `.htaccess`, `_headers` ist dort bedeutungslos. Beide können gefahrlos zusammen hochgeladen werden; die CSP steht zusätzlich als Meta-Tag in jeder Seite.

@@ -36,7 +36,7 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Was:** Elektroinstallationen (Starkstrom, Telefon, EDV, TV/Multimedia), Unterhalt mit 24-Stunden-Service, periodische Sicherheitsnachweise (SiNa) nach NIV. Familienbetrieb: Peter Anliker (Fachhochschullehrer STFW) und Sohn Andreas Anliker.
 - **Zielgruppe:** Haus- und Wohnungseigentümer, Verwaltungen (SiNa-Aufforderung der Netzbetreiberin), Privat und Gewerbe bei Störungen, Umbau.
 - **Standorte:** Dübendorfstrasse 312, 8051 Zürich und Steig 2, 8416 Flaach. Tel. 044 321 34 62, elektro-anliker@bluewin.ch (alte Seite nennt einmal auch @bluemail.ch und Fax 044 321 34 64 – beim Kunden prüfen).
-- **Seiten:** Einseiter (Hero, Intro, Leistungen, Sicherheitsnachweis, Vater und Sohn, Kontakt) + Impressum + Datenschutz. Code in `site/`, Doku in `docs/ABGABE.md`.
+- **Seiten:** Einseiter (Hero, Intro, Leistungen, Sicherheitsnachweis, Vater und Sohn, Kontakt) + Impressum + Datenschutz. Code im Hauptordner (für GitHub Pages: https://bleron131.github.io/Anliker/), Doku in `docs/ABGABE.md`.
 - **Design:** Stil «präzise, ruhig, geerdet». Leitmotiv Aderfarben (L1 #8A5634, L2 #1C2023, L3 #8E9397, N #2C63B3, PE #F0C419/#2F8A4A). Kalk #F2F2EF, Graphit #1C2023, Stein #5B6166, Signalgelb #F2B42F (vom alten Auftritt). Schrift: Archivo variabel (lokal, OFL), schmale Breite 62 % für Titel. Logo-Vorschlag: Querschnitt eines 5-adrigen Kabels.
 - **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.
 - **Offen (Platzhalter):** Bürozeiten, vertretungsberechtigte Personen, UID/Handelsregister, MWST-Nr., ESTI-Bewilligung, Hosting-Anbieter, E-Mail-Anbieter.
