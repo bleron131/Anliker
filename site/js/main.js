@@ -148,8 +148,36 @@
       });
     }
 
+    /* ---------- Intro: Wörter einzeln einpacken (ohne innerHTML) ---------- */
+    var lichtText = document.querySelector("[data-licht]");
+    var woerter = [];
+    if (lichtText) {
+      var teile = lichtText.textContent.trim().split(/\s+/);
+      while (lichtText.firstChild) lichtText.removeChild(lichtText.firstChild);
+      teile.forEach(function (wort, i) {
+        var span = document.createElement("span");
+        span.className = "wort";
+        span.textContent = wort;
+        lichtText.appendChild(span);
+        if (i < teile.length - 1) lichtText.appendChild(document.createTextNode(" "));
+        woerter.push(span);
+      });
+    }
+
+    /* ---------- Stromkreis: Leitung als eigenes Element ---------- */
+    var kreis = document.querySelector(".stromkreis");
+    var fluss = null;
+    var knoten = [];
+    if (kreis) {
+      fluss = document.createElement("span");
+      fluss.className = "stromkreis__fluss";
+      fluss.setAttribute("aria-hidden", "true");
+      kreis.insertBefore(fluss, kreis.firstChild);
+      knoten = Array.prototype.slice.call(kreis.querySelectorAll("li"));
+    }
+
     /* ---------- Einblenden beim Scrollen ---------- */
-    var ziele = document.querySelectorAll("[data-einblenden], .leistung, .perioden");
+    var ziele = document.querySelectorAll("[data-einblenden], [data-maske], .leistung, .skala-block");
     if (weniger.matches || !("IntersectionObserver" in window)) {
       Array.prototype.forEach.call(ziele, function (el) {
         el.classList.add("ist-sichtbar");
@@ -202,6 +230,68 @@
       });
     })();
 
+    /* ---------- Scroll-gesteuerte Bewegungen (ein gemeinsamer Takt) ---------- */
+    var takte = [];
+    var taktGeplant = false;
+    var taktLauf = function () {
+      taktGeplant = false;
+      var h = window.innerHeight;
+      takte.forEach(function (fn) { fn(h); });
+    };
+    var taktPlanen = function () {
+      if (!taktGeplant) {
+        taktGeplant = true;
+        window.requestAnimationFrame(taktLauf);
+      }
+    };
+    var begrenzen = function (wert) { return Math.max(0, Math.min(1, wert)); };
+
+    if (weniger.matches) {
+      woerter.forEach(function (w) { w.classList.add("an"); });
+      knoten.forEach(function (k) { k.classList.add("ist-an"); });
+    } else {
+      /* Intro: Wörter gehen nacheinander an wie Licht */
+      if (lichtText && woerter.length) {
+        takte.push(function (h) {
+          var r = lichtText.getBoundingClientRect();
+          if (r.bottom < -h || r.top > h * 1.5) return;
+          var p = begrenzen((h * 0.88 - r.top) / (r.height + h * 0.38));
+          var anzahl = Math.round(p * woerter.length);
+          woerter.forEach(function (w, i) { w.classList.toggle("an", i < anzahl); });
+        });
+      }
+
+      /* Stromkreis: Leitung füllt sich, Kontakte schalten ein */
+      if (kreis && fluss) {
+        takte.push(function (h) {
+          var r = kreis.getBoundingClientRect();
+          if (r.bottom < -h || r.top > h * 1.5) return;
+          var p = begrenzen((h * 0.62 - r.top) / r.height);
+          fluss.style.setProperty("--fluss", p.toFixed(3));
+          var erreicht = p * r.height;
+          knoten.forEach(function (k) {
+            k.classList.toggle("ist-an", k.offsetTop + 10 <= erreicht + 2);
+          });
+        });
+      }
+
+      /* Hero: Inhalt gleitet schneller weg als das Bild */
+      var heroInhalt = hero ? hero.querySelector(".hero__inhalt") : null;
+      var heroBildRahmen = hero ? hero.querySelector(".hero__bild") : null;
+      if (heroInhalt && heroBildRahmen) {
+        takte.push(function (h) {
+          var y = window.pageYOffset;
+          if (y > h * 1.2) return;
+          heroInhalt.style.transform = "translate3d(0," + (y * 0.32).toFixed(1) + "px,0)";
+          heroInhalt.style.opacity = (1 - begrenzen(y / (h * 0.75))).toFixed(3);
+          heroBildRahmen.style.transform = "translate3d(0," + (y * 0.18).toFixed(1) + "px,0)";
+        });
+      }
+    }
+    window.addEventListener("scroll", taktPlanen, { passive: true });
+    window.addEventListener("resize", taktPlanen);
+    taktPlanen();
+
     /* ---------- Bildband: leichte Parallaxe (nur transform) ---------- */
     var band = document.querySelector(".bildband");
     if (band && !weniger.matches && "IntersectionObserver" in window) {
@@ -245,12 +335,16 @@
           heroSichtbar = e[0].isIntersecting;
           aktualisieren();
         }, { rootMargin: "0px 0px -40% 0px" }).observe(hero);
-        if (kontakt) {
+        /* Ausblenden, wo die Seite selbst schon einen Anruf-Knopf zeigt */
+        var eigeneKnoepfe = [kontakt, document.querySelector(".stoerung")].filter(Boolean);
+        var sichtbarSet = {};
+        eigeneKnoepfe.forEach(function (bereich, i) {
           new IntersectionObserver(function (e) {
-            kontaktSichtbar = e[0].isIntersecting;
+            sichtbarSet[i] = e[0].isIntersecting;
+            kontaktSichtbar = Object.keys(sichtbarSet).some(function (k) { return sichtbarSet[k]; });
             aktualisieren();
-          }, { rootMargin: "0px 0px -35% 0px" }).observe(kontakt);
-        }
+          }, { rootMargin: "0px 0px -35% 0px" }).observe(bereich);
+        });
       } else {
         leiste.classList.add("ist-sichtbar");
       }

@@ -228,13 +228,6 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   align-items: center;
   gap: 0.5rem;
 }
-.header-telefon::before {
-  content: "";
-  width: 0.5rem;
-  height: 0.5rem;
-  background: var(--gelb);
-  border-radius: 50%;
-}
 
 /* Menü-Knopf (nur mit JavaScript sichtbar) */
 .menu-knopf {
@@ -424,13 +417,6 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   align-items: center;
   gap: 0.5rem;
 }
-.hero__notdienst-label::before {
-  content: "";
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background: var(--gelb);
-}
 .hero__notdienst-nummer {
   font-size: clamp(1.75rem, 6vw, 2.5rem);
   font-weight: 700;
@@ -523,39 +509,9 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 }
 .js [data-einblenden].ist-sichtbar { opacity: 1; transform: none; }
 
-/* ---------- Intro ---------- */
-.intro__meta { margin-bottom: 2rem; }
-.intro__meta p { font-size: 0.9375rem; line-height: 1.45; }
-.intro__meta p:first-child { font-weight: 600; }
-.intro__meta p:last-child { color: var(--stein); }
-
-.intro__aussage {
-  font-size: clamp(1.625rem, 4.4vw, 3.1rem);
-  font-weight: 400;
-  font-stretch: 88%;
-  line-height: 1.13;
-  letter-spacing: -0.008em;
-  max-width: 21em;
-}
-
-.intro__unten {
-  margin-top: clamp(3rem, 7vw, 6rem);
-  display: grid;
-  gap: 2.5rem;
-}
-.intro__bild {
-  width: 72%;
-  justify-self: end;
-}
-.intro__bild img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
-.intro__text { display: grid; gap: 1.25rem; align-content: start; }
-.intro__text p { max-width: 30em; }
-
 /* ---------- Leistungen ---------- */
-.leistungen { border-top: 1px solid var(--linie); }
 
 .leistungen__kopf { margin-bottom: clamp(2.5rem, 6vw, 4rem); }
-.leistungen__kopf .kicker { margin-top: 1.25rem; max-width: 22em; }
 
 .leistung {
   position: relative;
@@ -571,7 +527,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   transform-origin: left center;
 }
 .ader--l1 { background: var(--ader-l1); }
-.ader--l2 { background: var(--ader-l2); }
+.ader--l2 { background: #050606; border-top: 1px solid #5a6166; }
 .ader--l3 { background: var(--ader-l3); }
 .ader--n { background: var(--ader-n); }
 .ader--pe {
@@ -597,13 +553,12 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   grid-row: 1;
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--stein);
+  color: var(--nebel);
   padding-top: 0.4rem;
 }
 .leistung__text {
   grid-column: 1 / -1;
   max-width: 28em;
-  color: var(--graphit);
 }
 .js .leistung__titel,
 .js .leistung__text {
@@ -617,7 +572,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 .leistungen__legende {
   margin-top: 2.5rem;
   font-size: 0.875rem;
-  color: var(--stein);
+  color: var(--nebel);
   max-width: 34em;
 }
 
@@ -641,11 +596,6 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 /* ---------- Sicherheitsnachweis ---------- */
 .sina__bild { margin-inline: calc(var(--rand) * -1); }
 .sina__bild img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-.sina__bild figcaption {
-  padding: 0.75rem var(--rand) 0;
-  font-size: 0.875rem;
-  color: var(--stein);
-}
 
 .sina__text { margin-top: clamp(3rem, 8vw, 5rem); }
 .sina__lead {
@@ -656,80 +606,6 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   max-width: 24em;
 }
 .sina__text .lauftext { margin-top: 1.25rem; }
-
-.ablauf {
-  margin-top: 3rem;
-  counter-reset: schritt;
-}
-.ablauf li {
-  display: grid;
-  grid-template-columns: 2.75rem 1fr;
-  gap: 0.25rem 1rem;
-  padding: 1.25rem 0;
-  border-top: 1px solid var(--linie);
-}
-.ablauf li:last-child { border-bottom: 1px solid var(--linie); }
-.ablauf li::before {
-  counter-increment: schritt;
-  content: counter(schritt);
-  grid-row: span 2;
-  font-size: 2rem;
-  font-weight: 700;
-  font-stretch: 62%;
-  line-height: 1;
-}
-.ablauf h3 {
-  font-size: 1.125rem;
-  font-weight: 650;
-}
-.ablauf p { color: var(--graphit); }
-
-.perioden { margin-top: clamp(4rem, 9vw, 6.5rem); }
-.perioden__titel {
-  font-size: 1.125rem;
-  font-weight: 650;
-  margin-bottom: 1.25rem;
-}
-.perioden__liste {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 2px solid var(--graphit);
-}
-.perioden__liste li {
-  padding-top: 0.75rem;
-  border-left: 1px solid var(--linie);
-  padding-left: 0.6rem;
-}
-.perioden__liste li:first-child { border-left: 0; padding-left: 0; }
-.perioden__zahl {
-  display: block;
-  font-size: clamp(3.5rem, 15vw, 8.5rem);
-  font-weight: 760;
-  font-stretch: 62%;
-  line-height: 0.9;
-  letter-spacing: -0.02em;
-}
-.perioden__einheit {
-  display: block;
-  margin-top: 0.4rem;
-  font-size: 0.875rem;
-  color: var(--stein);
-}
-.perioden__hinweis {
-  margin-top: 1.5rem;
-  font-size: 0.9375rem;
-  color: var(--stein);
-  max-width: 34em;
-}
-.js .perioden__liste li {
-  opacity: 0;
-  transform: translateY(1.25rem);
-  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
-}
-.js .perioden__liste li:nth-child(2) { transition-delay: 0.1s; }
-.js .perioden__liste li:nth-child(3) { transition-delay: 0.2s; }
-.js .perioden__liste li:nth-child(4) { transition-delay: 0.3s; }
-.js .perioden.ist-sichtbar .perioden__liste li { opacity: 1; transform: none; }
 
 .sina__aktion { margin-top: 3rem; }
 
@@ -1072,14 +948,6 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 
   .raster { grid-template-columns: repeat(8, minmax(0, 1fr)); }
 
-  .intro__unten {
-    grid-template-columns: repeat(8, minmax(0, 1fr));
-    column-gap: var(--spalte-gap);
-    align-items: end;
-  }
-  .intro__bild { grid-column: 5 / -1; width: auto; grid-row: 1; }
-  .intro__text { grid-column: 1 / 5; grid-row: 1; }
-
   .leistung {
     grid-template-columns: repeat(8, minmax(0, 1fr));
     column-gap: var(--spalte-gap);
@@ -1122,21 +990,6 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   .hero__inhalt { padding-bottom: 3.5rem; }
   .hero__titel { max-width: none; }
 
-  /* Intro: Meta links schmal, Aussage rechts gross */
-  .intro__meta { grid-column: 1 / 4; margin-bottom: 0; padding-top: 0.6rem; }
-  .intro__aussage { grid-column: 4 / 13; }
-  .intro__unten {
-    grid-column: 1 / 13;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-  }
-  .intro__unten { align-items: start; }
-  .intro__text {
-    grid-column: 4 / 8;
-    grid-template-columns: 1fr;
-    align-self: start;
-  }
-  .intro__bild { grid-column: 9 / 13; margin-top: clamp(4rem, 9vw, 9rem); }
-
   /* Leistungen: Titel klebt links, Liste rechts */
   .leistungen__kopf {
     grid-column: 1 / 5;
@@ -1162,10 +1015,8 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
     position: sticky;
     top: calc(var(--header-h) + 1.5rem);
   }
-  .sina__bild figcaption { padding-left: var(--rand); }
   .sina__bild img { aspect-ratio: 4 / 5; }
   .sina__text { grid-column: 8 / 13; margin-top: 0; }
-  .perioden,
   .mehr { grid-column: 8 / 13; }
 
   /* Team: asymmetrisch versetzt */
@@ -1201,8 +1052,350 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   .rechtstext { grid-column: 6 / 13; }
 }
 
-@media (min-width: 90em) {
-  .intro__aussage { font-size: 3.25rem; }
+
+/* ---------- Druck ---------- */
+@media print {
+  .site-header, .aktionsleiste, .mobilmenu, .formular, .bildband { display: none !important; }
+  .hero { min-height: auto; color: var(--graphit); background: none; }
+  .hero__bild { display: none; }
+  .dunkel { background: none; color: var(--graphit); }
+}
+
+
+/* ======================================================================
+   Version 2: mehr Abwechslung und branchenbezogene Bewegung
+   ====================================================================== */
+
+/* ---------- Masken für Text, der aus einer Kante schiebt ---------- */
+.maske {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+.maske > span { display: block; }
+.js [data-maske] .maske > span {
+  transform: translateY(108%);
+  transition: transform 1s var(--ease-out);
+}
+.js [data-maske] .maske:nth-child(2) > span { transition-delay: 0.1s; }
+.js [data-maske] .maske:nth-child(3) > span { transition-delay: 0.2s; }
+.js [data-maske] .maske:nth-child(4) > span { transition-delay: 0.3s; }
+.js [data-maske].ist-sichtbar .maske > span { transform: none; }
+
+/* ---------- Bilder: Abdeckung zieht sich nach oben weg ---------- */
+.bild-auf {
+  position: relative;
+  overflow: hidden;
+}
+.bild-auf::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--kalk);
+  transform-origin: top center;
+  transform: scaleY(0);
+}
+.js .bild-auf::after {
+  transform: scaleY(1);
+  transition: transform 1.15s var(--ease-in-out);
+}
+.js .bild-auf img {
+  transform: scale(1.14);
+  transition: transform 1.9s var(--ease-out);
+}
+.js .bild-auf.ist-sichtbar::after,
+.js .ist-sichtbar .bild-auf::after { transform: scaleY(0); }
+.js .bild-auf.ist-sichtbar img,
+.js .ist-sichtbar .bild-auf img { transform: none; }
+/* Diese Elemente nur aufdecken, nicht zusätzlich einblenden */
+.js .bild-auf[data-einblenden],
+.js .person[data-einblenden] { opacity: 1; transform: none; }
+.js .person figcaption {
+  opacity: 0;
+  transform: translateY(1rem);
+  transition: opacity 0.8s var(--ease-out) 0.6s, transform 0.8s var(--ease-out) 0.6s;
+}
+.js .person.ist-sichtbar figcaption { opacity: 1; transform: none; }
+
+/* ---------- Intro: Text leuchtet beim Scrollen auf ---------- */
+.intro__aussage {
+  font-size: clamp(2.1rem, 7.4vw, 5.5rem);
+  font-weight: 560;
+  font-stretch: 74%;
+  line-height: 1.02;
+  letter-spacing: -0.012em;
+  max-width: 14.5em;
+}
+.js [data-licht] .wort {
+  opacity: 0.16;
+  transition: opacity 0.45s var(--ease-out);
+}
+.js [data-licht] .wort.an { opacity: 1; }
+
+.intro__bild {
+  margin-top: clamp(3rem, 8vw, 5rem);
+  width: 64%;
+}
+.intro__bild img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.intro__text {
+  margin-top: 2.5rem;
+  display: grid;
+  gap: 1rem;
+  max-width: 30em;
+}
+
+/* ---------- Leistungen auf Graphit ---------- */
+.leistungen.dunkel .titel-gross { color: var(--weiss); }
+.ader { overflow: hidden; transform-origin: left top; }
+.ader__strom {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 16%;
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateX(-100%);
+}
+.ader--pe .ader__strom { background: var(--weiss); }
+@keyframes strom {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(625%); }
+}
+.js .leistung.ist-sichtbar .ader__strom {
+  animation: strom 1.1s var(--ease-in-out) 1.2s 1 both;
+}
+.leistung__titel { transition: transform 0.45s var(--ease-out); }
+@media (hover: hover) {
+  .leistung:hover .ader__strom {
+    animation: strom 0.95s linear infinite;
+  }
+  .js .leistung.ist-sichtbar:hover .ader { transform: scaleY(1.8); }
+  .js .leistung.ist-sichtbar .ader { transition: transform 0.35s var(--ease-out); }
+  .js .leistung.ist-sichtbar:hover .leistung__titel { transform: translateX(0.5rem); }
+}
+
+/* ---------- Störung: Signalgelb wie ein Warnschild ---------- */
+.stoerung {
+  background: var(--gelb);
+  color: var(--graphit);
+  padding-block: clamp(4rem, 11vw, 8.5rem);
+  overflow: hidden;
+}
+.stoerung__titel {
+  font-size: clamp(5.5rem, 33vw, 20rem);
+  font-weight: 820;
+  font-stretch: 62%;
+  line-height: 0.8;
+  letter-spacing: -0.02em;
+}
+.stoerung__text {
+  margin-top: 2.5rem;
+  display: grid;
+  gap: 1.5rem;
+  justify-items: start;
+  font-size: clamp(1.25rem, 2.6vw, 1.625rem);
+  font-stretch: 92%;
+  line-height: 1.3;
+  max-width: 18em;
+}
+.knopf--schwarz {
+  background: var(--graphit);
+  color: var(--weiss);
+}
+.knopf--schwarz:hover { color: var(--gelb); }
+.stoerung :focus-visible { outline-color: var(--graphit); }
+
+/* ---------- Ablauf als Stromkreis ---------- */
+.stromkreis {
+  position: relative;
+  margin-top: 3rem;
+  padding-left: 2.75rem;
+}
+.stromkreis::before,
+.stromkreis__fluss {
+  content: "";
+  position: absolute;
+  left: 0.6rem;
+  top: 0.6rem;
+  bottom: 2.6rem;
+  width: 2px;
+  background: var(--linie);
+}
+.stromkreis__fluss {
+  background: var(--graphit);
+  transform-origin: top center;
+  transform: scaleY(var(--fluss, 0));
+}
+.stromkreis li {
+  position: relative;
+  padding-bottom: 2rem;
+}
+.stromkreis li::before,
+.stromkreis li::after {
+  content: "";
+  position: absolute;
+  left: calc(-2.75rem + 0.6rem + 1px - 0.6rem);
+  top: 0.15rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 50%;
+}
+.stromkreis li::before {
+  border: 2px solid var(--graphit);
+  background: var(--kalk);
+}
+.stromkreis li::after {
+  background: var(--gelb);
+  border: 2px solid var(--graphit);
+  transform: scale(1);
+}
+.js .stromkreis li::after {
+  transform: scale(0);
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.js .stromkreis li.ist-an::after { transform: scale(1); }
+.stromkreis h3 {
+  font-size: 1.25rem;
+  font-weight: 680;
+  font-stretch: 84%;
+  line-height: 1.2;
+}
+.stromkreis p { margin-top: 0.25rem; }
+
+/* ---------- Kontrollperioden als Messskala ---------- */
+.skala-block { margin-top: clamp(4rem, 9vw, 6.5rem); }
+.skala-block__titel {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: 700;
+  font-stretch: 70%;
+  line-height: 1.05;
+}
+.skala {
+  position: relative;
+  height: clamp(7rem, 16vw, 9.5rem);
+  margin-top: 1.5rem;
+}
+.skala__striche {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 2px solid var(--graphit);
+}
+.skala__striche span {
+  width: 1px;
+  height: 0.55rem;
+  background: var(--graphit);
+}
+.skala__striche span:nth-child(5n + 1) { height: 1.25rem; width: 2px; }
+.skala__zeiger {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 7px;
+  background: var(--gelb);
+  transform-origin: left center;
+  transform: scaleX(1);
+}
+.js .skala__zeiger {
+  transform: scaleX(0);
+  transition: transform 2.4s linear;
+}
+.js .skala-block.ist-sichtbar .skala__zeiger { transform: scaleX(1); }
+
+.skala__marken li {
+  position: absolute;
+  bottom: 1.9rem;
+}
+.skala__marken .marke-1 { left: 5%; }
+.skala__marken .marke-5 { left: 25%; }
+.skala__marken .marke-10 { left: 50%; }
+.skala__marken .marke-20 { right: 0; }
+.skala__marken span {
+  --x: -50%;
+  display: block;
+  font-size: 0.875rem;
+  color: var(--stein);
+  white-space: nowrap;
+  text-align: center;
+  transform: translate(var(--x), 0);
+}
+.skala__marken .marke-20 span { --x: 0%; text-align: right; }
+.skala__marken b {
+  display: block;
+  font-size: clamp(2.5rem, 9vw, 5rem);
+  font-weight: 760;
+  font-stretch: 62%;
+  line-height: 0.9;
+  color: var(--graphit);
+}
+.js .skala__marken span {
+  opacity: 0;
+  transform: translate(var(--x), 0.9rem);
+  transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out);
+}
+.js .skala-block.ist-sichtbar .marke-1 span { transition-delay: 0.12s; }
+.js .skala-block.ist-sichtbar .marke-5 span { transition-delay: 0.6s; }
+.js .skala-block.ist-sichtbar .marke-10 span { transition-delay: 1.2s; }
+.js .skala-block.ist-sichtbar .marke-20 span { transition-delay: 2.3s; }
+.js .skala-block.ist-sichtbar .skala__marken span { opacity: 1; transform: translate(var(--x), 0); }
+.skala-block__hinweis {
+  margin-top: 1.5rem;
+  font-size: 0.9375rem;
+  color: var(--stein);
+  max-width: 34em;
+}
+
+/* ---------- Telefonnummer ziffernweise ---------- */
+.telefon-gross .maske {
+  display: inline-block;
+  vertical-align: top;
+}
+.js .telefon-gross[data-einblenden] { opacity: 1; transform: none; }
+.js .telefon-gross .maske > span {
+  transform: translateY(108%);
+  transition: transform 0.9s var(--ease-out);
+}
+.js .telefon-gross .maske:nth-child(2) > span { transition-delay: 0.08s; }
+.js .telefon-gross .maske:nth-child(3) > span { transition-delay: 0.16s; }
+.js .telefon-gross .maske:nth-child(4) > span { transition-delay: 0.24s; }
+.js .telefon-gross.ist-sichtbar .maske > span { transform: none; }
+
+/* ---------- Hero-Parallaxe: Inhalt bewegt sich per JavaScript ---------- */
+.hero__inhalt,
+.hero__bild { will-change: transform; }
+
+/* ---------- Tablet ---------- */
+@media (min-width: 48em) {
+  .intro__bild { grid-column: 1 / 5; width: auto; }
+  .intro__text { grid-column: 5 / 9; align-self: end; margin-top: 0; }
+  .intro__aussage { grid-column: 1 / -1; }
+  .intro__bild,
+  .intro__text { grid-row: 2; }
+  .stoerung__text { margin-top: 3rem; }
+}
+
+/* ---------- Desktop ---------- */
+@media (min-width: 64em) {
+  .intro__aussage { grid-column: 1 / 12; }
+  .intro__bild { grid-column: 2 / 6; margin-top: 7rem; }
+  .intro__text { grid-column: 8 / 12; padding-bottom: 4rem; }
+
+  .stoerung__titel { grid-column: 1 / 9; }
+  .stoerung__text {
+    grid-column: 9 / 13;
+    align-self: end;
+    margin-top: 0;
+    padding-bottom: 1rem;
+  }
+
+  .skala-block { grid-column: 8 / 13; }
 }
 
 /* ---------- Weniger Bewegung ---------- */
@@ -1220,21 +1413,24 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   .js .leistung .ader,
   .js .leistung__titel,
   .js .leistung__text,
-  .js .perioden__liste li,
   .js .hero__zeile > span,
   .js .hero__fuss,
-  .js .hero__bild img {
+  .js .hero__bild img,
+  .js [data-maske] .maske > span,
+  .js .telefon-gross .maske > span,
+  .js .bild-auf img,
+  .js .person figcaption,
+  .js [data-licht] .wort,
+  .js .skala__zeiger,
+  .js .stromkreis li::after {
     opacity: 1 !important;
     transform: none !important;
   }
-  .bildband img { transform: none !important; }
+  .js .bild-auf::after { transform: scaleY(0) !important; }
+  .js .skala__marken span { opacity: 1 !important; transform: translate(var(--x), 0) !important; }
+  .ader__strom { display: none; }
+  .stromkreis__fluss { transform: scaleY(1) !important; }
+  .bildband img,
+  .hero__inhalt,
+  .hero__bild { transform: none !important; }
 }
-
-/* ---------- Druck ---------- */
-@media print {
-  .site-header, .aktionsleiste, .mobilmenu, .formular, .bildband { display: none !important; }
-  .hero { min-height: auto; color: var(--graphit); background: none; }
-  .hero__bild { display: none; }
-  .dunkel { background: none; color: var(--graphit); }
-}
-

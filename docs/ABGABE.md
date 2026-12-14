@@ -69,15 +69,15 @@ Betrieb: Elektro Peter Anliker AG · Elektriker / Sicherheitsnachweise · Züric
 
 ## 3. Konzept
 
-**Seitenstruktur (Einseiter + Rechtsseiten):**
-1. Hero – Vollbild, Titel, 24-Stunden-Nummer
-2. Intro – Aussage in einem Satz, zwei kurze Absätze, Detailbild
-3. Leistungen – fünf Zeilen mit Aderfarben-Linie (Starkstrom, Telefon, EDV, TV/Multimedia, Unterhalt/Service)
-4. Bildband – Verteilung, Parallaxe
-5. Sicherheitsnachweis – Ablauf in 4 Schritten, Kontrollperioden 1/5/10/20 Jahre, ausklappbare Rechts- und Erfahrungstexte
-6. Vater und Sohn – zwei Portraits, versetzt
-7. Kontakt – grosse Telefonnummer, E-Mail, zwei Standorte mit «Route planen», Formular
-8. Fuss – Adresse, Impressum, Datenschutz
+**Seitenstruktur (Einseiter + Rechtsseiten), Version 2 mit wechselndem Grund:**
+1. Hero (Foto, dunkel): Titel, 24-Stunden-Nummer
+2. Intro (Kalk): ein grosser Satz, der beim Scrollen Wort für Wort «aufleuchtet»; Bild und Text versetzt
+3. Leistungen (Graphit): fünf Leitungen in Aderfarben, Stromimpuls beim Hover
+4. Störung (Signalgelb, wie ein Warnschild): «Strom weg?» + Anruf-Knopf
+5. Bildband (Foto, Parallaxe)
+6. Sicherheitsnachweis (Kalk): Ablauf als Stromkreis, Kontrollperioden als Messskala, ausklappbare Fachtexte
+7. Vater und Sohn (Kalk): zwei Portraits, versetzt, Bilder werden aufgedeckt
+8. Kontakt (Graphit): Telefonnummer baut sich ziffernweise auf, Standorte, Formular
 + `impressum.html`, `datenschutz.html`
 
 **Farbpalette:**
@@ -104,12 +104,18 @@ Legal herunterladen: Google Fonts https://fonts.google.com/specimen/Archivo («G
 - Kontakt: Telefonnummer als typografisches Bild (1–7), Formular schmal rechts (9–12).
 - Feine Haarlinien gliedern statt Boxen; keine Karten, keine Schatten, keine Rundungen.
 
-**Animationen (nur transform/opacity, ab `prefers-reduced-motion` aus):**
-- Hero: Titelzeilen schieben sich aus einer Maske, Bild zoomt langsam von 108 % auf 100 % – eine einzige orchestrierte Einstiegsbewegung.
-- Leistungen: jede Aderfarben-Linie «wird verlegt» (scaleX 0 → 1), danach erscheint der Titel – das ist die Signatur der Seite.
-- Kontrollperioden 1/5/10/20 erscheinen gestaffelt.
-- Bildband: leichte Parallaxe (±6 %).
-- Kopfzeile: Hintergrund blendet nach dem Hero ein; Handy-Menü blendet mit gestaffelten Links ein.
+**Animationen (nur transform/opacity, bei `prefers-reduced-motion` aus, ohne JavaScript ist alles sichtbar):**
+- Hero: Titelzeilen schieben aus einer Maske, Bild zoomt langsam ein; beim Scrollen gleitet der Text schneller weg als das Bild (Parallaxe).
+- Intro: «Licht an» – die Wörter des Einleitungssatzes gehen beim Scrollen nacheinander an wie Lampen.
+- Leistungen: jede Ader wird «verlegt» (scaleX), danach läuft einmal ein heller Stromimpuls durch; beim Hover läuft der Impuls dauernd, die Ader wird dicker, der Titel rückt nach.
+- Störung: «Strom weg?» schiebt Zeile für Zeile aus der Kante.
+- Bilder: eine kalkweisse Abdeckung zieht sich nach oben weg, das Foto setzt sich von 114 % auf 100 %.
+- Stromkreis: die Leitung füllt sich mit dem Scrollen, jeder Kontakt schaltet gelb ein, sobald der Strom ihn erreicht.
+- Messskala: gelber Zeiger fährt von 0 bis 20 Jahre, die Marken 1/5/10/20 erscheinen genau, wenn er sie passiert.
+- Kontakt: die Telefonnummer baut sich in vier Ziffergruppen auf.
+- Kopfzeile wird nach dem Hero hell; Handy-Menü mit gestaffelten Links; Handy-Leiste blendet sich über dem Störungs- und Kontaktbereich aus.
+
+**Entfernt, weil KI-typisch:** grosse Zahlen mit kleinem Label als Selbstzweck, nummerierte Schrittliste, gleiches «Einblenden von unten» überall, Floskeln («aus einer Hand», «von … bis …»), Gedankenstrich-Ketten, gelbe Status-Punkte, Grauzeilen unter Überschriften, Meta-Spalte im Intro.
 
 **Wichtigste Handlungen:**
 - Handy: feste Leiste unten «Anrufen» (gelb) + «Anfrage», erscheint nach dem Hero, verschwindet im Kontaktbereich.
@@ -175,7 +181,7 @@ site/
 | Navigation beim Scrollen | ✅ wird nach dem Hero hell und lesbar |
 | Handy-Menü | ✅ öffnet/schliesst, ESC, Fokus bleibt im Menü, Fokus kehrt zurück |
 | Formulare | ✅ Pflichtfelder, E-Mail-Format, Längen, Honeypot, Fehlermeldungen am Feld, Vorwahl «Sicherheitsnachweis» |
-| Animationen | ✅ nur transform/opacity, reduced motion schaltet ab, ohne JS alles sichtbar |
+| Animationen | ✅ 9 verschiedene, nur transform/opacity, reduced motion schaltet ab, ohne JS alles sichtbar |
 | Alle Links | ✅ alle internen Dateien und Anker existieren; externe Links mit `noopener noreferrer` |
 | Keine externen Anfragen | ✅ 0 auf allen 3 Seiten |
 | CSP aktiv | ✅ Meta-Tag + `_headers` + `.htaccess`, 0 Verstösse in der Konsole |
@@ -183,7 +189,7 @@ site/
 | Datenschutz | ✅ (mit markierten Platzhaltern) |
 | Kontrast | ✅ alle Textfarben ≥ 4.5:1 |
 | Alt-Texte | ✅ alle Bilder; Bildband dekorativ mit `alt=""` |
-| Kein KI-Look | ✅ keine Karten, Schatten, Verläufe, Emojis, Badges; eigenes Aderfarben-System |
+| Kein KI-Look | ✅ keine Karten, Schatten, Verläufe, Emojis, Badges; Rhythmus Foto/Kalk/Graphit/Gelb; Stromkreis, Messskala, Aderfarben |
 | Lokal per Doppelklick (file://) | ✅ Schrift, Bilder, JS laden ohne Fehler |
 | Benutzte Skills | ✅ find-skills, ui-ux-pro-max, frontend-design, design:accessibility-review |
 

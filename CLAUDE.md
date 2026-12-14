@@ -40,4 +40,5 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Design:** Stil «präzise, ruhig, geerdet». Leitmotiv Aderfarben (L1 #8A5634, L2 #1C2023, L3 #8E9397, N #2C63B3, PE #F0C419/#2F8A4A). Kalk #F2F2EF, Graphit #1C2023, Stein #5B6166, Signalgelb #F2B42F (vom alten Auftritt). Schrift: Archivo variabel (lokal, OFL), schmale Breite 62 % für Titel. Logo-Vorschlag: Querschnitt eines 5-adrigen Kabels.
 - **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.
 - **Offen (Platzhalter):** Bürozeiten, vertretungsberechtigte Personen, UID/Handelsregister, MWST-Nr., ESTI-Bewilligung, Hosting-Anbieter, E-Mail-Anbieter.
-- **Status:** Demo-Entwurf fertig und getestet (Dezember 2026), Betrieb noch nicht kontaktiert.
+- **Animationen (V2):** Licht-an-Text im Intro, Stromimpuls in den Adern, gelber Störungs-Block, Stromkreis-Ablauf, Messskala für Kontrollperioden, Bild-Aufdeckung, Hero-Parallaxe, Telefonnummer ziffernweise.
+- **Status:** Demo-Entwurf V2 fertig und getestet (Dezember 2026), Betrieb noch nicht kontaktiert.

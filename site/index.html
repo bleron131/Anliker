@@ -8,7 +8,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="noindex, nofollow">
   <title>Elektro Anliker – Elektroinstallationen und Sicherheitsnachweis in Zürich und Flaach</title>
-  <meta name="description" content="Elektro Peter Anliker AG: Starkstrom, Telefon, EDV und Multimedia, Unterhalt mit 24-Stunden-Service und periodische Sicherheitsnachweise (SiNa) nach NIV – in Zürich und Flaach.">
+  <meta name="description" content="Elektro Peter Anliker AG: Starkstrom, Telefon, EDV und Multimedia, Unterhalt mit 24-Stunden-Service und periodische Sicherheitsnachweise (SiNa) nach NIV in Zürich und Flaach.">
   <meta name="theme-color" content="#1c2023">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="img/hero-mobil-960.webp" imagesrcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" imagesizes="100vw" media="(max-width: 47.99em)">
@@ -106,73 +106,79 @@
       </div>
     </section>
 
-    <!-- ============ Intro ============ -->
-    <section class="abschnitt intro" aria-label="Über den Betrieb">
+    <!-- ============ Intro: Text leuchtet beim Scrollen auf ============ -->
+    <section class="abschnitt intro" aria-labelledby="intro-titel">
       <div class="wrap raster">
-        <div class="intro__meta">
-          <p>Elektro Peter Anliker AG</p>
-          <p>Dübendorfstrasse 312, Zürich<br>Steig 2, Flaach</p>
-        </div>
+        <h2 class="sr-only" id="intro-titel">Über den Betrieb</h2>
+        <p class="intro__aussage" data-licht>Wir planen, installieren und prüfen Elektroanlagen in Zürich und im Weinland. Seit 20 Jahren auch mit Sicherheitsnachweis.</p>
 
-        <p class="intro__aussage" data-einblenden>
-          Wir installieren, warten und prüfen elektrische Anlagen – von der Beratung und Planung bis zum Sicherheitsnachweis.
-        </p>
+        <figure class="intro__bild bild-auf" data-einblenden>
+          <img src="img/messgeraet-480.webp" srcset="img/messgeraet-480.webp 480w, img/messgeraet-800.webp 800w" sizes="(min-width: 64em) 30vw, (min-width: 48em) 40vw, 64vw" width="480" height="640" loading="lazy" decoding="async" alt="Zangenmessgerät, Abisolierzange und Kabel auf einem Fliesenboden">
+        </figure>
 
-        <div class="intro__unten">
-          <div class="intro__text" data-einblenden>
-            <p>Wir beraten, projektieren und realisieren Starkstrom- und Schwachstrominstallationen, EDV-Verkabelung und Gebäudesysteme. Dazu gehören Unterhalt und Service – bei Störungen erreichen Sie uns rund um die Uhr.</p>
-            <p>Seit 20 Jahren führen wir ausserdem Sicherheitskontrollen (SiNa) in Gebäuden aller Art durch.</p>
-            <p><a class="textlink" href="#kontakt">Anfrage stellen</a></p>
-          </div>
-          <figure class="intro__bild" data-einblenden>
-            <img src="img/messgeraet-480.webp" srcset="img/messgeraet-480.webp 480w, img/messgeraet-800.webp 800w" sizes="(min-width: 64em) 30vw, (min-width: 48em) 45vw, 72vw" width="480" height="640" loading="lazy" decoding="async" alt="Zangenmessgerät, Abisolierzange und Kabel auf einem Fliesenboden">
-          </figure>
+        <div class="intro__text" data-einblenden>
+          <p>Starkstrom und Schwachstrom, EDV-Verkabelung und Gebäudesysteme: Wir beraten, projektieren und führen aus. Danach bleiben wir für Unterhalt und Service da.</p>
+          <p>Fällt etwas aus, erreichen Sie uns rund um die Uhr.</p>
+          <p><a class="textlink" href="#kontakt">Anfrage stellen</a></p>
         </div>
       </div>
     </section>
 
-    <!-- ============ Leistungen ============ -->
-    <section class="abschnitt leistungen" id="leistungen" aria-labelledby="leistungen-titel">
+    <!-- ============ Leistungen (dunkel) ============ -->
+    <section class="abschnitt leistungen dunkel" id="leistungen" aria-labelledby="leistungen-titel">
       <div class="wrap raster">
         <div class="leistungen__kopf">
           <h2 class="titel-gross" id="leistungen-titel">Leistungen</h2>
-          <p class="kicker">Beratung, Projektierung und Realisierung – aus einer Hand.</p>
         </div>
 
         <ul class="leistungen__liste">
           <li class="leistung">
-            <span class="ader ader--l1" aria-hidden="true"></span>
+            <span class="ader ader--l1" aria-hidden="true"><span class="ader__strom"></span></span>
             <h3 class="leistung__titel">Starkstrom</h3>
-            <p class="leistung__text">Starkstrominstallationen: beraten, projektieren und ausführen.</p>
+            <p class="leistung__text">Installationen für Licht, Steckdosen und Geräte: beraten, projektieren, ausführen.</p>
             <span class="leistung__code" aria-hidden="true">L1</span>
           </li>
           <li class="leistung">
-            <span class="ader ader--l2" aria-hidden="true"></span>
+            <span class="ader ader--l2" aria-hidden="true"><span class="ader__strom"></span></span>
             <h3 class="leistung__titel">Telefon</h3>
             <p class="leistung__text">Telefonanschlüsse und Schwachstrominstallationen.</p>
             <span class="leistung__code" aria-hidden="true">L2</span>
           </li>
           <li class="leistung">
-            <span class="ader ader--l3" aria-hidden="true"></span>
+            <span class="ader ader--l3" aria-hidden="true"><span class="ader__strom"></span></span>
             <h3 class="leistung__titel">EDV</h3>
             <p class="leistung__text">EDV-Verkabelung und Gebäudesysteme.</p>
             <span class="leistung__code" aria-hidden="true">L3</span>
           </li>
           <li class="leistung">
-            <span class="ader ader--n" aria-hidden="true"></span>
+            <span class="ader ader--n" aria-hidden="true"><span class="ader__strom"></span></span>
             <h3 class="leistung__titel">TV und Multimedia</h3>
             <p class="leistung__text">Anschlüsse für Fernsehen und Multimedia.</p>
             <span class="leistung__code" aria-hidden="true">N</span>
           </li>
           <li class="leistung">
-            <span class="ader ader--pe" aria-hidden="true"></span>
+            <span class="ader ader--pe" aria-hidden="true"><span class="ader__strom"></span></span>
             <h3 class="leistung__titel">Unterhalt und Service</h3>
-            <p class="leistung__text">Wartung bestehender Anlagen und 24-Stunden-Service bei Störungen.</p>
+            <p class="leistung__text">Wartung bestehender Anlagen. Bei Störungen 24 Stunden erreichbar.</p>
             <span class="leistung__code" aria-hidden="true">PE</span>
           </li>
         </ul>
 
-        <p class="leistungen__legende">Die Linien folgen den Aderfarben einer Elektroinstallation: L1 braun, L2 schwarz, L3 grau, Neutralleiter blau, Schutzleiter grün-gelb.</p>
+        <p class="leistungen__legende">Die Linien tragen die Aderfarben einer Installation: L1 braun, L2 schwarz, L3 grau, Neutralleiter blau, Schutzleiter grün-gelb.</p>
+      </div>
+    </section>
+
+    <!-- ============ Störung (Signalgelb) ============ -->
+    <section class="stoerung" aria-labelledby="stoerung-titel">
+      <div class="wrap raster">
+        <h2 class="stoerung__titel" id="stoerung-titel" data-maske>
+          <span class="maske"><span>Strom</span></span>
+          <span class="maske"><span>weg?</span></span>
+        </h2>
+        <div class="stoerung__text" data-einblenden>
+          <p>Unser 24-Stunden-Service ist auch nachts erreichbar.</p>
+          <a class="knopf knopf--schwarz" href="tel:+41443213462">044 321 34 62 anrufen</a>
+        </div>
       </div>
     </section>
 
@@ -187,19 +193,18 @@
     <!-- ============ Sicherheitsnachweis ============ -->
     <section class="abschnitt sina" id="sicherheitsnachweis" aria-labelledby="sina-titel">
       <div class="wrap raster">
-        <figure class="sina__bild">
+        <figure class="sina__bild bild-auf" data-einblenden>
           <img src="img/verteiler-640.webp" srcset="img/verteiler-640.webp 640w, img/verteiler-1080.webp 1080w" sizes="(min-width: 64em) 50vw, 100vw" width="640" height="800" loading="lazy" decoding="async" alt="Geöffneter Verteiler mit Leitungsschutzschaltern und blauen Neutralleiter-Klemmen">
-          <figcaption>Periodische Kontrolle nach NIV</figcaption>
         </figure>
 
         <div class="sina__text">
           <h2 class="titel-gross" id="sina-titel">Sicherheits&shy;nachweis</h2>
           <p class="sina__lead">Elektrische Anlagen altern, ohne dass man es sieht. Die periodische Kontrolle zeigt, ob Ihre Installation noch sicher ist.</p>
           <div class="lauftext">
-            <p>Alle elektrischen Gebäudeinstallationen unterliegen einer gesetzlich geregelten Kontrollpflicht nach der Niederspannungs-Installationsverordnung (NIV). Ihre Netzbetreiberin fordert Sie periodisch auf, einen Sicherheitsnachweis (SiNa) zu erbringen. Wir führen die Prüfung in Ihrem Auftrag durch.</p>
+            <p>Die Niederspannungs-Installationsverordnung (NIV) schreibt die Kontrolle vor. Ihre Netzbetreiberin fordert den Sicherheitsnachweis (SiNa) periodisch ein. Wir führen die Prüfung in Ihrem Auftrag durch.</p>
           </div>
 
-          <ol class="ablauf" aria-label="Ablauf der Prüfung">
+          <ol class="stromkreis" aria-label="Ablauf der Prüfung">
             <li>
               <h3>Prüfung vor Ort</h3>
               <p>Wir kontrollieren Ihre bestehende Anlage.</p>
@@ -214,20 +219,46 @@
             </li>
             <li>
               <h3>Sicherheitsnachweis</h3>
-              <p>Ist die Anlage mängelfrei, stellen wir den SiNa aus und senden der Netzbetreiberin eine Kopie.</p>
+              <p>Ist die Anlage mängelfrei, stellen wir den SiNa aus. Die Netzbetreiberin erhält eine Kopie.</p>
             </li>
           </ol>
         </div>
 
-        <div class="perioden">
-          <h3 class="perioden__titel">Kontrollperiode, je nach Gebäude</h3>
-          <ul class="perioden__liste">
-            <li><span class="perioden__zahl">1</span><span class="perioden__einheit">Jahr</span></li>
-            <li><span class="perioden__zahl">5</span><span class="perioden__einheit">Jahre</span></li>
-            <li><span class="perioden__zahl">10</span><span class="perioden__einheit">Jahre</span></li>
-            <li><span class="perioden__zahl">20</span><span class="perioden__einheit">Jahre</span></li>
-          </ul>
-          <p class="perioden__hinweis">Welche Periode gilt, richtet sich nach Zweck und Nutzung der Installation. Die Vorgabe steht im Anhang der NIV.</p>
+        <div class="skala-block">
+          <h3 class="skala-block__titel">Alle 1, 5, 10 oder 20 Jahre</h3>
+          <div class="skala">
+            <div class="skala__striche" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <span class="skala__zeiger" aria-hidden="true"></span>
+            <ul class="skala__marken">
+              <li class="marke-1"><span><b>1</b> Jahr</span></li>
+              <li class="marke-5"><span><b>5</b> Jahre</span></li>
+              <li class="marke-10"><span><b>10</b> Jahre</span></li>
+              <li class="marke-20"><span><b>20</b> Jahre</span></li>
+            </ul>
+          </div>
+          <p class="skala-block__hinweis">Welche Periode gilt, hängt von Zweck und Nutzung der Installation ab. Sie steht im Anhang der NIV.</p>
           <p class="sina__aktion"><a class="knopf" href="#kontakt" data-anliegen="Sicherheitsnachweis">Sicherheitsnachweis anfragen</a></p>
         </div>
 
@@ -244,9 +275,9 @@
           <details>
             <summary>Info aus Erfahrung</summary>
             <div class="mehr__inhalt lauftext">
-              <p>Elektrische Anlagen werden nicht im eigentlichen Sinne gewartet. Sie funktionieren in der Regel unauffällig und zuverlässig über viele Jahre – vorausgesetzt, Planung und Ausführung erfolgten aus sachkundiger Hand.</p>
+              <p>Elektrische Anlagen werden nicht im eigentlichen Sinne gewartet. Sie funktionieren in der Regel unauffällig und zuverlässig über viele Jahre, vorausgesetzt, Planung und Ausführung erfolgten aus sachkundiger Hand.</p>
               <p>Doch auch an elektrischen Installationen nagt der Zahn der Zeit. Die Alterung der Materialien ist nicht ohne Weiteres zu erkennen und wirkt sich nicht zwingend auf den momentanen Betrieb aus. Umso unberechenbarer sind die Folgen mangelhafter Anlagen: Sachschäden an Geräten und Liegenschaften und, weitaus tragischer, Personenschäden.</p>
-              <p>Die Überprüfung liegt immer auch im eigenen Interesse der verantwortlichen Anlagebesitzer und bewahrt sie weitgehend vor unangenehmen Ereignissen und Haftungsansprüchen geschädigter Dritter. Eine periodische Sicherheitsprüfung ist daher Vertrauenssache – für die Sicherheit zu Hause und am Arbeitsplatz.</p>
+              <p>Die Überprüfung liegt immer auch im eigenen Interesse der verantwortlichen Anlagebesitzer. Sie bewahrt weitgehend vor unangenehmen Ereignissen und vor Haftungsansprüchen geschädigter Dritter. Eine periodische Sicherheitsprüfung ist daher Vertrauenssache, zu Hause wie am Arbeitsplatz.</p>
             </div>
           </details>
         </div>
@@ -259,7 +290,9 @@
         <h2 class="titel-gross team__titel" id="team-titel">Vater und Sohn.</h2>
 
         <figure class="person person--peter" data-einblenden>
+          <div class="bild-auf">
           <img src="img/peter-anliker-939.webp" srcset="img/peter-anliker-600.webp 600w, img/peter-anliker-939.webp 939w" sizes="(min-width: 64em) 55vw, 100vw" width="939" height="625" loading="lazy" decoding="async" alt="Portrait von Peter Anliker">
+          </div>
           <figcaption>
             <p class="person__name">Peter Anliker</p>
             <p class="person__rolle">Fachhochschullehrer an der STFW</p>
@@ -270,7 +303,9 @@
         </figure>
 
         <figure class="person person--andreas" data-einblenden>
+          <div class="bild-auf">
           <img src="img/andreas-anliker-820.webp" srcset="img/andreas-anliker-480.webp 480w, img/andreas-anliker-820.webp 820w" sizes="(min-width: 64em) 30vw, (min-width: 48em) 55vw, 78vw" width="820" height="1025" loading="lazy" decoding="async" alt="Portrait von Andreas Anliker bei der Arbeit an einem Anschluss">
+          </div>
           <figcaption>
             <p class="person__name">Andreas Anliker</p>
             <blockquote>
@@ -287,8 +322,8 @@
         <div class="wrap raster">
           <div class="kontakt__links">
             <h2 class="titel-gross kontakt__titel" id="kontakt-titel">Kontakt</h2>
-            <a class="telefon-gross" href="tel:+41443213462"><span class="sr-only">Telefon </span>044 321 34 62</a>
-            <p class="kontakt__notdienst">24-Stunden-Service bei Störungen.</p>
+            <a class="telefon-gross" href="tel:+41443213462" aria-label="Telefon 044 321 34 62" data-einblenden><span class="maske"><span>044</span></span> <span class="maske"><span>321</span></span> <span class="maske"><span>34</span></span> <span class="maske"><span>62</span></span></a>
+            <p class="kontakt__notdienst">Rund um die Uhr, auch bei Störungen.</p>
             <a class="kontakt__mail" href="mailto:elektro-anliker@bluewin.ch">elektro-anliker@bluewin.ch</a>
 
             <div class="standorte">
