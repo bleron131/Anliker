@@ -1604,3 +1604,114 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 @media (min-width: 64em) {
   .sina__bild { margin-left: 0; }
 }
+
+/* =====================================================================
+   Version 4: Schriftzug-Logo, Kartenausschnitte, Öffnungszeiten
+   ===================================================================== */
+.marke__wort {
+  font-size: 0.9375rem;
+  font-weight: 820;
+  font-stretch: 78%;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+@media (min-width: 48em) {
+  .marke__wort { font-size: 1.125rem; font-stretch: 84%; }
+}
+
+/* ---------- Karte: ganzes Bild ist der Link zur Route ---------- */
+.karte {
+  position: relative;
+  display: block;
+  margin-top: 1.25rem;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: var(--rund-bild);
+  color: var(--graphit);
+  text-decoration: none;
+  background: var(--linie-dunkel);
+}
+.karte img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-out);
+}
+.karte__pin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: -0.625rem 0 0 -0.625rem;
+  border: 3px solid var(--graphit);
+  border-radius: 50%;
+  background: var(--gelb);
+}
+.karte__pin::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border: 2px solid var(--graphit);
+  border-radius: 50%;
+  opacity: 0;
+  animation: karte-puls 2.6s var(--ease-out) infinite;
+}
+@keyframes karte-puls {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(3.4); opacity: 0; }
+}
+.karte__aktion {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 0.8rem 0 1.1rem;
+  border-radius: 999px;
+  background: var(--gelb);
+  font-weight: 650;
+  font-size: 0.9375rem;
+  transition: transform 0.35s var(--ease-out);
+}
+.karte__symbol {
+  width: 1.1rem;
+  height: 1.1rem;
+  transition: transform 0.35s var(--ease-out);
+}
+@media (hover: hover) {
+  .karte:hover img { transform: scale(1.05); }
+  .karte:hover .karte__symbol { transform: translate(2px, -2px); }
+}
+.karte:active .karte__aktion { transform: scale(0.97); }
+.karte__quelle {
+  margin-top: 0.75rem;
+  font-size: 0.8125rem;
+  color: var(--nebel);
+}
+.karte__quelle a { color: inherit; }
+
+/* ---------- Öffnungszeiten ---------- */
+.zeiten h3 { margin-bottom: 0.75rem; }
+.zeiten__liste { margin: 0; }
+.zeiten__liste div {
+  display: grid;
+  grid-template-columns: minmax(9.5rem, 1fr) 1.4fr;
+  gap: 0.25rem 1rem;
+  padding-block: 0.65rem;
+  border-top: 1px solid var(--linie-dunkel);
+}
+.zeiten__liste div:last-child { border-bottom: 1px solid var(--linie-dunkel); }
+.zeiten__liste dt { font-weight: 600; }
+.zeiten__liste dd { margin: 0; }
+.zeiten__liste a { color: inherit; text-underline-offset: 0.2em; }
+
+@media (prefers-reduced-motion: reduce) {
+  .karte__pin::before { animation: none; }
+  .karte img { transform: none !important; }
+}
+.zeiten { border-top: 0; padding-top: 0; margin-top: 2.5rem; }

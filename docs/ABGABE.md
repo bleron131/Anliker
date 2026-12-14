@@ -126,6 +126,11 @@ Legal herunterladen: Google Fonts https://fonts.google.com/specimen/Archivo («G
 
 **Entfernt, weil KI-typisch:** grosse Zahlen mit kleinem Label als Selbstzweck, nummerierte Schrittliste, gleiches «Einblenden von unten» überall, Floskeln («aus einer Hand», «von … bis …»), Gedankenstrich-Ketten, gelbe Status-Punkte, Grauzeilen unter Überschriften, Meta-Spalte im Intro.
 
+**Version 4:**
+- Logo: Schriftzug «ELEKTRO PETER ANLIKER AG» in Versalien (Archivo, sehr fett, leicht schmal), ersetzt das Kabel-Zeichen.
+- Karten: pro Standort ein eigener Kartenausschnitt (OpenStreetMap-Daten, in Graustufen umgefärbt, lokal gespeichert). Das ganze Bild ist ein Link zur Route in Google Maps; gelber Standortpunkt mit leisem Puls. Kein eingebetteter Kartendienst, daher keine Datenübermittlung beim Anzeigen. Quelle © OpenStreetMap-Mitwirkende (ODbL) unter der Karte und im Impressum.
+- Öffnungszeiten: Tabelle Montag bis Freitag / Samstag und Sonntag / 24-Stunden-Service. Bürozeiten bleiben Platzhalter, weil weder die alte Website noch Verzeichnisse sie nennen.
+
 **Wichtigste Handlungen:**
 - Handy: schwebende Leiste unten «Anrufen» (gelb) + «Anfrage», erscheint nach dem Hero, verschwindet im Störungs- und Kontaktbereich.
 - Desktop: Telefonnummer immer in der Kopfzeile als Pille.
