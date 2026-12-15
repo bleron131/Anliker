@@ -203,8 +203,158 @@
 
 /* NÄF-metzg: Der Stempel dreht nur, solange er sichtbar ist */
 window.__seite = function (h) {
+  shop(h);
   if (h.ruhig.matches || !("IntersectionObserver" in window)) return;
   h.alle(".stempel svg").forEach(function (s) {
     new IntersectionObserver(function (e) { s.style.animationPlayState = e[0].isIntersecting ? "running" : "paused"; }).observe(s);
   });
 };
+
+/* Online-Shop: Mengen, Auswahl, Richtwert und Prüfung vor dem Senden */
+function shop(h) {
+  var form = document.querySelector("form[data-shop]");
+  if (!form) return;
+  var artikel = h.alle("[data-artikel]", form);
+  var wunsch = document.getElementById("b-wunsch");
+  var feld = document.getElementById("b-liste");
+  var liste = document.querySelector("[data-korb-liste]");
+  var leer = document.querySelector("[data-korb-leer]");
+  var summeZeile = document.querySelector("[data-korb-summe-zeile]");
+  var summe = document.querySelector("[data-korb-summe]");
+  var leiste = document.querySelector("[data-korb-leiste]");
+  var chf = function (x) { return "CHF " + x.toFixed(2); };
+
+  var menge = function (a) {
+    var i = a.querySelector("[data-menge]");
+    var v = parseInt(i.value, 10);
+    return isNaN(v) || v < 0 ? 0 : v;
+  };
+  var setzen = function (a, v) {
+    var i = a.querySelector("[data-menge]");
+    var max = parseInt(i.max, 10) || 9999;
+    i.value = String(Math.max(0, Math.min(max, v)));
+    aktualisieren();
+  };
+
+  var aktualisieren = function () {
+    var zeilen = [];
+    var total = 0;
+    var anzahl = 0;
+    while (liste.firstChild) liste.removeChild(liste.firstChild);
+    artikel.forEach(function (a) {
+      var m = menge(a);
+      a.classList.toggle("ist-gewaehlt", m > 0);
+      if (!m) return;
+      var kg = a.getAttribute("data-einheit") === "kg";
+      var preis = parseFloat(a.getAttribute("data-preis"));
+      var betrag = kg ? preis * m / 1000 : preis * m;
+      var text = (kg ? m + " g " : m + " Stk. ") + a.getAttribute("data-name");
+      total += betrag;
+      anzahl += 1;
+      zeilen.push(text + " (ca. " + chf(betrag) + ")");
+      var li = document.createElement("li");
+      var name = document.createElement("span");
+      name.textContent = text;
+      var wert = document.createElement("span");
+      wert.textContent = chf(betrag);
+      li.appendChild(name);
+      li.appendChild(wert);
+      liste.appendChild(li);
+    });
+    var hatWunsch = wunsch && wunsch.value.trim();
+    if (hatWunsch) {
+      anzahl += 1;
+      zeilen.push("Diverses Fleisch: siehe Fleischwunsch");
+      var li = document.createElement("li");
+      var name = document.createElement("span");
+      name.textContent = "Diverses Fleisch nach Wunsch";
+      var wert = document.createElement("span");
+      wert.textContent = "nach Gewicht";
+      li.appendChild(name);
+      li.appendChild(wert);
+      liste.appendChild(li);
+    }
+    if (zeilen.length) zeilen.push("Richtwert total: ca. " + chf(total));
+    feld.value = zeilen.length ? "\n" + zeilen.join("\n") : "";
+    leer.hidden = anzahl > 0;
+    summeZeile.hidden = total === 0;
+    summe.textContent = chf(total);
+    if (anzahl) document.getElementById("b-liste-fehler").textContent = "";
+    if (leiste) {
+      leiste.classList.toggle("ist-aktiv", anzahl > 0);
+      leiste.querySelector("[data-korb-zahl]").textContent = String(anzahl);
+      leiste.querySelector("[data-korb-wort]").textContent = anzahl === 1 ? "Position" : "Positionen";
+      leiste.querySelector("[data-korb-summe-kurz]").textContent = "ca. " + chf(total);
+    }
+  };
+
+  artikel.forEach(function (a) {
+    var i = a.querySelector("[data-menge]");
+    var schritt = parseInt(i.step, 10) || 1;
+    a.querySelector("[data-plus]").addEventListener("click", function () { setzen(a, menge(a) + schritt); });
+    a.querySelector("[data-minus]").addEventListener("click", function () { setzen(a, menge(a) - schritt); });
+    i.addEventListener("input", aktualisieren);
+    i.addEventListener("change", function () {
+      var v = menge(a);
+      setzen(a, Math.round(v / schritt) * schritt);
+    });
+  });
+  if (wunsch) wunsch.addEventListener("input", aktualisieren);
+
+  /* Abholtag: frühestens morgen */
+  var tag = document.getElementById("b-tag");
+  var ort = document.getElementById("b-ort");
+  var morgen = new Date();
+  morgen.setDate(morgen.getDate() + 1);
+  var zwei = function (n) { return (n < 10 ? "0" : "") + n; };
+  tag.min = morgen.getFullYear() + "-" + zwei(morgen.getMonth() + 1) + "-" + zwei(morgen.getDate());
+
+  var tagText = document.getElementById("b-tag-text");
+  var tage = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+  var tagSetzen = function () {
+    if (!tag.value) { tagText.value = ""; return; }
+    var p = tag.value.split("-");
+    var d = new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10));
+    tagText.value = tage[d.getDay()] + ", " + p[2] + "." + p[1] + "." + p[0];
+  };
+  tag.addEventListener("input", tagSetzen);
+  tag.addEventListener("change", tagSetzen);
+
+  /* Leiste ausblenden, solange der Bestellteil sichtbar ist */
+  var bestellen = document.getElementById("bestellen");
+  if (leiste && bestellen && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (e) { leiste.classList.toggle("ist-versteckt", e[0].isIntersecting); }, { threshold: 0.15 }).observe(bestellen);
+  }
+
+  var tagFehler = function () {
+    if (!tag.value) return "";
+    var p = tag.value.split("-");
+    var d = new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10));
+    if (tag.value < tag.min) return "Bitte frühestens morgen wählen.";
+    if (d.getDay() === 0) return "Am Sonntag ist keine Abholung möglich.";
+    if (d.getDay() === 3 && ort.value.indexOf("Mosnang") === 0) return "In Mosnang ist am Mittwoch geschlossen. Bitte einen anderen Tag oder Wil wählen.";
+    return "";
+  };
+
+  /* Läuft vor der allgemeinen Formularprüfung */
+  form.addEventListener("submit", function (e) {
+    tagSetzen();
+    if (form.querySelector("[data-falle]").value) return;
+    var tf = tagFehler();
+    var leerFehler = feld.value ? "" : "Bitte mindestens ein Produkt wählen.";
+    document.getElementById("b-tag-fehler").textContent = tf;
+    tag.setAttribute("aria-invalid", tf ? "true" : "false");
+    document.getElementById("b-liste-fehler").textContent = leerFehler;
+    if (tf || leerFehler) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      var meldung = form.querySelector("[data-meldung]");
+      meldung.textContent = "Bitte die markierten Angaben prüfen.";
+      meldung.classList.remove("ist-gut");
+      if (tf) tag.focus();
+      else document.getElementById("fleisch").scrollIntoView({ behavior: h.ruhig.matches ? "auto" : "smooth" });
+    }
+  }, true);
+
+  aktualisieren();
+}

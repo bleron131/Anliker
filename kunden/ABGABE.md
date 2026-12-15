@@ -22,18 +22,31 @@ Nach UWG Art. 3 Abs. 1 lit. u ist Werbung an Personen mit diesem Vermerk unlaute
 
 ## Übersicht
 
-| # | Betrieb | Branche | Ort | Alte Website | Vorschau-URL (geplant) | Stil |
+| # | Betrieb | Branche | Ort | Alte Website | Vorschau-URL | Stil |
 |---|---|---|---|---|---|---|
 | 1 | Garage Moscaroli GmbH | Autowerkstatt | Uster ZH | garage-moscaroli.ch | https://garage-moscaroli.netlify.app | robust, technisch, direkt |
 | 2 | Salon Fascino | Coiffeur | Winterthur ZH | coiffeur-fascino.ch | https://coiffeur-fascino.netlify.app | elegant, italienisch, warm |
 | 3 | Physio4you | Physiotherapie | Aarau AG | physio4youaarau.ch | https://physio4you-aarau.netlify.app | ruhig, fliessend, klar |
 | 4 | Näf-metzg AG | Metzgerei | Mosnang SG | naef-metzg.ch | https://naef-metzg.netlify.app | kräftig, ehrlich, ländlich |
 | 5 | Grob Schreinerei AG | Schreinerei | Frauenfeld TG | grob-schreinerei.ch | https://grob-schreinerei.netlify.app | präzise, warm, handwerklich |
-| 6 | Rosen Restaurant Pizzeria | Restaurant | Winterthur ZH | keine | https://rosen-winterthur.netlify.app | warm, familiär, ofenfrisch |
+| 6 | Rosen Restaurant Pizzeria | Restaurant | Winterthur ZH | keine | https://rosen-pizzeria-winterthur.netlify.app | warm, familiär, ofenfrisch |
 | 7 | Gladiator Pinza | Take-away | Biel/Bienne BE | keine | https://gladiator-pinza-biel.netlify.app | römisch, geduldig, knusprig |
 | 8 | Escherwyss Kebab | Take-away | Zürich | keine | https://escherwyss-kebab.netlify.app | schnell, städtisch, ehrlich |
 
-Die Vorschau-URLs sind die geplanten Netlify-Namen. Online sind sie erst, wenn das Hochladen freigegeben ist.
+Alle 8 Seiten sind auf Netlify online. Der Name «rosen-winterthur» war bei Netlify schon vergeben, deshalb heisst Rosen «rosen-pizzeria-winterthur».
+
+### Stand der Mails (15.12.2026)
+
+| Betrieb | Mail | Stand |
+|---|---|---|
+| Garage Moscaroli | Angebot mit Link und Preis | gesendet |
+| Rosen | Angebot mit Link und Preis, ohne Telefonnummer | gesendet |
+| Gladiator Pinza | Angebot mit Link und Preis, ohne Telefonnummer | gesendet |
+| Fascino | nur Anfrage (Stern) | gesendet |
+| Physio4you | nur Anfrage (Stern) | gesendet |
+| Näf-metzg | nur Anfrage (Stern) | zurückgehalten, bis der eingebaute Shop geprüft ist |
+| Escherwyss Kebab | Angebot | nicht gesendet, Entwurf wurde in Outlook gelöscht |
+| Grob Schreinerei | nur Anfrage (Stern) | nicht gesendet, Entwurf wurde in Outlook gelöscht |
 
 ## Design pro Betrieb
 
@@ -57,7 +70,7 @@ Gefunden mit einem eigenen Prüfskript (HTTPS, Viewport, Impressum, Datenschutz,
 - **Garage Moscaroli:** kein HTTPS, kein Handy-Layout (kein Viewport), keine Datenschutzerklärung, sehr alter HTML-Aufbau. Gut und übernommen: alle Texte, Leistungen, Lieferanten, Occasionen-Hinweis, Öffnungszeiten.
 - **Fascino:** veraltetes Layout, Preise schwer zu finden, kein Handy-Layout. Übernommen: Preisliste, Team, Öffnungszeiten.
 - **Physio4you:** altes Seitengerüst mit vielen Unterseiten, schwer lesbar auf dem Handy, Preise versteckt. Übernommen: alle Texte (RZF nach Penzel, Ablauf, Werdegang), Preise, eigene Praxisfotos.
-- **Näf-metzg:** Inhalte werden erst per JavaScript geladen, der Server ist langsam und unzuverlässig, vieles liegt nur in PDFs. Übernommen: alle 4 Standorte mit Zeiten, Catering, Hochzeit und Events, Lehrstellen, Referenzen, PDFs.
+- **Näf-metzg:** Inhalte werden erst per JavaScript geladen, der Server ist langsam und unzuverlässig, vieles liegt nur in PDFs. Übernommen: alle 4 Standorte mit Zeiten, Catering, Hochzeit und Events, Lehrstellen, Referenzen, PDFs. Der Online-Shop (33 Produkte mit Preisen, Abholung Mosnang oder Wil, Empfehlungsmenüs) ist als eigene Seite `shop.html` eingebaut, mit Bestellung per E-Mail. Alle PDFs, Logos und Inserate liegen lokal im Ordner `dokumente/`. Es gibt keinen Link mehr auf die alte Seite oder den alten Shop.
 - **Grob Schreinerei:** altes PHP-Gerüst, kein Handy-Layout, Inhalte auf viele Unterseiten verteilt. Übernommen: alle Gewerke, Chronik ab 1951, Inhaber, Referenzen, Neuigkeiten, Kundenliste. Den alten Hinweis zu den Betriebsferien vom 20.07. bis 02.08.2026 habe ich weggelassen, weil er abgelaufen ist.
 - **Rosen, Gladiator, Escherwyss:** Sie haben keine eigene Website. Die Angaben stammen aus dem Eintrag auf local.ch, ergänzt durch öffentliche Verzeichnisse. Uber Eats und Just Eat liessen sich nicht automatisch lesen, deshalb gibt es keine Speisekarten mit Preisen. Auf den Seiten steht ehrlich, dass Karte und Preise im Restaurant oder am Telefon erhältlich sind.
   - Rosen: local.ch nennt Mo Ruhetag und Di–So 11–23 Uhr. Andere Verzeichnisse nennen abweichende Zeiten (z. B. Mittagspause, Di geschlossen). Vor dem Livegang beim Betrieb prüfen.

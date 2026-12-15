@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Online bestellen – NÄF-metzg Mosnang und Wil</title>
+  <meta name="description" content="Fleisch, hausgemachte Saucen und Teigartikel der NÄF-metzg online zusammenstellen und in Mosnang oder Wil abholen.">
+  <meta name="theme-color" content="#171412">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body class="seite-shop">
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <header class="kopf ist-fest">
+    <div class="kopf__innen">
+      <a class="marke" href="index.html" aria-label="NÄF-metzg, zur Startseite"><span class="marke__name">NÄF<span>-metzg</span></span><span class="marke__zusatz">Gutes aus der Region</span></a>
+      <nav class="shop-nav" aria-label="Sortiment">
+        <ul>
+          <li><a href="#fleisch">Fleisch</a></li>
+          <li><a href="#saucen">Saucen</a></li>
+          <li><a href="#teig">Teigartikel</a></li>
+          <li><a href="#bestellen">Bestellen</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__zurueck" href="index.html">Zur Startseite</a>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="shop-intro" aria-labelledby="shop-h1">
+      <div class="raster">
+        <p class="etikett" data-zeige>Online-Shop · Abholung in Mosnang oder Wil</p>
+        <h1 class="shop-intro__titel" id="shop-h1" data-zeige>Alles für Ihren <em>Genuss.</em></h1>
+        <p class="shop-intro__text gross-text" data-zeige>Stellen Sie Ihr Wunschmenü aus Fleisch, hausgemachten Saucen und Teigartikeln zusammen. Wir richten alles her, Sie holen es in Mosnang oder Wil ab.</p>
+        <figure class="shop-intro__bild" data-zeige>
+          <img src="img/steak-600.webp" srcset="img/steak-600.webp 600w, img/steak-1000.webp 1000w" sizes="(min-width: 62em) 34vw, 92vw" width="600" height="750" decoding="async" alt="Rohes Tomahawk-Steak auf Metzgerpapier">
+        </figure>
+        <ol class="ablauf" data-zeige>
+          <li><span>01</span>Abholort und Tag wählen</li>
+          <li><span>02</span>Sortiment zusammenstellen</li>
+          <li><span>03</span>Bestellung per E-Mail senden</li>
+        </ol>
+      </div>
+    </section>
+
+    <form class="bestellung" id="bestellung" action="mailto:info@naef-metzg.ch" method="post" enctype="text/plain" data-mailto="info@naef-metzg.ch" data-betreff="Bestellung Online-Shop" data-shop>
+
+      <section class="schritt" id="abholung" aria-labelledby="abholung-titel">
+        <div class="raster">
+          <div class="schritt__kopf">
+            <p class="schritt__nr">01</p>
+            <h2 class="schritt__titel" id="abholung-titel">Abholung</h2>
+          </div>
+          <div class="schritt__inhalt abholung">
+            <div class="feld feld--hell">
+              <label for="b-ort">Abholort</label>
+              <select id="b-ort" name="Abholort" required data-mail-feld="Abholort" aria-describedby="b-ort-fehler">
+                <option value="">Bitte wählen</option>
+                <option value="Mosnang, Bütschwilerstrasse 2">Mosnang, Bütschwilerstrasse 2</option>
+                <option value="Wil, Toggenburgerstrasse 55">Wil, Toggenburgerstrasse 55</option>
+              </select>
+              <span class="feld__fehler" id="b-ort-fehler"></span>
+            </div>
+            <div class="feld feld--hell">
+              <label for="b-tag">Abholtag</label>
+              <input id="b-tag" name="Abholtag" type="date" required aria-describedby="b-tag-hinweis b-tag-fehler">
+              <input id="b-tag-text" type="hidden" value="" data-mail-feld="Abholtag">
+              <span class="feld__hinweis" id="b-tag-hinweis">Montag bis Samstag. In Mosnang ist der Laden am Mittwoch geschlossen.</span>
+              <span class="feld__fehler" id="b-tag-fehler"></span>
+            </div>
+            <details class="empfehlung">
+              <summary>Für Tischgrill, Chinoise oder Bourguignonne bestellen</summary>
+              <div class="empfehlung__inhalt">
+                <div class="feld feld--hell">
+                  <label for="b-menu">Empfehlungsmenü</label>
+                  <select id="b-menu" name="Empfehlungsmenü" data-mail-feld="Empfehlungsmenü">
+                    <option value="">Allgemeines Sortiment</option>
+                    <option>Tischgrill</option>
+                    <option>Chinoise</option>
+                    <option>Bourguignonne</option>
+                  </select>
+                </div>
+                <div class="feld feld--hell">
+                  <label for="b-ausf">Ausführung</label>
+                  <select id="b-ausf" name="Ausführung" data-mail-feld="Ausführung">
+                    <option value="">Bitte wählen</option>
+                    <option>Platte</option>
+                    <option>Schale</option>
+                  </select>
+                </div>
+                <div class="feld feld--hell">
+                  <label for="b-pers">Anzahl Personen</label>
+                  <input id="b-pers" name="Personen" type="number" inputmode="numeric" min="1" max="200" step="1" data-mail-feld="Anzahl Personen">
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="schritt" id="fleisch" aria-labelledby="fleisch-titel">
+        <div class="raster">
+          <div class="schritt__kopf">
+            <p class="schritt__nr">02</p>
+            <h2 class="schritt__titel" id="fleisch-titel">Fleisch</h2>
+            <p class="schritt__text">Frisch zugeschnitten, in der Schale. Verrechnet wird das effektive Gewicht.</p>
+          </div>
+          <div class="schritt__inhalt">
+<ul class="sortiment__liste">
+<li class="artikel" data-artikel data-name="Rinds-Filet" data-preis="125" data-einheit="kg">
+  <img src="img/shop/rinds-filet-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Rindsfilet in Scheiben, zur Blume gelegt, auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Rinds-Filet</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Edles, zartes Rindsfilet mit Schweizer Qualität.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <p class="artikel__preis">CHF 125.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Rinds-Filet: weniger">−</button><label class="unsichtbar" for="m-rinds-filet">Rinds-Filet, Menge in Gramm</label><input id="m-rinds-filet" name="Rinds-Filet (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Rinds-Filet: mehr">+</button></div>
+</li>
+<li class="artikel" data-artikel data-name="Rinds-Huft" data-preis="90" data-einheit="kg">
+  <img src="img/shop/rinds-huft-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Rindshuft in Scheiben, zur Blume gelegt, auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Rinds-Huft</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Feinstes Rindfleisch mit Schweizer Qualität.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <p class="artikel__preis">CHF 90.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Rinds-Huft: weniger">−</button><label class="unsichtbar" for="m-rinds-huft">Rinds-Huft, Menge in Gramm</label><input id="m-rinds-huft" name="Rinds-Huft (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Rinds-Huft: mehr">+</button></div>
+</li>
+<li class="artikel" data-artikel data-name="Kalbfleisch" data-preis="95" data-einheit="kg">
+  <img src="img/shop/kalbfleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Kalbfleisch in dünnen Scheiben, zur Blume gelegt, auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Kalbfleisch</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Zartes Kalbfleisch, passend zugeschnitten.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <p class="artikel__preis">CHF 95.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Kalbfleisch: weniger">−</button><label class="unsichtbar" for="m-kalbfleisch">Kalbfleisch, Menge in Gramm</label><input id="m-kalbfleisch" name="Kalbfleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Kalbfleisch: mehr">+</button></div>
+</li>
+<li class="artikel" data-artikel data-name="Schweins-Filet" data-preis="78" data-einheit="kg">
+  <img src="img/shop/schweins-filet-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Schweinsfilet in dünnen Scheiben, zur Blume gelegt, auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Schweins-Filet</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Bestes Schweinsfilet, passend zugeschnitten.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <p class="artikel__preis">CHF 78.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Schweins-Filet: weniger">−</button><label class="unsichtbar" for="m-schweins-filet">Schweins-Filet, Menge in Gramm</label><input id="m-schweins-filet" name="Schweins-Filet (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Schweins-Filet: mehr">+</button></div>
+</li>
+<li class="artikel" data-artikel data-name="Schweinefleisch" data-preis="50" data-einheit="kg">
+  <img src="img/shop/schweinefleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Schweinefleisch in dünnen Scheiben, zur Blume gelegt, auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Schweinefleisch</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Schweinefleisch, passend zugeschnitten.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <p class="artikel__preis">CHF 50.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Schweinefleisch: weniger">−</button><label class="unsichtbar" for="m-schweinefleisch">Schweinefleisch, Menge in Gramm</label><input id="m-schweinefleisch" name="Schweinefleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Schweinefleisch: mehr">+</button></div>
+</li>
+<li class="artikel" data-artikel data-name="Pouletfleisch" data-preis="54" data-einheit="kg">
+  <img src="img/shop/pouletfleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Pouletbrust in dünnen Scheiben, zur Blume gelegt, auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Pouletfleisch</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Saftiges Schweizer Pouletbrüstli.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 100 g.</p></div>
+  <p class="artikel__preis">CHF 54.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Pouletfleisch: weniger">−</button><label class="unsichtbar" for="m-pouletfleisch">Pouletfleisch, Menge in Gramm</label><input id="m-pouletfleisch" name="Pouletfleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="100" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Pouletfleisch: mehr">+</button></div>
+</li>
+<li class="artikel" data-artikel data-name="Trutenfleisch" data-preis="54" data-einheit="kg">
+  <img src="img/shop/trutenfleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Trutenbrust in dünnen Scheiben, aufgefächert auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Trutenfleisch</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Feinste Trutenbrust aus der Schweiz.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 100 g.</p></div>
+  <p class="artikel__preis">CHF 54.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Trutenfleisch: weniger">−</button><label class="unsichtbar" for="m-trutenfleisch">Trutenfleisch, Menge in Gramm</label><input id="m-trutenfleisch" name="Trutenfleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="100" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Trutenfleisch: mehr">+</button></div>
+</li>
+<li class="artikel" data-artikel data-name="Lammfleisch" data-preis="79" data-einheit="kg">
+  <img src="img/shop/lammfleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Lammfleisch in dünnen Scheiben, zur Blume gelegt, auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Lammfleisch</h3><p class="artikel__herkunft">Herkunft: Australien, Irland</p><p>Lammnierstück mit australischer oder irischer Herkunft.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <p class="artikel__preis">CHF 79.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Lammfleisch: weniger">−</button><label class="unsichtbar" for="m-lammfleisch">Lammfleisch, Menge in Gramm</label><input id="m-lammfleisch" name="Lammfleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Lammfleisch: mehr">+</button></div>
+</li>
+<li class="artikel" data-artikel data-name="Pferdefleisch" data-preis="82" data-einheit="kg">
+  <img src="img/shop/pferdefleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Pferdefilet in Würfeln auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Pferdefleisch</h3><p class="artikel__herkunft">Herkunft: Import</p><p>Zartes Pferdefilet.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <p class="artikel__preis">CHF 82.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Pferdefleisch: weniger">−</button><label class="unsichtbar" for="m-pferdefleisch">Pferdefleisch, Menge in Gramm</label><input id="m-pferdefleisch" name="Pferdefleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Pferdefleisch: mehr">+</button></div>
+</li>
+<li class="artikel" data-artikel data-name="Rindsmeatballs" data-preis="39" data-einheit="kg">
+  <img src="img/shop/rindsmeatballs-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Rohe Rindsmeatballs auf einer Schieferplatte">
+  <div class="artikel__text"><h3 class="artikel__name">Rindsmeatballs</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Magere Rindshackfleischbällchen à 25 g, aromatisch gewürzt. Passen perfekt zu Chinoise, Tischgrill und Bourguignonne.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <p class="artikel__preis">CHF 39.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Rindsmeatballs: weniger">−</button><label class="unsichtbar" for="m-rindsmeatballs">Rindsmeatballs, Menge in Gramm</label><input id="m-rindsmeatballs" name="Rindsmeatballs (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Rindsmeatballs: mehr">+</button></div>
+</li>
+<li class="artikel artikel--wunsch" data-wunsch>
+  <img src="img/shop/diverses-fleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Auswahl aus der Theke: Rindfleisch, Würste und Trockenfleisch">
+  <div class="artikel__text"><h3 class="artikel__name">Diverses Fleisch</h3><p>Unser ganzes Sortiment, von Charcuterie über Fisch bis zum Frischfleisch, kann bestellt werden. Der effektive Verkaufspreis wird anhand des Gewichts berechnet.</p></div>
+  <div class="feld artikel__wunsch"><label for="b-wunsch">Ihr Fleischwunsch</label><textarea id="b-wunsch" name="Fleischwunsch" rows="3" maxlength="600" placeholder="z. B. 4 Kalbsbratwürste, 200 g Bündnerfleisch" data-mail-feld="Fleischwunsch" aria-describedby="b-wunsch-fehler"></textarea><span class="feld__fehler" id="b-wunsch-fehler"></span></div>
+</li>
+</ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="schritt" id="saucen" aria-labelledby="saucen-titel">
+        <div class="raster">
+          <div class="schritt__kopf">
+            <p class="schritt__nr">03</p>
+            <h2 class="schritt__titel" id="saucen-titel">Saucen</h2>
+            <p class="schritt__text">Hausgemacht aus einer Basis mit Mayonnaise und Crème fraîche. Herkunft Schweiz, Inhalt 150&nbsp;g.</p>
+          </div>
+          <div class="schritt__inhalt">
+<ul class="sortiment__liste sortiment__liste--saucen">
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Huus-Sauce" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/huus-sauce-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Huus-Sauce, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Huus-Sauce</h3><p>Die Geschmacksvolle, mit Knobli und Essiggurken.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Huus-Sauce: weniger">−</button><label class="unsichtbar" for="m-huus-sauce">Sauce Huus-Sauce, Menge in Stück</label><input id="m-huus-sauce" name="Sauce Huus-Sauce (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Huus-Sauce: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Knoblauch" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/knoblauch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Knoblauch, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Knoblauch</h3><p>Die Herzhafte, mit frischem Knoblauch.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Knoblauch: weniger">−</button><label class="unsichtbar" for="m-knoblauch">Sauce Knoblauch, Menge in Stück</label><input id="m-knoblauch" name="Sauce Knoblauch (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Knoblauch: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Mexican hot" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/mexican-hot-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Mexican hot, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Mexican hot</h3><p>Die Feurige, mit Chili, eher scharf.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Mexican hot: weniger">−</button><label class="unsichtbar" for="m-mexican-hot">Sauce Mexican hot, Menge in Stück</label><input id="m-mexican-hot" name="Sauce Mexican hot (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Mexican hot: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Tartar" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/tartar-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Tartar, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Tartar</h3><p>Die Klassische, mit Ei, Tomate und frischen Kräutern.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Tartar: weniger">−</button><label class="unsichtbar" for="m-tartar">Sauce Tartar, Menge in Stück</label><input id="m-tartar" name="Sauce Tartar (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Tartar: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Cocktail" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/cocktail-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Cocktail, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Cocktail</h3><p>Die Gewohnte, mit Ketchup.</p><p class="artikel__hinweis">Erhältlich vom 7.&nbsp;Dezember 2026 bis 7.&nbsp;Januar 2027.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Cocktail: weniger">−</button><label class="unsichtbar" for="m-cocktail">Sauce Cocktail, Menge in Stück</label><input id="m-cocktail" name="Sauce Cocktail (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Cocktail: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Curry" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/curry-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Curry, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Curry</h3><p>Die Exotische, mit Curry und Mango, leicht süss.</p><p class="artikel__hinweis">Erhältlich vom 7.&nbsp;Dezember 2026 bis 7.&nbsp;Januar 2027.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Curry: weniger">−</button><label class="unsichtbar" for="m-curry">Sauce Curry, Menge in Stück</label><input id="m-curry" name="Sauce Curry (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Curry: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Café de Paris" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/cafe-de-paris-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Café de Paris, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Café de Paris</h3><p>Die Würzige.</p><p class="artikel__hinweis">Erhältlich vom 7.&nbsp;Dezember 2026 bis 7.&nbsp;Januar 2027.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Café de Paris: weniger">−</button><label class="unsichtbar" for="m-cafe-de-paris">Sauce Café de Paris, Menge in Stück</label><input id="m-cafe-de-paris" name="Sauce Café de Paris (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Café de Paris: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Chimichurri" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/chimichurri-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Chimichurri, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Chimichurri</h3><p>Die Gartenfrische, mit frischen Kräutern, Limette, Knoblauch, Zwiebeln und Chili, leicht scharf.</p><p class="artikel__hinweis">Erhältlich vom 7.&nbsp;Dezember 2026 bis 7.&nbsp;Januar 2027.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Chimichurri: weniger">−</button><label class="unsichtbar" for="m-chimichurri">Sauce Chimichurri, Menge in Stück</label><input id="m-chimichurri" name="Sauce Chimichurri (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Chimichurri: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Meerrettich" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/meerrettich-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Meerrettich, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Meerrettich</h3><p>Die Aussergewöhnliche, mit frischem Meerrettich, rassig.</p><p class="artikel__hinweis">Erhältlich vom 7.&nbsp;Dezember 2026 bis 7.&nbsp;Januar 2027.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Meerrettich: weniger">−</button><label class="unsichtbar" for="m-meerrettich">Sauce Meerrettich, Menge in Stück</label><input id="m-meerrettich" name="Sauce Meerrettich (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Meerrettich: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Mustard" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/mustard-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Mustard, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Mustard</h3><p>Die Rustikale, mit grobkörnigem Senf.</p><p class="artikel__hinweis">Erhältlich vom 7.&nbsp;Dezember 2026 bis 7.&nbsp;Januar 2027.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Mustard: weniger">−</button><label class="unsichtbar" for="m-mustard">Sauce Mustard, Menge in Stück</label><input id="m-mustard" name="Sauce Mustard (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Mustard: mehr">+</button></div>
+</li>
+<li class="artikel artikel--klein" data-artikel data-name="Sauce Pfeffer" data-preis="4.90" data-einheit="stk">
+  <img src="img/shop/pfeffer-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Becher Sauce Pfeffer, hausgemacht, mit den Zutaten daneben">
+  <div class="artikel__text"><h3 class="artikel__name">Pfeffer</h3><p>Die Pfeffrige, mit grobem Pfeffer.</p><p class="artikel__hinweis">Erhältlich vom 7.&nbsp;Dezember 2026 bis 7.&nbsp;Januar 2027.</p></div>
+  <p class="artikel__preis">CHF 4.90 <span>pro 150 g</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Sauce Pfeffer: weniger">−</button><label class="unsichtbar" for="m-pfeffer">Sauce Pfeffer, Menge in Stück</label><input id="m-pfeffer" name="Sauce Pfeffer (Stk.)" type="number" inputmode="numeric" min="0" max="50" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Sauce Pfeffer: mehr">+</button></div>
+</li>
+</ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="schritt" id="teig" aria-labelledby="teig-titel">
+        <div class="raster">
+          <div class="schritt__kopf">
+            <p class="schritt__nr">04</p>
+            <h2 class="schritt__titel" id="teig-titel">Teigartikel</h2>
+            <p class="schritt__text">Im Blätterteig, bereit für den Ofen.</p>
+          </div>
+          <div class="schritt__inhalt">
+<ul class="sortiment__liste sortiment__liste--teig">
+<li class="artikel artikel--gross" data-artikel data-name="Rindsfilet im Teig Wellington" data-preis="19.8" data-einheit="stk">
+  <img src="img/shop/rindsfilet-im-teig-wellington-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Rindsfilet im Teig Wellington, im Blätterteig, auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">The Real Beef Wellington</p><h3 class="artikel__name">Rindsfilet im Teig Wellington</h3><p>Zartes Schweizer Rindsfilet am Stück, kurz angebraten, umhüllt von saftigem Bratspeck, Kalbsbrät und einer Mischung aus Champignons, Zwiebeln und Peterli.</p><p class="artikel__hinweis">Eine Portion entspricht ca. 250 g pro Person.</p></div>
+  <p class="artikel__preis">CHF 19.80 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Rindsfilet im Teig Wellington: weniger">−</button><label class="unsichtbar" for="m-rindsfilet-im-teig-wellington">Rindsfilet im Teig Wellington, Menge in Stück</label><input id="m-rindsfilet-im-teig-wellington" name="Rindsfilet im Teig Wellington (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Rindsfilet im Teig Wellington: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Rindsfilet im Teig Portionen" data-preis="27.5" data-einheit="stk">
+  <img src="img/shop/rindsfilet-im-teig-portionen-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Rindsfilet im Teig Portionen, im Blätterteig, auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Verry beef</p><h3 class="artikel__name">Rindsfilet im Teig Portionen</h3><p>Zartes Rindsfilet, kurz angebraten, umhüllt von saftigem Bratspeck, Kalbsbrät und einer Champignon-Zwiebel-Peterli-Mischung.</p><p class="artikel__hinweis">Ein Stück, portioniert für 2 Personen.</p></div>
+  <p class="artikel__preis">CHF 27.50 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Rindsfilet im Teig Portionen: weniger">−</button><label class="unsichtbar" for="m-rindsfilet-im-teig-portionen">Rindsfilet im Teig Portionen, Menge in Stück</label><input id="m-rindsfilet-im-teig-portionen" name="Rindsfilet im Teig Portionen (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Rindsfilet im Teig Portionen: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Kalbsfilet im Teig" data-preis="21.0" data-einheit="stk">
+  <img src="img/shop/kalbsfilet-im-teig-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Kalbsfilet im Teig, im Blätterteig, auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Menü Royal gross</p><h3 class="artikel__name">Kalbsfilet im Teig</h3><p>Butterzartes Kalbsfilet am Stück, ummantelt von Kalbsbrät, würzigem Landrauchschinken und einer Champignon-Zwiebel-Peterli-Mischung.</p><p class="artikel__hinweis">Eine Portion entspricht ca. 250 g pro Person.</p></div>
+  <p class="artikel__preis">CHF 21.00 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Kalbsfilet im Teig: weniger">−</button><label class="unsichtbar" for="m-kalbsfilet-im-teig">Kalbsfilet im Teig, Menge in Stück</label><input id="m-kalbsfilet-im-teig" name="Kalbsfilet im Teig (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Kalbsfilet im Teig: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Kalbsfilet im Teig Igeli" data-preis="23.9" data-einheit="stk">
+  <img src="img/shop/kalbsfilet-im-teig-igeli-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Kalbsfilet im Teig in Igel-Form auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Menü Royal</p><h3 class="artikel__name">Kalbsfilet im Teig Igeli</h3><p>Butterzartes Kalbsfiletmedaillon, ummantelt von Kalbsbrät, würzigem Landrauchschinken und einer Champignon-Zwiebel-Peterli-Mischung.</p><p class="artikel__hinweis">Ein Igeli, portioniert für 1 Person.</p></div>
+  <p class="artikel__preis">CHF 23.90 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Kalbsfilet im Teig Igeli: weniger">−</button><label class="unsichtbar" for="m-kalbsfilet-im-teig-igeli">Kalbsfilet im Teig Igeli, Menge in Stück</label><input id="m-kalbsfilet-im-teig-igeli" name="Kalbsfilet im Teig Igeli (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Kalbsfilet im Teig Igeli: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Filet-Säuli Weihnacht Edition Sterne" data-preis="14.85" data-einheit="stk">
+  <img src="img/shop/filet-saeuli-weihnacht-edition-sterne-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Teigsäuli in Form eines Schweinchens auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Sauguet</p><h3 class="artikel__name">Filet-Säuli Weihnacht Edition Sterne</h3><p>Zartes Schweinsfiletmedaillon mit Speck umwickelt, eingebettet in einer Mischung aus Kalbsbrät, Schinken, Champignons und Peterli.</p><p class="artikel__hinweis">Ein Teigsäuli, portioniert für 1 Person.</p></div>
+  <p class="artikel__preis">CHF 14.85 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Filet-Säuli Weihnacht Edition Sterne: weniger">−</button><label class="unsichtbar" for="m-filet-saeuli-weihnacht-edition-sterne">Filet-Säuli Weihnacht Edition Sterne, Menge in Stück</label><input id="m-filet-saeuli-weihnacht-edition-sterne" name="Filet-Säuli Weihnacht Edition Sterne (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Filet-Säuli Weihnacht Edition Sterne: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Schweinsfilet im Teig" data-preis="12.0" data-einheit="stk">
+  <img src="img/shop/schweinsfilet-im-teig-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Schweinsfilet im Teig, im Blätterteig, auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Echt schweinisch gut</p><h3 class="artikel__name">Schweinsfilet im Teig</h3><p>Zartes Schweinsfilet am Stück, umhüllt von saftigem Bratspeck, Kalbsbrät und einer Champignon-Zwiebel-Peterli-Mischung.</p><p class="artikel__hinweis">Eine Portion entspricht ca. 250 g pro Person.</p></div>
+  <p class="artikel__preis">CHF 12.00 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Schweinsfilet im Teig: weniger">−</button><label class="unsichtbar" for="m-schweinsfilet-im-teig">Schweinsfilet im Teig, Menge in Stück</label><input id="m-schweinsfilet-im-teig" name="Schweinsfilet im Teig (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Schweinsfilet im Teig: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Lachsfilet mit Spinat im Teig" data-preis="19.0" data-einheit="stk">
+  <img src="img/shop/lachsfilet-mit-spinat-im-teig-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Lachsfilet mit Spinat im Teig, im Blätterteig, auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Menü Deluxe</p><h3 class="artikel__name">Lachsfilet mit Spinat im Teig</h3><p>Saftiges Lachsfilet mit Blattspinat, Knoblauch und leichtem Contadou-Frischkäse.</p><p class="artikel__hinweis">Ein Stück, portioniert für 1 Person.</p></div>
+  <p class="artikel__preis">CHF 19.00 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Lachsfilet mit Spinat im Teig: weniger">−</button><label class="unsichtbar" for="m-lachsfilet-mit-spinat-im-teig">Lachsfilet mit Spinat im Teig, Menge in Stück</label><input id="m-lachsfilet-mit-spinat-im-teig" name="Lachsfilet mit Spinat im Teig (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Lachsfilet mit Spinat im Teig: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Pouletbrust im Teig Curry Ananas" data-preis="13.8" data-einheit="stk">
+  <img src="img/shop/pouletbrust-im-teig-curry-ananas-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Pouletbrust im Teig Curry Ananas, im Blätterteig, auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Toast Hawaii, einmal anders</p><h3 class="artikel__name">Pouletbrust im Teig Curry Ananas</h3><p>Saftiges Pouletbrüstli mit Schweizer Herkunft, mild mit Curry mariniert, mit süsser Ananas und herzhaftem Trutenschinken.</p><p class="artikel__hinweis">Ein Stück, portioniert für 1 Person.</p></div>
+  <p class="artikel__preis">CHF 13.80 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Pouletbrust im Teig Curry Ananas: weniger">−</button><label class="unsichtbar" for="m-pouletbrust-im-teig-curry-ananas">Pouletbrust im Teig Curry Ananas, Menge in Stück</label><input id="m-pouletbrust-im-teig-curry-ananas" name="Pouletbrust im Teig Curry Ananas (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Pouletbrust im Teig Curry Ananas: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Pouletbrust im Teig Curry Sesam" data-preis="12.6" data-einheit="stk">
+  <img src="img/shop/pouletbrust-im-teig-curry-sesam-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Pouletbrust im Teig Curry Sesam, im Blätterteig, auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Klassisch</p><h3 class="artikel__name">Pouletbrust im Teig Curry Sesam</h3><p>Schweizer Pouletbrüstli an einer Curry-Sesam-Marinade, eingepackt im Blätterteig.</p><p class="artikel__hinweis">Ein Stück, portioniert für 1 Person.</p></div>
+  <p class="artikel__preis">CHF 12.60 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Pouletbrust im Teig Curry Sesam: weniger">−</button><label class="unsichtbar" for="m-pouletbrust-im-teig-curry-sesam">Pouletbrust im Teig Curry Sesam, Menge in Stück</label><input id="m-pouletbrust-im-teig-curry-sesam" name="Pouletbrust im Teig Curry Sesam (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Pouletbrust im Teig Curry Sesam: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Pouletbrust im Teig mit Gemüsefüllung" data-preis="13.8" data-einheit="stk">
+  <img src="img/shop/pouletbrust-im-teig-mit-gemuesefuellung-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Pouletbrust im Teig mit Gemüsefüllung, im Blätterteig, auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Poulet Verde</p><h3 class="artikel__name">Pouletbrust im Teig mit Gemüsefüllung</h3><p>Schweizer Pouletbrüstli mit einer herzhaften Kräuterbuttermischung und Gemüse wie Lauch, Spinat und Champignons.</p><p class="artikel__hinweis">Ein Stück, portioniert für 1 Person.</p></div>
+  <p class="artikel__preis">CHF 13.80 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Pouletbrust im Teig mit Gemüsefüllung: weniger">−</button><label class="unsichtbar" for="m-pouletbrust-im-teig-mit-gemuesefuellung">Pouletbrust im Teig mit Gemüsefüllung, Menge in Stück</label><input id="m-pouletbrust-im-teig-mit-gemuesefuellung" name="Pouletbrust im Teig mit Gemüsefüllung (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Pouletbrust im Teig mit Gemüsefüllung: mehr">+</button></div>
+</li>
+<li class="artikel artikel--gross" data-artikel data-name="Gemüsepäckli" data-preis="5.6" data-einheit="stk">
+  <img src="img/shop/gemuesepaeckli-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Gemüsepäckli im Blätterteig, daneben frisches Gemüse">
+  <div class="artikel__text"><p class="artikel__unterzeile">Auch etwas Veggie</p><h3 class="artikel__name">Gemüsepäckli</h3><p>Leichte Mascarpone-Käse-Gemüsemischung mit Lauch, Zucchetti und Peperoni.</p><p class="artikel__hinweis">Ein Stück, portioniert für 1 Person.</p></div>
+  <p class="artikel__preis">CHF 5.60 <span>pro Stück</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Gemüsepäckli: weniger">−</button><label class="unsichtbar" for="m-gemuesepaeckli">Gemüsepäckli, Menge in Stück</label><input id="m-gemuesepaeckli" name="Gemüsepäckli (Stk.)" type="number" inputmode="numeric" min="0" max="60" step="1" value="0" data-menge><span class="menge__einheit" aria-hidden="true">Stk.</span><button class="menge__knopf" type="button" data-plus aria-label="Gemüsepäckli: mehr">+</button></div>
+</li>
+</ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="schritt schritt--dunkel" id="bestellen" aria-labelledby="bestellen-titel">
+        <div class="raster">
+          <div class="schritt__kopf">
+            <p class="schritt__nr">05</p>
+            <h2 class="schritt__titel" id="bestellen-titel">Bestellen</h2>
+            <p class="schritt__text">Das Formular öffnet Ihr E-Mail-Programm mit der fertigen Bestellung an info@naef-metzg.ch. Es werden keine Daten über die Website verschickt.</p>
+          </div>
+          <div class="schritt__inhalt">
+            <div class="korb" aria-labelledby="korb-titel">
+              <h3 class="korb__titel" id="korb-titel">Ihre Auswahl</h3>
+              <p class="korb__leer" data-korb-leer>Noch nichts ausgewählt. Wählen Sie oben die Menge mit + und −.</p>
+              <ul class="korb__liste" data-korb-liste></ul>
+              <p class="korb__summe" data-korb-summe-zeile hidden>Richtwert <strong data-korb-summe>CHF 0.00</strong></p>
+              <p class="klein korb__klein">Fleisch wird nach effektivem Gewicht verrechnet, der Betrag ist deshalb ein Richtwert.</p>
+              <input id="b-liste" name="Bestellung" type="hidden" required data-mail-feld="Bestellung" value="">
+              <p class="feld__fehler" id="b-liste-fehler" role="alert"></p>
+            </div>
+            <div class="bestellung__kontakt">
+              <div class="feld">
+                <label for="b-name">Name</label>
+                <input id="b-name" name="Name" type="text" autocomplete="name" required maxlength="80" data-mail-feld="Name" aria-describedby="b-name-fehler">
+                <span class="feld__fehler" id="b-name-fehler"></span>
+              </div>
+              <div class="feld">
+                <label for="b-tel">Telefon</label>
+                <input id="b-tel" name="Telefon" type="tel" autocomplete="tel" required maxlength="20" data-mail-feld="Telefon" aria-describedby="b-tel-fehler">
+                <span class="feld__fehler" id="b-tel-fehler"></span>
+              </div>
+              <div class="feld feld--breit">
+                <label for="b-mail">E-Mail</label>
+                <input id="b-mail" name="E-Mail" type="email" autocomplete="email" required maxlength="120" data-mail-feld="E-Mail" aria-describedby="b-mail-fehler">
+                <span class="feld__fehler" id="b-mail-fehler"></span>
+              </div>
+              <div class="feld feld--breit">
+                <label for="b-text">Bemerkung <span class="feld__optional">(freiwillig)</span></label>
+                <textarea id="b-text" name="Bemerkung" rows="3" maxlength="600" data-mail-feld="Bemerkung" aria-describedby="b-text-fehler"></textarea>
+                <span class="feld__fehler" id="b-text-fehler"></span>
+              </div>
+              <div class="falle" aria-hidden="true">
+                <label for="b-web">Website</label>
+                <input id="b-web" name="website" type="text" tabindex="-1" autocomplete="off" data-falle>
+              </div>
+              <div class="feld feld--breit feld--check">
+                <input id="b-ok" name="Datenschutz" type="checkbox" required aria-describedby="b-ok-fehler">
+                <label for="b-ok">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label>
+                <span class="feld__fehler" id="b-ok-fehler"></span>
+              </div>
+              <button class="knopf" type="submit"><span class="knopf__punkt" aria-hidden="true"></span>Bestellung vorbereiten</button>
+              <p class="formular__meldung" data-meldung role="status"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </form>
+
+    <section class="shop-orte" aria-labelledby="orte-titel">
+      <div class="raster">
+        <h2 class="schritt__titel" id="orte-titel">Fragen zur Bestellung</h2>
+        <div class="shop-orte__ort">
+          <h3>Mosnang</h3>
+          <p>NÄF-metzg AG<br>Bütschwilerstrasse 2<br>9607 Mosnang</p>
+          <a href="tel:+41719831504">071 983 15 04</a>
+        </div>
+        <div class="shop-orte__ort">
+          <h3>Wil</h3>
+          <p>NÄF-metzg AG<br>Toggenburgerstrasse 55<br>9500 Wil</p>
+          <a href="tel:+41719122920">071 912 29 20</a>
+        </div>
+        <p class="shop-orte__zeiten"><a class="linie-link" href="index.html#standorte">Öffnungszeiten aller Standorte</a></p>
+      </div>
+    </section>
+  </main>
+
+  <a class="korb-leiste" href="#bestellen" data-korb-leiste>
+    <span class="korb-leiste__zahl" data-korb-zahl>0</span>
+    <span class="korb-leiste__text"><span class="korb-leiste__wort"><span data-korb-wort>Positionen</span> · </span><span data-korb-summe-kurz>CHF 0.00</span></span>
+    <span class="korb-leiste__los">Zur Bestellung</span>
+  </a>
+
+  <footer class="fuss">
+    <div class="raster">
+      <p class="fuss__marke">NÄF<span>-metzg</span></p>
+      <p>Bütschwilerstrasse 2, 9607 Mosnang<br><a href="tel:+41719831504">071 983 15 04</a> · <a href="mailto:info@naef-metzg.ch">info@naef-metzg.ch</a></p>
+      <ul class="fuss__links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+      <p class="fuss__klein">© <span data-jahr>2026</span> NÄF-metzg AG · Demo-Entwurf, nicht die offizielle Website</p>
+    </div>
+  </footer>
+</body>
+</html>
