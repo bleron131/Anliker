@@ -55,3 +55,5 @@ Der Nutzer brauchte 4 Runden, bis es passte. Diese Punkte gleich in Version 1 um
 27. Unsplash blockiert inzwischen automatische Downloads. Pexels geht über `images.pexels.com`, die Namen der Fotografen per Websuche holen und im Impressum nennen.
 28. Bei laufenden Bildbändern (Slideshow) den Überlauf-Test auf `document.scrollWidth` stützen, nicht auf einzelne Elemente, sonst meldet er die geklonten Bilder als Fehler.
 29. Öffnungszeiten als Grafik (Balken pro Tag) und ein «Jetzt offen»-Hinweis kommen gut an und brauchen nur echte Zeiten aus local.ch.
+30. Wenige Hintergrundfarben: eine helle und eine dunkle Fläche reichen. Die Markenfarbe nur als Akzent (Knöpfe, Linien), nicht als weitere Fläche (Rückmeldung zu Häller: «zu viele verschiedene Hintergrundfarben»).
+31. Bei Betrieben ohne Website zuerst Instagram, TikTok und Facebook nach eigenen Fotos suchen (per Websuche mit allowed_domains). Fotos von Gästen auf Tripadvisor oder Google nicht verwenden.

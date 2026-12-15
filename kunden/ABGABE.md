@@ -162,7 +162,7 @@ Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Sl
 - Leistungsverzeichnis: Beim Zeigen auf eine Leistung wechselt das Vorschaubild, ein Klick filtert die Slideshow.
 - Sicherheit: roter Abschnitt mit einem Riegel, der beim Scrollen zuschiebt.
 - Fortschrittslinie oben, Team mit allen 9 Personen von der alten Seite, Kartenausschnitt mit Link «Route planen».
-- Farben: Rot #d40a1e, Graphit #18181a, Kalk #f4f1ec, Ahorn #e8dccb, Nuss #5a4636. Schriften: Familjen Grotesk (Titel und Text), Martian Mono (Zahlen, Masse).
+- Farben: nur zwei Flächen, Kalk #f4f1ec (hell) und Graphit #18181a (dunkel); Rot #d40a1e nur als Akzent (Knöpfe, Linien, Riegel). Schriften: Familjen Grotesk (Titel und Text), Martian Mono (Zahlen, Masse).
 - Quellen: Texte, Fotos und Team von der alten Website, Bürozeiten von local.ch, Firmendaten aus dem Handelsregister (Zefix, CHE-260.034.096).
 
 ## Engel Café & Aperitif, Rapperswil
@@ -176,6 +176,7 @@ Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Sl
 - Reservationsformular mit Prüfung: kein Datum in der Vergangenheit, Montag und Dienstag Ruhetag, Uhrzeit nur in den Öffnungszeiten. Der Betreff der Mail enthält Tag und Uhrzeit.
 - Farben: Kaffee #2a1d17, Creme #f6efe4, Rose #ecd9cf, Bordeaux #7a2632, Messing #a8834b. Schriften: Gloock (Titel), Albert Sans (Text).
 - Keine Speisekarte mit Preisen, weil keine Quelle sie nennt. Die Seite sagt ehrlich: «Was es gerade gibt, steht vor Ort auf der Karte.»
+- Eigene Fotos: keine gefunden. Kein Instagram-, TikTok- oder Facebook-Profil, auch search.ch und local.ch zeigen keine Fotos. Fotos von Tripadvisor stammen von Gästen und dürfen nicht verwendet werden.
 - Bilder: Pexels (Büşranur Aydın, Adrian Frentescu, Cyprus Eats, Gu Ko, Kilian M, Gabi Corvi), Lizenz im Impressum verlinkt. Fotos aus dem Engel sollen sie ersetzen.
 
 ## Checkliste Runde 2 (Playwright, 375 / 768 / 1440 px, lokal und live)

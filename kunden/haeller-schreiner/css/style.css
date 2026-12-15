@@ -9,8 +9,6 @@
   --rot-hell: #e3061f;
   --graphit: #18181a;
   --kalk: #f4f1ec;
-  --ahorn: #e8dccb;
-  --nuss: #5a4636;
   --stein: #55524d;
   --linie: #d6cfc4;
   --weiss: #fff;
@@ -137,10 +135,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .streifen__knopf:hover { border-color: var(--weiss); }
 
 /* Leistungen als Verzeichnis */
-.leistungen { padding: clamp(4.5rem, 11vw, 9rem) var(--rand); background: var(--ahorn); }
+.leistungen { padding: clamp(4.5rem, 11vw, 9rem) var(--rand); }
 .leistungen__raster { max-width: var(--breite); margin: 0 auto; display: grid; gap: 2.5rem; }
 .leistungen__seite { display: grid; gap: 1rem; align-content: start; }
-.leistungen__seite > p { max-width: 26rem; color: var(--nuss); }
+.leistungen__seite > p { max-width: 26rem; color: var(--stein); }
 .vorschau { display: none; }
 .verzeichnis { border-top: 1px solid var(--graphit); }
 .verzeichnis a { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 1rem; padding: 1.2rem 0; text-decoration: none; border-bottom: 1px solid rgba(24, 24, 26, 0.25); }
@@ -148,20 +146,20 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .verzeichnis a:hover::before, .verzeichnis a:focus-visible::before, .verzeichnis a.ist-aktiv::before { transform: scaleX(1); }
 .verzeichnis__name { font-size: clamp(1.7rem, 4.5vw, 3rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; transition: transform 0.4s var(--weich); }
 .verzeichnis a:hover .verzeichnis__name, .verzeichnis a.ist-aktiv .verzeichnis__name { transform: translateX(0.6rem); }
-.verzeichnis__text { grid-column: 1; color: var(--nuss); }
+.verzeichnis__text { grid-column: 1; color: var(--stein); }
 .verzeichnis__zahl { grid-column: 2; grid-row: 1; align-self: center; font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
 
 /* Sicherheit: rote Tafel mit Riegel */
-.sicherheit { padding: clamp(1rem, 3vw, 2rem) clamp(0.75rem, 2.5vw, 2rem); background: var(--ahorn); }
-.sicherheit__tafel { max-width: calc(var(--breite) + 6rem); margin: 0 auto; background: var(--rot); color: var(--weiss); border-radius: clamp(22px, 4vw, 44px); padding: clamp(2.5rem, 7vw, 6rem) clamp(1.5rem, 6vw, 6rem); display: grid; gap: 2.5rem; }
-.sicherheit .kicker { color: #ffd6d9; }
+.sicherheit { padding: 0 var(--rand); }
+.sicherheit__tafel { max-width: var(--breite); margin: 0 auto; border-top: 1px solid var(--graphit); padding: clamp(3rem, 8vw, 6rem) 0 clamp(1rem, 3vw, 2rem); display: grid; gap: 2.5rem; }
+.sicherheit .kicker { color: var(--rot); }
 .sicherheit h2 { font-size: clamp(2rem, 5.2vw, 4rem); line-height: 1; letter-spacing: -0.035em; font-weight: 650; margin: 0.8rem 0 1.4rem; max-width: 14ch; }
 .sicherheit__text > p { max-width: 38rem; font-size: 1.1rem; }
-.sicherheit h3 { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; margin: 2.2rem 0 0.6rem; color: #ffd6d9; }
-.sicherheit__liste li { padding: 0.75rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.35); font-size: clamp(1.2rem, 2.4vw, 1.6rem); font-weight: 600; }
+.sicherheit h3 { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; margin: 2.2rem 0 0.6rem; color: var(--rot); }
+.sicherheit__liste li { padding: 0.75rem 0; border-bottom: 1px solid var(--linie); font-size: clamp(1.2rem, 2.4vw, 1.6rem); font-weight: 600; }
 .riegel { position: relative; width: min(100%, 22rem); height: 8rem; }
-.riegel__blech { position: absolute; right: 0; top: 0; width: 38%; height: 100%; border: 2px solid var(--weiss); border-radius: 12px; }
-.riegel__bolzen { position: absolute; left: 0; top: 50%; width: 76%; height: 2.4rem; margin-top: -1.2rem; background: var(--weiss); border-radius: 6px; transform: translateX(-28%); transition: transform 1.2s cubic-bezier(0.7, 0, 0.2, 1) 0.3s; }
+.riegel__blech { position: absolute; right: 0; top: 0; width: 38%; height: 100%; border: 2px solid var(--graphit); border-radius: 12px; }
+.riegel__bolzen { position: absolute; left: 0; top: 50%; width: 76%; height: 2.4rem; margin-top: -1.2rem; background: var(--rot); border-radius: 6px; transform: translateX(-28%); transition: transform 1.2s cubic-bezier(0.7, 0, 0.2, 1) 0.3s; }
 .riegel.ist-sichtbar .riegel__bolzen, html:not(.zeige-bereit) .riegel__bolzen { transform: none; }
 .zeige-bereit .riegel[data-zeige] { opacity: 1; transform: none; }
 
