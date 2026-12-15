@@ -194,3 +194,26 @@ Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Sl
 | Kein Link auf alte Seite oder fremde Shops | ✅ | ✅ |
 
 Hinweis: Auf allen Netlify-Seiten meldet die Konsole einen blockierten Inline-Stil. Er kommt von einem kleinen unsichtbaren Netlify-Rahmen, nicht von der Website. Die CSP blockiert ihn, sichtbar ist nichts.
+
+---
+
+# Wann welche Vorschau offline nehmen
+
+In den Mails steht: «Die Vorschau bleibt eine Woche lang online.» Alle Mails gingen am 15.12.2026 raus.
+
+| Seite | Mail | Offline nehmen |
+|---|---|---|
+| garage-moscaroli.netlify.app | Angebot mit Link | **22.12.2026** |
+| rosen-pizzeria-winterthur.netlify.app | Angebot mit Link | **22.12.2026** |
+| gladiator-pinza-biel.netlify.app | Angebot mit Link | **22.12.2026** |
+| haeller-schreiner.netlify.app | Angebot mit Link | **22.12.2026** |
+| engel-cafe-rapperswil.netlify.app | Angebot mit Link | **22.12.2026** |
+| coiffeur-fascino.netlify.app | nur Anfrage, kein Link | ohne Antwort **22.12.2026**; bei einem Ja: Link schicken, dann eine Woche ab diesem Tag |
+| physio4you-aarau.netlify.app | nur Anfrage, kein Link | wie Fascino |
+| naef-metzg.netlify.app | nur Anfrage, kein Link | wie Fascino |
+| escherwyss-kebab.netlify.app | keine Mail | jederzeit |
+| grob-schreinerei.netlify.app | keine Mail | jederzeit |
+
+Ausnahme: Hat ein Betrieb zugesagt oder um mehr Zeit gebeten, bleibt seine Seite online.
+
+So geht es: app.netlify.com → Projekt öffnen → «Project configuration» → ganz unten «Delete project».
