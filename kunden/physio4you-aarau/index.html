@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Physio4you Aarau – Physiotherapie und Reflexzonentherapie am Fuss</title>
+  <meta name="description" content="Praxis Physio4you von Brigitte Hofer-Hunziker, Physiotherapeutin HF, an der Dossenstrasse 28 in Aarau: Physiotherapie mit und ohne Verordnung, Reflexzonentherapie am Fuss nach Hanne Marquardt. Termin nach Vereinbarung.">
+  <meta name="theme-color" content="#12343b">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/hero-mobil-960.webp" imagesrcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" imagesizes="100vw" media="(max-width: 47.99em)">
+  <link rel="preload" as="image" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" imagesizes="100vw" media="(min-width: 48em)">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" href="#top" aria-label="Physio4you, zum Seitenanfang">
+        <span class="marke__a">Physio</span><span class="marke__b">4you</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#physiotherapie">Physiotherapie</a></li>
+          <li><a href="#reflexzonen">Reflexzonen</a></li>
+          <li><a href="#preise">Preise</a></li>
+          <li><a href="#brigitte">Über mich</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__termin" href="tel:+41628221089">062 822 10 89</a>
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-knopf__text">Menü</span>
+        <span class="menu-knopf__striche" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <ul class="menu__liste">
+        <li><a href="#physiotherapie">Physiotherapie</a></li>
+        <li><a href="#reflexzonen">Reflexzonen</a></li>
+        <li><a href="#preise">Preise</a></li>
+        <li><a href="#praxis">Praxis</a></li>
+        <li><a href="#brigitte">Über mich</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+      <div class="menu__fuss">
+        <a href="tel:+41628221089">062 822 10 89</a>
+        <p>Dossenstrasse 28, 5000 Aarau · Termin nach Vereinbarung</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top" aria-labelledby="hero-titel">
+      <picture class="hero__bild">
+        <source media="(max-width: 47.99em)" srcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" sizes="100vw">
+        <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" sizes="100vw" width="1920" height="1080" alt="Physiotherapeut mobilisiert die Schulter einer Patientin mit beiden Händen" fetchpriority="high">
+      </picture>
+      <div class="hero__inhalt">
+        <h1 class="hero__titel" id="hero-titel">Damit es wieder <em>fliesst.</em></h1>
+        <p class="hero__zeile">Physiotherapie und Reflexzonentherapie am Fuss<br>Dossenstrasse 28, Aarau</p>
+      </div>
+      <svg class="hero__welle" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 40 C100 10 200 10 300 40 S500 70 600 40 S800 10 900 40 S1100 70 1200 40 S1400 10 1500 40 S1700 70 1800 40 S2000 10 2100 40 S2300 70 2400 40" /></svg>
+    </section>
+
+    <section class="intro" aria-labelledby="intro-titel">
+      <div class="raster">
+        <h2 class="unsichtbar" id="intro-titel">Die Praxis in Kürze</h2>
+        <blockquote class="zitat" data-zeige>
+          <p>«Schmerz ist der Schrei nach fliessender Energie.»</p>
+          <footer>Willy Penzel</footer>
+        </blockquote>
+        <figure class="intro__portrait" data-zeige>
+          <img src="img/brigitte-175.webp" width="175" height="207" loading="lazy" decoding="async" alt="Brigitte Hofer-Hunziker, lächelnd, im Freien">
+          <figcaption>Brigitte Hofer-Hunziker<br>Physiotherapeutin HF</figcaption>
+        </figure>
+        <div class="intro__text" data-zeige>
+          <p class="gross-text">Eine kleine Praxis im Zelgli-Quartier: Physiotherapie, von der Grundversicherung anerkannt, und Reflexzonentherapie am Fuss nach Hanne Marquardt.</p>
+          <p>Seit 2009 behandle ich in meiner eigenen Praxis. Termine vereinbaren wir telefonisch, so wie es für Sie passt.</p>
+          <a class="linie-link" href="#kontakt">Termin vereinbaren</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="physio" id="physiotherapie" aria-labelledby="physio-titel">
+      <div class="raster">
+        <p class="etikett" data-zeige>01 · Physiotherapie</p>
+        <h2 class="titel" id="physio-titel" data-zeige>In <em>Bewegung</em> kommen.</h2>
+        <p class="physio__lead" data-zeige>Physiotherapie mit ärztlicher Verordnung wird von der Grundversicherung Ihrer Krankenkasse übernommen. Sie können auch ohne Verordnung zu mir kommen.</p>
+        <figure class="physio__bild" data-zeige>
+          <img src="img/bein-800.webp" srcset="img/bein-800.webp 800w, img/bein-1400.webp 1400w" sizes="(min-width: 62em) 44vw, 92vw" width="800" height="600" loading="lazy" decoding="async" alt="Physiotherapeut prüft das Knie eines liegenden Patienten">
+        </figure>
+
+        <div class="liste liste--aktiv" data-zeige>
+          <h3 class="liste__titel">Aktive Therapien<span>Sie bewegen sich, ich leite an.</span></h3>
+          <ul>
+            <li>Rückenschulung</li>
+            <li>Haltungsschulung</li>
+            <li>Bewegungsschulung</li>
+            <li>Funktionelle Bewegungslehre</li>
+            <li>Atmungstherapie</li>
+            <li>Ergonomische Beratungen am Arbeitsplatz</li>
+            <li>Körperwahrnehmung</li>
+            <li>Entspannungstechniken</li>
+          </ul>
+        </div>
+        <div class="liste liste--passiv" data-zeige>
+          <h3 class="liste__titel">Passive Therapien<span>Sie liegen, ich behandle.</span></h3>
+          <ul>
+            <li>Manuelle Therapie (Sohier, Maitland)</li>
+            <li>Triggerpunkttherapie</li>
+            <li>Wärme- und Kältetherapie</li>
+            <li>Ultraschalltherapie</li>
+            <li>Narbenentstörungen</li>
+            <li>Kinesiotaping</li>
+            <li>Postoperative Behandlungen</li>
+            <li>Neurodynamische Behandlungen</li>
+            <li>Kombination von Physiotherapie und Reflexzonentherapie am Fuss</li>
+          </ul>
+        </div>
+
+        <div class="ablauf" data-zeige>
+          <h3 class="ablauf__titel">So bleibt die Therapie auf Kurs</h3>
+          <p>Die Qualität im Therapieverlauf sichere ich im Test-/Retestverfahren.</p>
+          <ol class="ablauf__schritte">
+            <li><span>1</span>Befund&shy;erhebung</li>
+            <li><span>2</span>Analyse</li>
+            <li><span>3</span>Synthese</li>
+            <li><span>4</span>Test und Retest</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="rzf" id="reflexzonen" aria-labelledby="rzf-titel">
+      <div class="rzf__tafel">
+        <div class="rzf__wellen" aria-hidden="true">
+          <svg viewBox="0 0 1200 330" preserveAspectRatio="none" focusable="false">
+            <path d="M0 60 C100 30 200 30 300 60 S500 90 600 60 S800 30 900 60 S1100 90 1200 60 S1400 30 1500 60 S1700 90 1800 60 S2000 30 2100 60 S2300 90 2400 60" />
+            <path d="M0 130 C100 100 200 100 300 130 S500 160 600 130 S800 100 900 130 S1100 160 1200 130 S1400 100 1500 130 S1700 160 1800 130 S2000 100 2100 130 S2300 160 2400 130" />
+            <path d="M0 200 C100 170 200 170 300 200 S500 230 600 200 S800 170 900 200 S1100 230 1200 200 S1400 170 1500 200 S1700 230 1800 200 S2000 170 2100 200 S2300 230 2400 200" />
+            <path d="M0 270 C100 240 200 240 300 270 S500 300 600 270 S800 240 900 270 S1100 300 1200 270 S1400 240 1500 270 S1700 300 1800 270 S2000 240 2100 270 S2300 300 2400 270" />
+          </svg>
+        </div>
+        <div class="rzf__inhalt">
+          <p class="etikett etikett--hell" data-zeige>02 · Reflexzonentherapie am Fuss</p>
+          <h2 class="titel titel--hell" id="rzf-titel" data-zeige>Über den Fuss den <em>ganzen</em> Menschen erreichen.</h2>
+          <div class="rzf__text">
+            <p class="gross-text" data-zeige>Die Reflexzonentherapie am Fuss (RZF) nach Hanne Marquardt ist eine Ordnungs- und Regulationstherapie. Sie verbessert gestörte Organ- und Gewebefunktionen und fördert die Selbstheilungskräfte.</p>
+            <p data-zeige>Schon vor Jahrtausenden kannten Kulturvölker des Ostens und Westens Möglichkeiten, Krankheiten von entfernten Körperstellen aus zu behandeln. Aus diesem alten Volkswissen hat sich über viele Jahre eine exakt ausgearbeitete Therapie entwickelt.</p>
+            <p data-zeige>Die Erfahrung zeigt: Durch die gezielte Behandlung bestimmter Zonen kann sich der Gesundheitszustand verbessern, und vorhandene Symptome und Beschwerden können verschwinden. Die Wirksamkeit wurde in klinischen Studien an den Universitäten Jena und Innsbruck bestätigt.</p>
+            <p data-zeige>Hanne Marquardt prägt die Methode seit über 50 Jahren und entwickelt sie laufend weiter. Ich habe die Ausbildung bei ihr von 2003 bis 2006 gemacht.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="preise" id="preise" aria-labelledby="preise-titel">
+      <div class="raster">
+        <p class="etikett" data-zeige>03 · Preise</p>
+        <h2 class="titel" id="preise-titel" data-zeige>Klar <em>vorher</em> wissen.</h2>
+
+        <div class="tarif" data-zeige>
+          <h3 class="tarif__titel">Reflexzonentherapie am Fuss</h3>
+          <div class="tarif__zeile">
+            <div class="tarif__dauer">
+              <p><strong>45 Minuten</strong> 30 Min. Behandlung, 15 Min. Nachruhe</p>
+              <div class="balken balken--45" aria-hidden="true"><span class="balken__beh"></span><span class="balken__ruhe"></span></div>
+            </div>
+            <p class="tarif__preis">CHF 55.–</p>
+          </div>
+          <div class="tarif__zeile">
+            <div class="tarif__dauer">
+              <p><strong>60 Minuten</strong> 45 Min. Behandlung, 15 Min. Nachruhe</p>
+              <div class="balken balken--60" aria-hidden="true"><span class="balken__beh"></span><span class="balken__ruhe"></span></div>
+            </div>
+            <p class="tarif__preis">CHF 75.–</p>
+          </div>
+          <p class="tarif__hinweis">Die Reflexzonentherapie rechne ich nicht über die Komplementär-Zusatzversicherungen der Krankenkassen ab.</p>
+          <p class="balken__legende" aria-hidden="true"><span class="punkt punkt--beh"></span>Behandlung <span class="punkt punkt--ruhe"></span>Nachruhe</p>
+        </div>
+
+        <div class="tarif tarif--physio" data-zeige>
+          <h3 class="tarif__titel">Physiotherapie</h3>
+          <div class="tarif__zeile">
+            <div class="tarif__dauer">
+              <p><strong>Ohne ärztliche Verordnung</strong> 25 Minuten</p>
+              <div class="balken balken--25" aria-hidden="true"><span class="balken__beh"></span></div>
+            </div>
+            <p class="tarif__preis">CHF 55.–</p>
+          </div>
+          <div class="tarif__zeile">
+            <div class="tarif__dauer">
+              <p><strong>Mit ärztlicher Verordnung</strong> Abrechnung gemäss Tarifposition des KVG über die Grundversicherung Ihrer Krankenkasse</p>
+            </div>
+            <p class="tarif__preis tarif__preis--text">Grund&shy;versicherung</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="praxis" id="praxis" aria-labelledby="praxis-titel">
+      <div class="raster">
+        <h2 class="titel" id="praxis-titel" data-zeige>Die <em>Praxis</em></h2>
+        <p class="praxis__text" data-zeige>Ein heller Behandlungsraum an der Dossenstrasse 28, nur wenige Gehminuten von der Haltestelle Binzenhof entfernt.</p>
+        <figure class="praxis__gross" data-zeige>
+          <img src="img/dehnen-600.webp" srcset="img/dehnen-600.webp 600w, img/dehnen-1000.webp 1000w" sizes="(min-width: 62em) 30vw, 80vw" width="600" height="750" loading="lazy" decoding="async" alt="Therapeutin unterstützt einen Patienten bei einer Dehnübung auf dem Boden">
+        </figure>
+        <figure class="praxis__foto praxis__foto--raum" data-zeige>
+          <img src="img/raum-382.webp" width="382" height="240" loading="lazy" decoding="async" alt="Behandlungsraum der Praxis mit Liege, Spiegel und warmen gelben Wänden">
+          <figcaption>Behandlungsraum</figcaption>
+        </figure>
+        <figure class="praxis__foto praxis__foto--vorraum" data-zeige>
+          <img src="img/vorraum-182.webp" width="182" height="240" loading="lazy" decoding="async" alt="Vorraum der Praxis mit Stuhl und Blick in den Gang">
+          <figcaption>Vorraum</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="brigitte" id="brigitte" aria-labelledby="brigitte-titel">
+      <div class="raster">
+        <p class="etikett" data-zeige>04 · Über mich</p>
+        <h2 class="titel" id="brigitte-titel" data-zeige>Brigitte <em>Hofer-Hunziker</em></h2>
+        <p class="brigitte__rolle" data-zeige>Physiotherapeutin HF, seit 2009 mit eigener Praxis in Aarau.</p>
+        <ol class="weg" data-zeige>
+          <li><span class="weg__jahr">1992–1996</span><p>Ausbildung zur Physiotherapeutin HF<small>Schule für Physiotherapie Aargau, Schinznach-Bad</small></p></li>
+          <li><span class="weg__jahr">1997–1998</span><p>Gruppenleiterin Physiotherapie<small>Medizinische Abteilung, Kantonsspital Aarau</small></p></li>
+          <li><span class="weg__jahr">1997–2001</span><p>Analytische Biomechanik nach R. Sohier</p></li>
+          <li><span class="weg__jahr">1998–2000</span><p>Physiotherapiepraxis Peter Wagner, Zofingen</p></li>
+          <li><span class="weg__jahr">2000–2014</span><p>Physiotherapiepraxis Jürg Merz<small>Physiotherapie Mitteldorf, Buchs AG</small></p></li>
+          <li><span class="weg__jahr">2003–2006</span><p>Reflexzonentherapie am Fuss nach Hanne Marquardt</p></li>
+          <li><span class="weg__jahr">2008–2010</span><p>Kinesiotaping</p></li>
+          <li class="weg__wichtig"><span class="weg__jahr">seit 2009</span><p>Eigene Praxis</p></li>
+          <li><span class="weg__jahr">seit 2010</span><p>Physiotherapeutin des SLP<small><a href="https://www.swisslakesproject.ch/" target="_blank" rel="noopener noreferrer">swisslakesproject.ch</a></small></p></li>
+          <li><span class="weg__jahr">2011–2012</span><p>Emmett Grundausbildung und Professional (EP2)</p></li>
+          <li><span class="weg__jahr">seit 2015</span><p>Interprofessionelle Zusammenarbeit mit Dr. med. Patrick Willimann, Luzern<small><a href="https://www.schmerzmedizinluzern.ch/" target="_blank" rel="noopener noreferrer">schmerzmedizinluzern.ch</a></small></p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="kontakt" id="kontakt" aria-labelledby="kontakt-titel">
+      <div class="raster">
+        <p class="etikett etikett--hell" data-zeige>05 · Kontakt</p>
+        <h2 class="titel titel--hell" id="kontakt-titel" data-zeige>Termin nach <em>Vereinbarung</em></h2>
+        <div class="kontakt__direkt" data-zeige>
+          <a class="kontakt__tel" href="tel:+41628221089">062 822 10 89</a>
+          <a class="kontakt__mail" href="mailto:info@physio4youaarau.ch">info@physio4youaarau.ch</a>
+          <p class="kontakt__aerzte">Für Ärztinnen und Ärzte: <a href="mailto:brigitte.hofer@physio-hin.ch">brigitte.hofer@physio-hin.ch</a></p>
+          <p>Physio4you<br>Brigitte Hofer-Hunziker<br>Dossenstrasse 28<br>5000 Aarau</p>
+        </div>
+        <dl class="anreise" data-zeige>
+          <div><dt>Mit der Bahn</dt><dd>S14 Aarau–Schöftland bis Haltestelle Binzenhof, danach 3 Gehminuten</dd></div>
+          <div><dt>Mit dem Bus</dt><dd>Bus Nr. 5 ab Bahnhof Aarau bis Haltestelle Binzenhofstrasse</dd></div>
+          <div><dt>Mit dem Auto</dt><dd>Parkplätze entlang den Quartierstrassen (Blaue Zone)</dd></div>
+        </dl>
+        <a class="karte" href="https://www.google.com/maps/dir/?api=1&amp;destination=Dossenstrasse+28+5000+Aarau" target="_blank" rel="noopener noreferrer" data-zeige>
+          <img src="img/karte-aarau-600.webp" srcset="img/karte-aarau-600.webp 600w, img/karte-aarau-1200.webp 1200w" sizes="(min-width: 62em) 40vw, 92vw" width="600" height="400" loading="lazy" decoding="async" alt="Kartenausschnitt von Aarau mit dem Standort Dossenstrasse 28 im Zelgli-Quartier">
+          <span class="karte__text">Route planen <span aria-hidden="true">↗</span></span>
+        </a>
+        <p class="karte__quelle">Karte: © OpenStreetMap-Mitwirkende</p>
+
+        <form class="formular" id="termin" data-mailto="info@physio4youaarau.ch" data-betreff="Terminanfrage über die Website" data-zeige>
+          <h3 class="formular__titel">Termin<em>anfrage</em></h3>
+          <p class="klein">Das Formular öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht. Ich melde mich danach bei Ihnen. Bitte schreiben Sie keine Diagnosen oder Gesundheitsdaten in die E-Mail, das besprechen wir lieber am Telefon.</p>
+          <div class="feld">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="80" data-mail-feld="Name" aria-describedby="f-name-fehler">
+            <span class="feld__fehler" id="f-name-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-tel">Telefon</label>
+            <input id="f-tel" name="telefon" type="tel" autocomplete="tel" required maxlength="20" data-mail-feld="Telefon" aria-describedby="f-tel-fehler">
+            <span class="feld__fehler" id="f-tel-fehler"></span>
+          </div>
+          <div class="feld feld--breit">
+            <label for="f-was">Worum geht es?</label>
+            <select id="f-was" name="was" data-mail-feld="Anliegen" aria-describedby="f-was-fehler">
+              <option>Physiotherapie mit ärztlicher Verordnung</option>
+              <option>Physiotherapie ohne Verordnung</option>
+              <option>Reflexzonentherapie am Fuss</option>
+              <option>Eine Frage</option>
+            </select>
+            <span class="feld__fehler" id="f-was-fehler"></span>
+          </div>
+          <div class="feld feld--breit">
+            <label for="f-wann">Wann passt es Ihnen?</label>
+            <input id="f-wann" name="wann" type="text" required maxlength="80" placeholder="z. B. Dienstag oder Donnerstag, Nachmittag" data-mail-feld="Wunschzeit" aria-describedby="f-wann-fehler">
+            <span class="feld__fehler" id="f-wann-fehler"></span>
+          </div>
+          <div class="falle" aria-hidden="true">
+            <label for="f-web">Website</label>
+            <input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off" data-falle>
+          </div>
+          <div class="feld feld--breit feld--check">
+            <input id="f-ok" name="ok" type="checkbox" required aria-describedby="f-ok-fehler">
+            <label for="f-ok">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label>
+            <span class="feld__fehler" id="f-ok-fehler"></span>
+          </div>
+          <button class="knopf" type="submit"><span class="knopf__punkt" aria-hidden="true"></span>Anfrage vorbereiten</button>
+          <p class="formular__meldung" data-meldung role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <div class="raster">
+      <p class="fuss__marke"><span class="marke__a">Physio</span><span class="marke__b">4you</span></p>
+      <p>Brigitte Hofer-Hunziker, Dossenstrasse 28, 5000 Aarau<br><a href="tel:+41628221089">062 822 10 89</a> · <a href="mailto:info@physio4youaarau.ch">info@physio4youaarau.ch</a></p>
+      <ul class="fuss__links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+      <p class="fuss__klein">© <span data-jahr>2026</span> Physio4you · Demo-Entwurf, nicht die offizielle Website</p>
+    </div>
+  </footer>
+
+  <div class="leiste" aria-label="Schnellkontakt">
+    <a class="leiste__haupt" href="tel:+41628221089"><span class="knopf__punkt" aria-hidden="true"></span>Anrufen</a>
+    <a class="leiste__neben" href="#termin">Anfrage</a>
+  </div>
+</body>
+</html>
