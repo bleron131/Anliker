@@ -45,8 +45,8 @@ Alle 8 Seiten sind auf Netlify online. Der Name «rosen-winterthur» war bei Net
 | Fascino | nur Anfrage (Stern) | gesendet |
 | Physio4you | nur Anfrage (Stern) | gesendet |
 | Näf-metzg | nur Anfrage (Stern) | gesendet nach Prüfung des Shops (Entwurf war gelöscht, gleicher Text neu gesendet, Shop ergänzt) |
-| Escherwyss Kebab | Angebot | nicht gesendet, Entwurf wurde in Outlook gelöscht |
-| Grob Schreinerei | nur Anfrage (Stern) | nicht gesendet, Entwurf wurde in Outlook gelöscht |
+| Escherwyss Kebab | Angebot | nicht gesendet, auf Wunsch des Nutzers |
+| Grob Schreinerei | nur Anfrage (Stern) | nicht gesendet, auf Wunsch des Nutzers |
 
 ## Design pro Betrieb
 
