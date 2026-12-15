@@ -261,20 +261,20 @@ function shop(h) {
       li.appendChild(wert);
       liste.appendChild(li);
     });
-    var hatWunsch = wunsch && wunsch.value.trim();
+    var hatWunsch = wunsch ? wunsch.value.trim().replace(/\s*\n\s*/g, ", ") : "";
     if (hatWunsch) {
       anzahl += 1;
-      zeilen.push("Diverses Fleisch: siehe Fleischwunsch");
+      zeilen.push("Diverses Fleisch: " + hatWunsch + " (nach Gewicht)");
       var li = document.createElement("li");
       var name = document.createElement("span");
-      name.textContent = "Diverses Fleisch nach Wunsch";
+      name.textContent = "Diverses Fleisch: " + hatWunsch;
       var wert = document.createElement("span");
       wert.textContent = "nach Gewicht";
       li.appendChild(name);
       li.appendChild(wert);
       liste.appendChild(li);
     }
-    if (zeilen.length) zeilen.push("Richtwert total: ca. " + chf(total));
+    if (total > 0) zeilen.push("Richtwert total: ca. " + chf(total) + (hatWunsch ? ", ohne Diverses Fleisch" : ""));
     feld.value = zeilen.length ? "\n" + zeilen.join("\n") : "";
     leer.hidden = anzahl > 0;
     summeZeile.hidden = total === 0;
@@ -284,7 +284,7 @@ function shop(h) {
       leiste.classList.toggle("ist-aktiv", anzahl > 0);
       leiste.querySelector("[data-korb-zahl]").textContent = String(anzahl);
       leiste.querySelector("[data-korb-wort]").textContent = anzahl === 1 ? "Position" : "Positionen";
-      leiste.querySelector("[data-korb-summe-kurz]").textContent = "ca. " + chf(total);
+      leiste.querySelector("[data-korb-summe-kurz]").textContent = total > 0 ? "ca. " + chf(total) : "nach Gewicht";
     }
   };
 

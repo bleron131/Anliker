@@ -466,7 +466,9 @@ body.menu-offen .kopf { background: var(--kohle); color: var(--papier); }
 .menge input::-webkit-outer-spin-button, .menge input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 .menge__einheit { padding: 0 0.3rem 0 0.25rem; font-size: 0.88rem; color: var(--grau); min-width: 2rem; }
 .ist-gewaehlt .menge { border-color: var(--rot); box-shadow: inset 0 0 0 1px var(--rot); }
-.artikel--wunsch textarea { width: 100%; padding: 0.75rem 1rem; border-radius: 14px; border: 1px solid rgba(23, 20, 18, 0.35); background: var(--weiss); resize: vertical; }
+.artikel--wunsch textarea { width: 100%; padding: 0.75rem 1rem; border-radius: 14px; border: 1px solid rgba(23, 20, 18, 0.35); background: var(--weiss); color: var(--kohle); resize: vertical; }
+.artikel--wunsch textarea::placeholder { color: #8a8079; }
+.artikel--wunsch label { font-size: 0.92rem; }
 .artikel--wunsch textarea:focus { outline: none; border-color: var(--rot); box-shadow: 0 0 0 3px rgba(179, 18, 31, 0.2); }
 @media (min-width: 40em) {
   .artikel { grid-template-columns: 8.5rem minmax(0, 1fr) auto; column-gap: 1.5rem; }
