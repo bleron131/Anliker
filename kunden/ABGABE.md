@@ -174,9 +174,11 @@ Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Sl
 - Öffnungszeiten als Wochenbalken auf einer Skala von 8 bis 20 Uhr, mit einer Markierung für die aktuelle Uhrzeit am heutigen Tag.
 - Slideshow «Am Tisch» mit Stimmungsbildern (klar als Stimmungsbilder gekennzeichnet).
 - Reservationsformular mit Prüfung: kein Datum in der Vergangenheit, Montag und Dienstag Ruhetag, Uhrzeit nur in den Öffnungszeiten. Der Betreff der Mail enthält Tag und Uhrzeit.
-- Farben: Kaffee #2a1d17, Creme #f6efe4, Rose #ecd9cf, Bordeaux #7a2632, Messing #a8834b. Schriften: Gloock (Titel), Albert Sans (Text).
+- Logo: vom Nutzer geschicktes Foto des Schaufensters. Schriftzug «ENGEL» und Engel-Zeichnung daraus als Vektor nachgezeichnet (potrace), Ring und «CAFE & APERITIF» neu gesetzt. Als Datei in `img/logo-engel.svg`, auf der Seite oben (Schriftzug) und gross in der Fusszeile.
+- Farben nach dem Logo: Gold #e0b688, Grün #304a3e (Ring), dazu Kaffee #2a1d17 und Creme #f6efe4. Schriften: Gloock (Titel), Albert Sans (Text).
+- Eigenes Foto: das Schaufenster mit Logo und roter Bank, im Abschnitt «Café».
 - Keine Speisekarte mit Preisen, weil keine Quelle sie nennt. Die Seite sagt ehrlich: «Was es gerade gibt, steht vor Ort auf der Karte.»
-- Eigene Fotos: keine gefunden. Kein Instagram-, TikTok- oder Facebook-Profil, auch search.ch und local.ch zeigen keine Fotos. Fotos von Tripadvisor stammen von Gästen und dürfen nicht verwendet werden.
+- Eigene Fotos online: keine gefunden. Kein Instagram-, TikTok- oder Facebook-Profil, auch search.ch und local.ch zeigen keine Fotos. Fotos von Tripadvisor stammen von Gästen und dürfen nicht verwendet werden.
 - Bilder: Pexels (Büşranur Aydın, Adrian Frentescu, Cyprus Eats, Gu Ko, Kilian M, Gabi Corvi), Lizenz im Impressum verlinkt. Fotos aus dem Engel sollen sie ersetzen.
 
 ## Checkliste Runde 2 (Playwright, 375 / 768 / 1440 px, lokal und live)
