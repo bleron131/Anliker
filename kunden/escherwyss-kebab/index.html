@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Escherwyss Kebab Zürich – Kebab, Falafel und Pide an der Hardstrasse 238</title>
+  <meta name="description" content="Escherwyss Kebab an der Hardstrasse 238 in Zürich: Kebab, Falafel, Pide und warme Sandwiches. Grosszügige Portionen, faire Preise, frische Zutaten. Mo–Sa 7 bis 24 Uhr, Sonntag ganztags.">
+  <meta name="theme-color" content="#0f5fa6">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/hero-mobil-960.webp" imagesrcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" imagesizes="100vw" media="(max-width: 47.99em)">
+  <link rel="preload" as="image" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" imagesizes="100vw" media="(min-width: 48em)">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" href="#top" aria-label="Escherwyss Kebab, zum Seitenanfang">
+        <span class="marke__name">Escherwyss</span>
+        <span class="marke__zusatz">Kebab</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#karte">Karte</a></li>
+          <li><a href="#zeiten">Zeiten</a></li>
+          <li><a href="#hier">Standort</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__knopf" href="tel:+41433213777">043 321 37 77</a>
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-knopf__text">Menü</span>
+        <span class="menu-knopf__striche" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <ul class="menu__liste">
+        <li><a href="#karte">Karte</a></li>
+        <li><a href="#zeiten">Zeiten</a></li>
+        <li><a href="#hier">Standort</a></li>
+      </ul>
+      <div class="menu__fuss">
+        <a href="tel:+41433213777">043 321 37 77</a>
+        <p>Hardstrasse 238, 8005 Zürich</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top" aria-labelledby="hero-titel">
+      <picture class="hero__bild">
+        <source media="(max-width: 47.99em)" srcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" sizes="100vw">
+        <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" sizes="100vw" width="1920" height="1080" alt="Kebab im Fladenbrot mit Fleisch, Pommes, Tomaten, Salat und Zwiebeln, vor weissen Sechseck-Fliesen" fetchpriority="high">
+      </picture>
+      <div class="hero__inhalt">
+        <h1 class="hero__titel" id="hero-titel"><span class="hero__zeile1">Von 7 Uhr früh</span> <span class="hero__zeile2">bis Mitternacht.</span></h1>
+        <p class="hero__unter">Kebab, Falafel und Pide an der Hardstrasse&nbsp;238, im Zürcher Westen</p>
+      </div>
+    </section>
+
+    <section class="karte-teil" id="karte" aria-labelledby="karte-titel">
+      <div class="raster">
+        <h2 class="schild" id="karte-titel" data-zeige>Die Karte</h2>
+        <p class="karte-teil__text" data-zeige>Türkisches und nahöstliches Fast Food, schnell gemacht und frisch zubereitet. Für den Hunger am Morgen, über Mittag oder spät am Abend.</p>
+        <ol class="tafel">
+          <li data-zeige><span class="tafel__nr">01</span><span class="tafel__name">Kebab</span></li>
+          <li data-zeige><span class="tafel__nr">02</span><span class="tafel__name">Falafel</span></li>
+          <li data-zeige><span class="tafel__nr">03</span><span class="tafel__name">Pide</span></li>
+          <li data-zeige><span class="tafel__nr">04</span><span class="tafel__name">Warme Sandwiches</span></li>
+        </ol>
+        <figure class="karte-teil__bild" data-zeige>
+          <img src="img/spiess-600.webp" srcset="img/spiess-600.webp 600w, img/spiess-1000.webp 1000w" sizes="(min-width: 62em) 30vw, 80vw" width="600" height="800" loading="lazy" alt="Fleisch am Drehspiess, frisch angeschnitten">
+        </figure>
+        <p class="karte-teil__hinweis" data-zeige>Preise und die ganze Auswahl finden Sie bei uns am Tresen. Oder fragen Sie am Telefon: <a href="tel:+41433213777">043 321 37 77</a>.</p>
+      </div>
+    </section>
+
+    <section class="drei" aria-labelledby="drei-titel">
+      <div class="raster">
+        <h2 class="unsichtbar" id="drei-titel">Was Sie bei uns bekommen</h2>
+        <ul class="drei__liste">
+          <li data-zeige><span>Grosszügige</span> Portionen.</li>
+          <li data-zeige><span>Faire</span> Preise.</li>
+          <li data-zeige><span>Frische</span> Zutaten.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="zeiten-teil" id="zeiten" aria-labelledby="zeiten-titel">
+      <div class="raster">
+        <h2 class="schild" id="zeiten-titel" data-zeige>Offen</h2>
+        <figure class="uhr" data-zeige>
+          <svg class="uhr__bild" viewBox="0 0 200 200" role="img" aria-labelledby="uhr-text" focusable="false">
+            <circle class="uhr__ring" cx="100" cy="100" r="84" />
+            <circle class="uhr__offen" cx="100" cy="100" r="84" pathLength="24" />
+            <g class="uhr__striche">
+              <path d="M100 6v10M100 184v10M6 100h10M184 100h10" />
+            </g>
+            <text class="uhr__zahl" x="100" y="34" text-anchor="middle">0</text>
+            <text class="uhr__zahl" x="170" y="104" text-anchor="middle">6</text>
+            <text class="uhr__zahl" x="100" y="174" text-anchor="middle">12</text>
+            <text class="uhr__zahl" x="30" y="104" text-anchor="middle">18</text>
+            <g class="uhr__zeiger"><path d="M100 100V30" /><circle cx="100" cy="100" r="5" /></g>
+          </svg>
+          <figcaption class="unsichtbar" id="uhr-text">24-Stunden-Uhr: Montag bis Samstag offen von 7 Uhr bis Mitternacht, der Zeiger zeigt die aktuelle Zeit.</figcaption>
+        </figure>
+        <div class="zeiten" data-zeige data-zeiten='{"1":[["07:00","24:00"]],"2":[["07:00","24:00"]],"3":[["07:00","24:00"]],"4":[["07:00","24:00"]],"5":[["07:00","24:00"]],"6":[["07:00","24:00"]],"0":[["00:00","24:00"]]}'>
+          <p class="zeiten__status" data-status role="status"></p>
+          <table class="zeiten__tabelle">
+            <caption class="unsichtbar">Öffnungszeiten</caption>
+            <tbody>
+              <tr data-tag="1"><th scope="row">Montag</th><td>07.00 – 24.00</td></tr>
+              <tr data-tag="2"><th scope="row">Dienstag</th><td>07.00 – 24.00</td></tr>
+              <tr data-tag="3"><th scope="row">Mittwoch</th><td>07.00 – 24.00</td></tr>
+              <tr data-tag="4"><th scope="row">Donnerstag</th><td>07.00 – 24.00</td></tr>
+              <tr data-tag="5"><th scope="row">Freitag</th><td>07.00 – 24.00</td></tr>
+              <tr data-tag="6"><th scope="row">Samstag</th><td>07.00 – 24.00</td></tr>
+              <tr data-tag="0"><th scope="row">Sonntag</th><td>ganztags geöffnet</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="hier" id="hier" aria-labelledby="hier-titel">
+      <div class="raster">
+        <h2 class="schild" id="hier-titel" data-zeige>Hardstrasse 238</h2>
+        <div class="hier__kontakt" data-zeige>
+          <p class="hier__adresse">Hardstrasse 238<br>8005 Zürich</p>
+          <a class="telefon" href="tel:+41433213777">043 321 37 77</a>
+          <p><a class="linie-link" href="mailto:drk4ph3x@msn.com">drk4ph3x@msn.com</a></p>
+          <a class="knopf" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hardstrasse+238%2C+8005+Z%C3%BCrich" target="_blank" rel="noopener noreferrer">Route planen<span class="unsichtbar"> (öffnet Google Maps in neuem Fenster)</span></a>
+        </div>
+        <a class="karte" data-zeige href="https://www.google.com/maps/dir/?api=1&amp;destination=Hardstrasse+238%2C+8005+Z%C3%BCrich" target="_blank" rel="noopener noreferrer">
+          <img src="img/karte-hardstrasse-600.webp" srcset="img/karte-hardstrasse-600.webp 600w, img/karte-hardstrasse-1200.webp 1200w" sizes="(min-width: 62em) 55vw, 100vw" width="600" height="400" loading="lazy" alt="Kartenausschnitt mit der Hardstrasse 238 in Zürich">
+          <span class="unsichtbar">Route auf Google Maps planen (öffnet in neuem Fenster)</span>
+        </a>
+        <p class="karte__quelle">Karte: © OpenStreetMap-Mitwirkende</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <div class="raster">
+      <p class="fuss__marke">Escherwyss <span>Kebab</span></p>
+      <p>Hardstrasse 238, 8005 Zürich<br><a href="tel:+41433213777">043 321 37 77</a> · <a href="mailto:drk4ph3x@msn.com">drk4ph3x@msn.com</a></p>
+      <ul class="fuss__links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+      <p class="fuss__klein">© <span data-jahr>2026</span> Escherwyss Kebab · Demo-Entwurf, nicht die offizielle Website</p>
+    </div>
+  </footer>
+
+  <div class="leiste" aria-label="Schnellkontakt">
+    <a class="leiste__haupt" href="tel:+41433213777">Anrufen</a>
+    <a class="leiste__neben" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hardstrasse+238%2C+8005+Z%C3%BCrich" target="_blank" rel="noopener noreferrer">Route</a>
+  </div>
+</body>
+</html>
