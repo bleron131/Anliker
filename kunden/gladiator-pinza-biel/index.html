@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Gladiator Pinza Biel/Bienne – Pinza Romana zum Mitnehmen und Liefern</title>
+  <meta name="description" content="Gladiator Pinza an der Murtenstrasse 7 in Biel/Bienne: Pinza Romana aus Weizen-, Soja- und Reismehl, bis zu 72 Stunden Gärzeit. Luftig, knusprig, leicht verdaulich. Take-away und Lieferservice.">
+  <meta name="theme-color" content="#1b1b1b">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/hero-mobil-960.webp" imagesrcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" imagesizes="100vw" media="(max-width: 47.99em)">
+  <link rel="preload" as="image" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" imagesizes="100vw" media="(min-width: 48em)">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" href="#top" aria-label="Gladiator Pinza, zum Seitenanfang">
+        <span class="marke__name">Gladiator</span>
+        <span class="marke__zusatz">Pinza</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#pinza"><span class="nav__nr">I</span>Pinza</a></li>
+          <li><a href="#teig"><span class="nav__nr">II</span>72 Stunden</a></li>
+          <li><a href="#belag"><span class="nav__nr">III</span>Belag</a></li>
+          <li><a href="#bestellen"><span class="nav__nr">IV</span>Bestellen</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__knopf" href="tel:+41323332504">032 333 25 04</a>
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-knopf__text">Menü</span>
+        <span class="menu-knopf__striche" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <ul class="menu__liste">
+        <li><a href="#pinza"><span class="nav__nr">I</span>Pinza</a></li>
+        <li><a href="#teig"><span class="nav__nr">II</span>72 Stunden</a></li>
+        <li><a href="#belag"><span class="nav__nr">III</span>Belag</a></li>
+        <li><a href="#bestellen"><span class="nav__nr">IV</span>Bestellen</a></li>
+      </ul>
+      <div class="menu__fuss">
+        <a href="tel:+41323332504">032 333 25 04</a>
+        <p>Murtenstrasse 7, 2502 Biel/Bienne</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top" aria-labelledby="hero-titel">
+      <picture class="hero__bild">
+        <source media="(max-width: 47.99em)" srcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" sizes="100vw">
+        <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" sizes="100vw" width="1920" height="1080" alt="Lange, rechteckige Pinse mit verschiedenen Belägen liegen auf Holzbrettern in einer Glasvitrine" fetchpriority="high">
+      </picture>
+      <div class="hero__inhalt">
+        <h1 class="hero__titel" id="hero-titel">Bis zu 72 Stunden<br><em>Geduld.</em></h1>
+        <p class="hero__zeile">Pinza Romana zum Mitnehmen, an der Murtenstrasse&nbsp;7 in Biel/Bienne</p>
+      </div>
+    </section>
+
+    <section class="pinza" id="pinza" aria-labelledby="pinza-titel">
+      <div class="raster">
+        <p class="kapitel" data-zeige><span>I</span>Die Pinza</p>
+        <h2 class="pinza__titel" id="pinza-titel" data-zeige>Keine Pizza. Eine Pinza&nbsp;Romana: <em>luftig, knusprig und leicht verdaulich.</em></h2>
+        <p class="pinza__text" data-zeige>Der Unterschied liegt im Teig. Wir mischen drei Mehle und lassen ihn lange ruhen. So wird der Boden innen locker und aussen knusprig, und er liegt nicht schwer im Magen.</p>
+        <ol class="mehle" aria-label="Die drei Mehle im Teig: Weizen, Soja und Reis">
+          <li data-zeige><span class="mehle__nr">1</span><strong>Weizen</strong></li>
+          <li data-zeige><span class="mehle__nr">2</span><strong>Soja</strong></li>
+          <li data-zeige><span class="mehle__nr">3</span><strong>Reis</strong></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="teig" id="teig" aria-labelledby="teig-titel">
+      <div class="raster">
+        <p class="kapitel kapitel--hell" data-zeige><span>II</span>Die Gärzeit</p>
+        <h2 class="teig__zahl" id="teig-titel" data-zeige><span class="teig__ziffer" data-zahl="72">72</span><span class="teig__einheit">Stunden</span></h2>
+        <p class="teig__text" data-zeige>So lange darf unser Teig gehen, bevor er in den Ofen kommt. Die Zeit ist die wichtigste Zutat.</p>
+        <div class="uhr" data-zeige aria-hidden="true">
+          <div class="uhr__linie"><span class="uhr__fuellung"></span></div>
+          <ol class="uhr__marken">
+            <li><span>0 h</span>Teig mischen</li>
+            <li><span>24 h</span>ruhen</li>
+            <li><span>48 h</span>ruhen</li>
+            <li><span>72 h</span>in den Ofen</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="belag" id="belag" aria-labelledby="belag-titel">
+      <div class="raster">
+        <p class="kapitel" data-zeige><span>III</span>Der Belag</p>
+        <figure class="belag__bild" data-zeige>
+          <img src="img/ofen-800.webp" srcset="img/ofen-800.webp 800w, img/ofen-1400.webp 1400w" sizes="(min-width: 62em) 58vw, 100vw" width="800" height="450" loading="lazy" alt="Ein Teigboden backt im Ofen, daneben brennt das Feuer">
+        </figure>
+        <h2 class="titel" id="belag-titel" data-zeige>Von klassisch<br><em>bis kreativ.</em></h2>
+        <p class="belag__text" data-zeige>Auf den Boden kommt, was Sie mögen: die bekannten Klassiker oder etwas Neues. Welche Pinse es heute gibt, sagen wir Ihnen gerne am Telefon.</p>
+        <a class="knopf" href="tel:+41323332504" data-zeige>Jetzt anrufen</a>
+      </div>
+    </section>
+
+    <section class="bestellen" id="bestellen" aria-labelledby="bestellen-titel">
+      <div class="raster">
+        <p class="kapitel" data-zeige><span>IV</span>Bestellen</p>
+        <h2 class="titel" id="bestellen-titel" data-zeige>Mitnehmen<br><em>oder liefern lassen.</em></h2>
+        <div class="bestellen__wege" data-zeige>
+          <div class="weg">
+            <p class="weg__titel">Take-away</p>
+            <p>Anrufen, bestellen und an der Murtenstrasse&nbsp;7 abholen.</p>
+          </div>
+          <div class="weg">
+            <p class="weg__titel">Lieferservice</p>
+            <p>Wir bringen die Pinza zu Ihnen. Fragen Sie bei der Bestellung nach.</p>
+          </div>
+        </div>
+        <div class="kontakt" data-zeige>
+          <a class="telefon" href="tel:+41323332504">032 333 25 04</a>
+          <p><a class="linie-link" href="mailto:gladiatorpinza@gmail.com">gladiatorpinza@gmail.com</a></p>
+          <p class="kontakt__adresse">Murtenstrasse 7<br>2502 Biel/Bienne</p>
+        </div>
+        <div class="zeiten" data-zeige data-zeiten='{"1":[["10:00","14:00"]],"2":[["10:00","14:00"],["17:00","22:30"]],"3":[["10:00","14:00"],["17:00","22:30"]],"4":[["10:00","14:00"],["17:00","22:30"]],"5":[["10:00","14:00"],["17:00","22:30"]],"6":[["10:00","14:00"],["17:00","22:30"]],"0":[["17:00","23:00"]]}'>
+          <p class="zeiten__status" data-status role="status"></p>
+          <table class="zeiten__tabelle">
+            <caption class="unsichtbar">Öffnungszeiten</caption>
+            <tbody>
+              <tr data-tag="1"><th scope="row">Montag</th><td>10.00 – 14.00</td></tr>
+              <tr data-tag="2"><th scope="row">Dienstag</th><td>10.00 – 14.00 · 17.00 – 22.30</td></tr>
+              <tr data-tag="3"><th scope="row">Mittwoch</th><td>10.00 – 14.00 · 17.00 – 22.30</td></tr>
+              <tr data-tag="4"><th scope="row">Donnerstag</th><td>10.00 – 14.00 · 17.00 – 22.30</td></tr>
+              <tr data-tag="5"><th scope="row">Freitag</th><td>10.00 – 14.00 · 17.00 – 22.30</td></tr>
+              <tr data-tag="6"><th scope="row">Samstag</th><td>10.00 – 14.00 · 17.00 – 22.30</td></tr>
+              <tr data-tag="0"><th scope="row">Sonntag</th><td>17.00 – 23.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <a class="karte" data-zeige href="https://www.google.com/maps/dir/?api=1&amp;destination=Murtenstrasse+7%2C+2502+Biel%2FBienne" target="_blank" rel="noopener noreferrer">
+          <img src="img/karte-murtenstrasse-600.webp" srcset="img/karte-murtenstrasse-600.webp 600w, img/karte-murtenstrasse-1200.webp 1200w" sizes="(min-width: 62em) 45vw, 100vw" width="600" height="400" loading="lazy" alt="Kartenausschnitt mit der Murtenstrasse 7 in Biel/Bienne">
+          <span class="karte__text">Route planen<span class="unsichtbar"> (öffnet Google Maps in neuem Fenster)</span></span>
+        </a>
+        <p class="karte__quelle">Karte: © OpenStreetMap-Mitwirkende</p>
+        <div class="fr" lang="fr" data-zeige>
+          <p class="fr__titel">En bref</p>
+          <p>Pinza romaine à base de farines de blé, de soja et de riz, levée jusqu’à 72&nbsp;heures. À l’emporter et en livraison. Rue de Morat&nbsp;7, 2502 Bienne.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <div class="raster">
+      <p class="fuss__marke">Gladiator <span>Pinza</span></p>
+      <p>Murtenstrasse 7, 2502 Biel/Bienne<br><a href="tel:+41323332504">032 333 25 04</a> · <a href="mailto:gladiatorpinza@gmail.com">gladiatorpinza@gmail.com</a></p>
+      <ul class="fuss__links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+      <p class="fuss__klein">© <span data-jahr>2026</span> Gladiator Pinza · Demo-Entwurf, nicht die offizielle Website</p>
+    </div>
+  </footer>
+
+  <div class="leiste" aria-label="Schnellkontakt">
+    <a class="leiste__haupt" href="tel:+41323332504">Bestellen</a>
+    <a class="leiste__neben" href="https://www.google.com/maps/dir/?api=1&amp;destination=Murtenstrasse+7%2C+2502+Biel%2FBienne" target="_blank" rel="noopener noreferrer">Route</a>
+  </div>
+</body>
+</html>
