@@ -46,3 +46,4 @@ Der Nutzer brauchte 4 Runden, bis es passte. Diese Punkte gleich in Version 1 um
 ### Veröffentlichung
 21. Das Hochladen auf Netlify braucht die Freigabe des Nutzers. Früh fragen, damit die Links in den Mails beim Prüfen schon funktionieren.
 22. Nie auf die alte Website oder einen alten Shop verlinken. Shop, PDFs, Logos und Downloads gehören in die neue Seite: Produkte mit Preisen auslesen (bei Odoo-Shops zuerst Abholort, Tag und Empfehlung wählen, sonst bleibt die Liste leer), Bestellung als mailto-Formular, Dokumente lokal in `dokumente/`. Erlaubte externe Links: nur Routenplanung und Lizenz- oder Quellenangaben.
+23. CSS und JS werden eine Woche im Browser gespeichert. Deshalb immer mit Versionsnummer einbinden (`css/style.css?v=2`) und die Nummer bei jeder Änderung erhöhen. Sonst sieht der Nutzer nach einem Update eine Seite ohne die neuen Stile.
