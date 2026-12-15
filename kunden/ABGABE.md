@@ -10,15 +10,15 @@ Vor den E-Mail-Entwürfen habe ich jeden Betrieb auf local.ch geprüft. **Vier B
 | Betrieb | Stern | E-Mail erlaubt? |
 |---|---|---|
 | Garage Moscaroli, Uster | nein | ja, Entwurf liegt in Outlook |
-| Coiffeur Fascino, Winterthur | **ja** | **nein** |
-| Physio4you, Aarau | **ja** | **nein** |
-| Näf-metzg AG, Mosnang | **ja** (Eintrag Mosnang) | **nein** |
-| Grob Schreinerei AG, Frauenfeld | **ja** | **nein** |
+| Coiffeur Fascino, Winterthur | **ja** | nur Anfrage (wie bei Stefan Metzger) |
+| Physio4you, Aarau | **ja** | nur Anfrage (wie bei Stefan Metzger) |
+| Näf-metzg AG, Mosnang | **ja** (Eintrag Mosnang) | nur Anfrage (wie bei Stefan Metzger) |
+| Grob Schreinerei AG, Frauenfeld | **ja** | nur Anfrage (wie bei Stefan Metzger) |
 | Rosen Restaurant Pizzeria, Winterthur | nein | ja, Entwurf liegt in Outlook |
 | Gladiator Pinza, Biel/Bienne | nein | ja, Entwurf liegt in Outlook |
 | Escherwyss Kebab, Zürich | nein | ja, Entwurf liegt in Outlook |
 
-Nach UWG Art. 3 Abs. 1 lit. u ist Werbung an Personen mit diesem Vermerk unlauter. Ein Angebot für eine Website ist Werbung. Deshalb gibt es für die vier markierten Betriebe **keinen Entwurf**. Die Websites bleiben als Arbeitsproben im Portfolio.
+Nach UWG Art. 3 Abs. 1 lit. u ist Werbung an Personen mit diesem Vermerk unlauter. Ein Angebot für eine Website ist Werbung. Deshalb bekommen die vier markierten Betriebe kein Angebot. Sie bekommen nur eine kurze Anfrage nach dem Muster der Mail an Stefan Metzger: ob ich den Link zur Vorschau senden darf, ohne Preis und ohne Link. Erst nach einem Ja gehen Link und Preis raus.
 
 ## Übersicht
 
