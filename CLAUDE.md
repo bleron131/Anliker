@@ -49,4 +49,4 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Offen (Platzhalter):** Bürozeiten (Mo–Fr, Sa/So; weder alte Seite noch Verzeichnisse nennen sie), vertretungsberechtigte Personen, UID/Handelsregister, MWST-Nr., ESTI-Bewilligung, Hosting-Anbieter, E-Mail-Anbieter.
 - **Animationen (V2):** Licht-an-Text im Intro, Stromimpuls in den Adern, gelber Störungs-Block, Stromkreis-Ablauf, Messskala für Kontrollperioden, Bild-Aufdeckung, Hero-Parallaxe, Telefonnummer ziffernweise.
 - **Formen (V3):** weicher: eingerückte Tafeln mit grossem Radius, runde Bilder, Pillen-Knöpfe mit rundem Symbol-Punkt, schwebende Handy-Leiste, weiche Formularfelder, Titel breiter (66–70 %).
-- **Status:** Demo-Entwurf V4 fertig und getestet (Dezember 2026), Betrieb noch nicht kontaktiert.
+- **Status:** Demo-Entwurf V4 fertig und getestet. Kontakt: 15.12.2026 angerufen (nicht erreicht), danach E-Mail nach Vorlage gesendet (Website CHF 490.–, online stellen gratis, Hosting freiwillig CHF 90.–/Monat). Vorschau bis ca. 22.12.2026 online lassen, dann ohne Rückmeldung offline nehmen.
