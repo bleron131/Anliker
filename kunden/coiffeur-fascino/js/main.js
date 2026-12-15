@@ -210,4 +210,40 @@ window.__seite = function (h) {
       zeile.style.transitionDelay = (0.15 + i * 0.045).toFixed(3) + "s";
     });
   });
+
+  /* Fotos aus dem Salon: endlos durchlaufende Slideshow.
+     Die Liste wird einmal kopiert (für Screenreader versteckt), dann läuft sie um genau eine Länge weiter. */
+  var streifen = document.querySelector(".streifen");
+  var liste = streifen && streifen.querySelector(".streifen__liste");
+  var knopf = streifen && streifen.querySelector(".streifen__knopf");
+  if (!liste) return;
+  var originale = h.alle("li", liste);
+  originale.forEach(function (li) {
+    var kopie = li.cloneNode(true);
+    kopie.setAttribute("aria-hidden", "true");
+    var bild = kopie.querySelector("img");
+    if (bild) bild.alt = "";
+    liste.appendChild(kopie);
+  });
+  liste.removeAttribute("tabindex");
+  liste.setAttribute("aria-label", "Fotos aus dem Salon, laufen automatisch durch");
+  streifen.style.setProperty("--streifen-dauer", (originale.length * 6) + "s");
+  var luecke = function () { streifen.style.setProperty("--streifen-luecke", (parseFloat(window.getComputedStyle(liste).columnGap) || 0) + "px"); };
+  luecke();
+  window.addEventListener("resize", luecke);
+  streifen.classList.add("streifen--laeuft");
+  if (knopf) {
+    knopf.hidden = false;
+    knopf.addEventListener("click", function () {
+      var pause = streifen.classList.toggle("streifen--pause");
+      knopf.setAttribute("aria-pressed", pause ? "true" : "false");
+      knopf.textContent = pause ? "Weiterlaufen" : "Anhalten";
+    });
+  }
+  /* Ausserhalb des Bildschirms anhalten, spart Akku */
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (e) {
+      liste.style.animationPlayState = e[0].isIntersecting ? "" : "paused";
+    }).observe(streifen);
+  }
 };

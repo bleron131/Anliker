@@ -168,10 +168,19 @@ body.menu-offen .kopf { background: var(--espresso); color: var(--seta); }
 .salon .titel { margin-bottom: 1rem; }
 .salon__text { color: var(--grau); max-width: 36ch; margin-bottom: 2.5rem; }
 @media (min-width: 62em) { .salon .titel { grid-column: 1 / 8; } .salon__text { grid-column: 9 / 13; align-self: end; margin-bottom: 3rem; } }
-.streifen__liste { display: flex; gap: clamp(0.75rem, 1.6vw, 1.5rem); overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 var(--rand) 1.25rem; scrollbar-width: thin; scrollbar-color: var(--ottone) transparent; }
-.streifen__liste li { flex: 0 0 auto; width: clamp(11rem, 42vw, 17rem); scroll-snap-align: start; }
-.streifen__liste li:nth-child(even) { margin-top: 2.5rem; }
+.streifen__liste { display: flex; gap: clamp(0.9rem, 1.8vw, 1.75rem); overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 var(--rand) 1.25rem; scrollbar-width: thin; scrollbar-color: var(--ottone) transparent; }
+.streifen__liste li { flex: 0 0 auto; width: clamp(15rem, 66vw, 23rem); scroll-snap-align: start; }
+.streifen__liste li:nth-child(even) { margin-top: 3rem; }
 .streifen__liste img { border-radius: 999px 999px 16px 16px; width: 100%; aspect-ratio: 9 / 14; object-fit: cover; }
+/* Mit JavaScript: der Streifen läuft langsam und endlos durch, wie eine Slideshow */
+.streifen--laeuft { overflow: hidden; }
+.streifen--laeuft .streifen__liste { width: max-content; overflow: visible; scroll-snap-type: none; padding: 0; animation: streifen-lauf var(--streifen-dauer, 70s) linear infinite; }
+.streifen--laeuft:hover .streifen__liste, .streifen--laeuft .streifen__liste:focus-within, .streifen--laeuft .streifen__liste:focus, .streifen--pause .streifen__liste { animation-play-state: paused; }
+@keyframes streifen-lauf { to { transform: translateX(calc(-50% - var(--streifen-luecke, 0px) / 2)); } }
+.streifen__steuerung { margin-top: 1.5rem; }
+.streifen__knopf { justify-self: start; background: none; border: 1px solid var(--linie); border-radius: 999px; padding: 0.55rem 1.2rem; min-height: 2.75rem; font-size: 0.9rem; cursor: pointer; color: var(--espresso, inherit); }
+.streifen__knopf:hover { border-color: currentColor; }
+@media (min-width: 62em) { .streifen__liste li:nth-child(even) { margin-top: 4.5rem; } }
 
 /* Team-Wochenplan */
 .team { padding-block: clamp(3rem, 7vw, 6rem) clamp(5rem, 11vw, 9rem); }
