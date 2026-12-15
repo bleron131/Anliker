@@ -48,3 +48,10 @@ Der Nutzer brauchte 4 Runden, bis es passte. Diese Punkte gleich in Version 1 um
 22. Nie auf die alte Website oder einen alten Shop verlinken. Shop, PDFs, Logos und Downloads gehören in die neue Seite: Produkte mit Preisen auslesen (bei Odoo-Shops zuerst Abholort, Tag und Empfehlung wählen, sonst bleibt die Liste leer), Bestellung als mailto-Formular, Dokumente lokal in `dokumente/`. Erlaubte externe Links: nur Routenplanung und Lizenz- oder Quellenangaben.
 23. CSS und JS werden eine Woche im Browser gespeichert. Deshalb immer mit Versionsnummer einbinden (`css/style.css?v=2`) und die Nummer bei jeder Änderung erhöhen. Sonst sieht der Nutzer nach einem Update eine Seite ohne die neuen Stile.
 24. Ein Shop besteht nicht nur aus der Produktliste. Auch die Auswahl vor dem Einkauf nachbauen (Abholort, Tag, Menü) und gut sichtbar anzeigen. Ausserdem prüfen, ob je nach Auswahl andere Produkte erscheinen (bei Näf: Tischgrill bringt Chipolata, Kalbs-Burgerli und Speck).
+
+### Runde 2 (Häller, Engel)
+25. Nur Betriebe nehmen, deren Website wirklich schlecht aussieht (Rückmeldung des Nutzers: «darf nicht schon gut aussehen, sonst lohnt es sich nicht»). Zuerst mit dem Prüfskript bewerten (kein HTTPS, kein Viewport, Tabellen, Flash, kein Impressum), dann ansehen.
+26. Ausserdem prüfen, ob der Betrieb zu einer Firma gehört, die schon eine gute Website hat (z. B. Bäckerei-Filiale).
+27. Unsplash blockiert inzwischen automatische Downloads. Pexels geht über `images.pexels.com`, die Namen der Fotografen per Websuche holen und im Impressum nennen.
+28. Bei laufenden Bildbändern (Slideshow) den Überlauf-Test auf `document.scrollWidth` stützen, nicht auf einzelne Elemente, sonst meldet er die geklonten Bilder als Fehler.
+29. Öffnungszeiten als Grafik (Balken pro Tag) und ein «Jetzt offen»-Hinweis kommen gut an und brauchen nur echte Zeiten aus local.ch.

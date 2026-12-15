@@ -127,3 +127,68 @@ Bekannte Restmeldungen im Test: absichtlich überbreite Elemente in Containern m
 ## Bildquellen
 
 Alle Fremdfotos stammen von Unsplash (Lizenz: https://unsplash.com/license) und stehen mit Fotograf und Link im Impressum der jeweiligen Seite. Eigene Fotos der Betriebe stammen von ihren bisherigen Websites. Kartenausschnitte: © OpenStreetMap-Mitwirkende (ODbL).
+
+---
+
+# Runde 2: 2 weitere Demo-Websites (15.12.2026)
+
+Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Slideshow-Idee weiterführen und neue Ideen einbauen. Beide haben bei local.ch **keinen** Stern «Wünscht keine Werbung».
+
+| # | Betrieb | Branche | Ort | Alte Website | Vorschau-URL | Stil |
+|---|---|---|---|---|---|---|
+| 9 | Häller Schreiner AG | Schreinerei | Schaffhausen SH | haellerschreiner.ch | https://haeller-schreiner.netlify.app | präzise, kräftig, handwerklich |
+| 10 | Engel Café & Aperitif | Café | Rapperswil SG | keine | https://engel-cafe-rapperswil.netlify.app | gemütlich, altstädtisch, warm |
+
+### Stand der Mails
+
+| Betrieb | Mail | Stand |
+|---|---|---|
+| Häller Schreiner AG | Angebot mit Link und Preis, mit Telefonnummer, an schreiner_haeller@hotmail.com | Entwurf in Outlook, nicht gesendet |
+| Engel Café | Angebot mit Link und Preis, ohne Telefonnummer, an sonja_fasswald@gmx.at (einzige Adresse bei local.ch) | Entwurf in Outlook, nicht gesendet |
+
+## Häller Schreiner AG, Schaffhausen
+
+**Analyse der alten Website (haellerschreiner.ch)**
+- Kein HTTPS, kein Viewport: auf dem Handy winzig und nicht bedienbar.
+- Navigation und Galerie mit Flash, das kein Browser mehr abspielt. Mehrere Kategorieseiten bleiben deshalb leer.
+- Aufbau mit Tabellen, Design deutlich vor 2015.
+- Kein Impressum, keine Datenschutzerklärung.
+- Gut und übernommen: die echten Fotos der Küchen, Schränke, Türen und Innenausbauten, die Teamfotos, der Text zu den Glutz-Sicherheitsprodukten, Rot als Firmenfarbe.
+- Kunden: Hausbesitzer, Verwaltungen und Architekten in der Region. Sie wollen sehen, was die Schreinerei gebaut hat, und anfragen.
+- Ziel: anrufen oder eine Projektanfrage schreiben.
+
+**Konzept und Ideen**
+- Werkstatt-Slideshow «Arbeiten»: 21 echte Fotos laufen als Band durch, mit Filter nach Küchen, Schränken, Türen, Innenausbau und Möbeln. Jedes Foto öffnet sich gross in einer Lupe mit Pfeiltasten.
+- Leistungsverzeichnis: Beim Zeigen auf eine Leistung wechselt das Vorschaubild, ein Klick filtert die Slideshow.
+- Sicherheit: roter Abschnitt mit einem Riegel, der beim Scrollen zuschiebt.
+- Fortschrittslinie oben, Team mit allen 9 Personen von der alten Seite, Kartenausschnitt mit Link «Route planen».
+- Farben: Rot #d40a1e, Graphit #18181a, Kalk #f4f1ec, Ahorn #e8dccb, Nuss #5a4636. Schriften: Familjen Grotesk (Titel und Text), Martian Mono (Zahlen, Masse).
+- Quellen: Texte, Fotos und Team von der alten Website, Bürozeiten von local.ch, Firmendaten aus dem Handelsregister (Zefix, CHE-260.034.096).
+
+## Engel Café & Aperitif, Rapperswil
+
+**Ausgangslage:** keine Website. Daten von local.ch (Öffnungszeiten, Telefon, E-Mail, Merkmale: Terrasse mit Blick auf Engelplatz und Schloss, hausgemachte Kuchen, Apfelstrudel, Kaffee, Hunde willkommen) und Reiseportalen (Weinbar, Aperitif). Kein Handelsregistereintrag.
+
+**Konzept und Ideen**
+- Hero mit «Jetzt offen / Jetzt geschlossen» aus den echten Öffnungszeiten.
+- Öffnungszeiten als Wochenbalken auf einer Skala von 8 bis 20 Uhr, mit einer Markierung für die aktuelle Uhrzeit am heutigen Tag.
+- Slideshow «Am Tisch» mit Stimmungsbildern (klar als Stimmungsbilder gekennzeichnet).
+- Reservationsformular mit Prüfung: kein Datum in der Vergangenheit, Montag und Dienstag Ruhetag, Uhrzeit nur in den Öffnungszeiten. Der Betreff der Mail enthält Tag und Uhrzeit.
+- Farben: Kaffee #2a1d17, Creme #f6efe4, Rose #ecd9cf, Bordeaux #7a2632, Messing #a8834b. Schriften: Gloock (Titel), Albert Sans (Text).
+- Keine Speisekarte mit Preisen, weil keine Quelle sie nennt. Die Seite sagt ehrlich: «Was es gerade gibt, steht vor Ort auf der Karte.»
+- Bilder: Pexels (Büşranur Aydın, Adrian Frentescu, Cyprus Eats, Gu Ko, Kilian M, Gabi Corvi), Lizenz im Impressum verlinkt. Fotos aus dem Engel sollen sie ersetzen.
+
+## Checkliste Runde 2 (Playwright, 375 / 768 / 1440 px, lokal und live)
+
+| Punkt | Häller | Engel |
+|---|---|---|
+| Handy, Tablet, Desktop | ✅ | ✅ |
+| Hero, Navigation, Handy-Menü | ✅ | ✅ |
+| Slideshow, Filter, Lupe / Wochenbalken | ✅ | ✅ |
+| Formular (Pflichtfelder, Honeypot, mailto) | ✅ | ✅ inkl. Ruhetag und Zeitfenster |
+| Keine externen Anfragen | ✅ | ✅ |
+| CSP aktiv | ✅ | ✅ |
+| Impressum, Datenschutz ohne Platzhalter | ✅ | ✅ |
+| Kein Link auf alte Seite oder fremde Shops | ✅ | ✅ |
+
+Hinweis: Auf allen Netlify-Seiten meldet die Konsole einen blockierten Inline-Stil. Er kommt von einem kleinen unsichtbaren Netlify-Rahmen, nicht von der Website. Die CSP blockiert ihn, sichtbar ist nichts.

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Engel Café &amp; Aperitif – am Engelplatz in der Altstadt Rapperswil</title>
+  <meta name="description" content="Engel Café &amp; Aperitif am Engelplatz 8 in Rapperswil: hausgemachte Kuchen, Apfelstrudel, Kaffee und Aperitif, Terrasse mit Blick aufs Schloss. Mittwoch bis Sonntag geöffnet, Tel. 055 210 86 40.">
+  <meta name="theme-color" content="#2a1d17">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=1">
+  <script src="js/main.js?v=1"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" href="#top" aria-label="Engel Café und Aperitif, zum Seitenanfang">
+        <span class="marke__name">Engel</span>
+        <span class="marke__zusatz">Café &amp; Aperitif</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#cafe">Café</a></li>
+          <li><a href="#terrasse">Terrasse</a></li>
+          <li><a href="#zeiten">Öffnungszeiten</a></li>
+          <li><a href="#reservieren">Reservieren</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__knopf" href="tel:+41552108640">055 210 86 40</a>
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-knopf__text">Menü</span>
+        <span class="menu-knopf__striche" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <ul class="menu__liste">
+        <li><a href="#cafe">Café</a></li>
+        <li><a href="#terrasse">Terrasse</a></li>
+        <li><a href="#zeiten">Öffnungszeiten</a></li>
+        <li><a href="#reservieren">Reservieren</a></li>
+        <li><a href="#anfahrt">Anfahrt</a></li>
+      </ul>
+      <div class="menu__fuss">
+        <a href="tel:+41552108640">055 210 86 40</a>
+        <p>Engelplatz 8, 8640 Rapperswil</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top" aria-labelledby="hero-titel">
+      <picture class="hero__bild">
+        <source media="(max-width: 47.99em)" srcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" sizes="100vw">
+        <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1200" alt="Zwei Cappuccino und ein Stück Schokoladenkuchen auf einem runden Marmortisch am Fenster" fetchpriority="high">
+      </picture>
+      <div class="hero__inhalt">
+        <p class="hero__ort">Engelplatz · Altstadt Rapperswil</p>
+        <h1 class="hero__titel" id="hero-titel">Kuchen, Kaffee und ein Glas am <em>Engelplatz.</em></h1>
+      </div>
+      <div class="hero__status" data-zeiten='{"3":[["09:00","19:00"]],"4":[["09:00","19:00"]],"5":[["09:00","19:00"]],"6":[["09:00","19:00"]],"0":[["10:00","17:00"]]}'>
+        <span class="hero__punkt" aria-hidden="true"></span><span data-status>Mittwoch bis Sonntag geöffnet</span>
+      </div>
+    </section>
+
+    <section class="cafe" id="cafe" aria-labelledby="cafe-titel">
+      <div class="cafe__raster">
+        <h2 class="cafe__titel" id="cafe-titel" data-zeige>Ein Café mitten in der Altstadt.</h2>
+        <div class="cafe__text" data-zeige>
+          <p class="gross">Am Engelplatz in Rapperswil gibt es hausgemachte Kuchen, Apfelstrudel und guten Kaffee. Zum Aperitif steht ein Glas Wein bereit.</p>
+          <p>Bei schönem Wetter sitzen Sie auf der Terrasse mit Blick über den Platz bis zum Schloss. Hunde sind herzlich willkommen.</p>
+        </div>
+        <ul class="angebot" data-zeige>
+          <li><span class="angebot__name">Kaffee</span><span class="angebot__text">zum Kuchen oder einfach so</span></li>
+          <li><span class="angebot__name">Hausgemachte Kuchen</span><span class="angebot__text">aus der eigenen Küche</span></li>
+          <li><span class="angebot__name">Apfelstrudel</span><span class="angebot__text">hausgemacht, zum Kaffee am Nachmittag</span></li>
+          <li><span class="angebot__name">Aperitif</span><span class="angebot__text">ein Glas Wein, drinnen oder auf der Terrasse</span></li>
+        </ul>
+        <p class="cafe__hinweis" data-zeige>Was es gerade gibt, steht vor Ort auf der Karte. Fragen Sie auch gern am Telefon nach.</p>
+      </div>
+    </section>
+
+    <section class="tisch" aria-labelledby="tisch-titel">
+      <div class="tisch__kopf">
+        <h2 class="abschnitt-titel" id="tisch-titel">Am Tisch</h2>
+        <button class="streifen__knopf" type="button" aria-pressed="false" hidden>Anhalten</button>
+      </div>
+      <div class="streifen">
+        <ul class="streifen__liste" tabindex="0" aria-label="Fotos aus dem Café, seitlich scrollen">
+          <li><figure><img src="img/strudel-600.webp" srcset="img/strudel-600.webp 600w, img/strudel-1000.webp 1000w" sizes="(min-width: 48em) 24rem, 70vw" width="600" height="750" loading="lazy" alt="Apfelstrudel mit Puderzucker auf einem weissen Teller"><figcaption>Apfelstrudel</figcaption></figure></li>
+          <li><figure><img src="img/kaffee-600.webp" srcset="img/kaffee-600.webp 600w, img/kaffee-1000.webp 1000w" sizes="(min-width: 48em) 24rem, 70vw" width="600" height="750" loading="lazy" alt="Cappuccino und Schokoladenkuchen am Fenster"><figcaption>Kaffee am Fenster</figcaption></figure></li>
+          <li><figure><img src="img/kuchen-600.webp" srcset="img/kuchen-600.webp 600w, img/kuchen-1000.webp 1000w" sizes="(min-width: 48em) 24rem, 70vw" width="600" height="750" loading="lazy" alt="Stück Kuchen mit Creme neben einer grünen Tasse Cappuccino"><figcaption>Kuchen zum Kaffee</figcaption></figure></li>
+          <li><figure><img src="img/see-600.webp" srcset="img/see-600.webp 600w, img/see-1000.webp 1000w" sizes="(min-width: 48em) 24rem, 70vw" width="600" height="750" loading="lazy" alt="Blick vom Schlosshügel auf den Seeweg und den Zürichsee"><figcaption>Spaziergang am See</figcaption></figure></li>
+          <li><figure><img src="img/tisch-600.webp" srcset="img/tisch-600.webp 600w, img/tisch-1000.webp 1000w" sizes="(min-width: 48em) 24rem, 70vw" width="600" height="750" loading="lazy" alt="Runder Café-Tisch von oben mit Kuchen, Kaffee und Saft"><figcaption>Nachmittag im Café</figcaption></figure></li>
+        </ul>
+      </div>
+      <p class="tisch__hinweis">Stimmungsbilder. Fotos aus dem Engel folgen.</p>
+    </section>
+
+    <section class="terrasse" id="terrasse" aria-labelledby="terrasse-titel">
+      <div class="terrasse__tafel">
+        <figure class="terrasse__bild" data-zeige>
+          <img src="img/rosengarten-1000.webp" srcset="img/rosengarten-600.webp 600w, img/rosengarten-1000.webp 1000w" sizes="(min-width: 62em) 40vw, 100vw" width="1000" height="1250" loading="lazy" alt="Rosengarten mit Weinberg unterhalb des Schlosses Rapperswil">
+        </figure>
+        <div class="terrasse__text" data-zeige>
+          <p class="kicker">Die Terrasse</p>
+          <h2 id="terrasse-titel">Mit Blick auf den Engelplatz und das Schloss.</h2>
+          <p>Draussen sitzen, wenn die Altstadt in der Sonne liegt. Von der Terrasse sehen Sie über den Engelplatz zum Schloss Rapperswil, ein paar Schritte sind es zum Rosengarten und zum See.</p>
+          <a class="knopf" href="#reservieren"><span class="punkt" aria-hidden="true"></span>Tisch reservieren</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="zeiten" id="zeiten" aria-labelledby="zeiten-titel">
+      <div class="zeiten__raster" data-zeiten='{"3":[["09:00","19:00"]],"4":[["09:00","19:00"]],"5":[["09:00","19:00"]],"6":[["09:00","19:00"]],"0":[["10:00","17:00"]]}'>
+        <div class="zeiten__kopf">
+          <h2 class="abschnitt-titel" id="zeiten-titel">Öffnungszeiten</h2>
+          <p class="zeiten__status" data-status aria-live="polite">Mittwoch bis Sonntag geöffnet</p>
+        </div>
+        <ol class="woche" aria-label="Öffnungszeiten der Woche">
+          <li data-tag="1"><span class="woche__tag">Montag</span><span class="woche__band" aria-hidden="true"></span><span class="woche__zeit">Ruhetag</span></li>
+          <li data-tag="2"><span class="woche__tag">Dienstag</span><span class="woche__band" aria-hidden="true"></span><span class="woche__zeit">Ruhetag</span></li>
+          <li data-tag="3"><span class="woche__tag">Mittwoch</span><span class="woche__band" aria-hidden="true"><span data-von="09:00" data-bis="19:00"></span></span><span class="woche__zeit">09.00–19.00</span></li>
+          <li data-tag="4"><span class="woche__tag">Donnerstag</span><span class="woche__band" aria-hidden="true"><span data-von="09:00" data-bis="19:00"></span></span><span class="woche__zeit">09.00–19.00</span></li>
+          <li data-tag="5"><span class="woche__tag">Freitag</span><span class="woche__band" aria-hidden="true"><span data-von="09:00" data-bis="19:00"></span></span><span class="woche__zeit">09.00–19.00</span></li>
+          <li data-tag="6"><span class="woche__tag">Samstag</span><span class="woche__band" aria-hidden="true"><span data-von="09:00" data-bis="19:00"></span></span><span class="woche__zeit">09.00–19.00</span></li>
+          <li data-tag="0"><span class="woche__tag">Sonntag</span><span class="woche__band" aria-hidden="true"><span data-von="10:00" data-bis="17:00"></span></span><span class="woche__zeit">10.00–17.00</span></li>
+        </ol>
+        <p class="woche__skala" aria-hidden="true"><span>8</span><span>12</span><span>16</span><span>20 Uhr</span></p>
+      </div>
+    </section>
+
+    <section class="reservieren" id="reservieren" aria-labelledby="reservieren-titel">
+      <div class="reservieren__raster">
+        <div class="reservieren__seite">
+          <h2 class="abschnitt-titel" id="reservieren-titel">Tisch reservieren</h2>
+          <p>Am schnellsten geht es am Telefon. Sie können uns auch schreiben, wir bestätigen Ihre Reservation.</p>
+          <a class="reservieren__tel" href="tel:+41552108640">055 210 86 40</a>
+        </div>
+        <form class="anfrage" id="anfrage" action="mailto:sonja_fasswald@gmx.at" method="post" enctype="text/plain" data-mailto="sonja_fasswald@gmx.at" data-betreff="Reservation Engel Café" data-reservation>
+          <p class="anfrage__hinweis">Felder mit * sind nötig. Das Formular öffnet Ihr E-Mail-Programm, es werden keine Daten gespeichert.</p>
+          <div class="feld feld--halb">
+            <label for="r-datum">Datum *</label>
+            <input id="r-datum" name="datum" type="date" required data-mail-feld="Datum">
+            <span class="feld__fehler" id="r-datum-fehler"></span>
+          </div>
+          <div class="feld feld--halb">
+            <label for="r-zeit">Uhrzeit *</label>
+            <input id="r-zeit" name="zeit" type="time" required min="09:00" max="18:30" step="900" data-mail-feld="Uhrzeit">
+            <span class="feld__fehler" id="r-zeit-fehler"></span>
+          </div>
+          <div class="feld feld--halb">
+            <label for="r-personen">Personen *</label>
+            <select id="r-personen" name="personen" required data-mail-feld="Personen">
+              <option value="">Bitte wählen</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>mehr als 8</option>
+            </select>
+            <span class="feld__fehler" id="r-personen-fehler"></span>
+          </div>
+          <div class="feld feld--halb">
+            <label for="r-platz">Platz</label>
+            <select id="r-platz" name="platz" data-mail-feld="Platz">
+              <option value="">egal</option>
+              <option>Terrasse, wenn das Wetter passt</option>
+              <option>Drinnen</option>
+            </select>
+          </div>
+          <div class="feld">
+            <label for="r-name">Name *</label>
+            <input id="r-name" name="name" type="text" autocomplete="name" required maxlength="80" data-mail-feld="Name">
+            <span class="feld__fehler" id="r-name-fehler"></span>
+          </div>
+          <div class="feld feld--halb">
+            <label for="r-tel">Telefon *</label>
+            <input id="r-tel" name="telefon" type="tel" autocomplete="tel" required maxlength="20" data-mail-feld="Telefon">
+            <span class="feld__fehler" id="r-tel-fehler"></span>
+          </div>
+          <div class="feld feld--halb">
+            <label for="r-mail">E-Mail</label>
+            <input id="r-mail" name="email" type="email" autocomplete="email" maxlength="120" data-mail-feld="E-Mail">
+            <span class="feld__fehler" id="r-mail-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="r-text">Bemerkung</label>
+            <textarea id="r-text" name="bemerkung" rows="3" maxlength="800" data-mail-feld="Bemerkung" placeholder="zum Beispiel Geburtstag oder Hund dabei"></textarea>
+          </div>
+          <div class="feld feld--falle" aria-hidden="true">
+            <label for="r-web">Website (bitte leer lassen)</label>
+            <input id="r-web" name="website" type="text" tabindex="-1" autocomplete="off" data-falle>
+          </div>
+          <div class="feld feld--check">
+            <input id="r-ds" name="datenschutz" type="checkbox" required>
+            <label for="r-ds">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen. *</label>
+            <span class="feld__fehler" id="r-ds-fehler"></span>
+          </div>
+          <button class="knopf knopf--voll" type="submit"><span class="punkt" aria-hidden="true"></span>Reservation senden</button>
+          <p class="anfrage__meldung" data-meldung role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="anfahrt" id="anfahrt" aria-labelledby="anfahrt-titel">
+      <div class="anfahrt__raster">
+        <div class="anfahrt__text">
+          <h2 class="abschnitt-titel" id="anfahrt-titel">So finden Sie uns</h2>
+          <address>Engel Café &amp; Aperitif<br>Engelplatz 8<br>8640 Rapperswil SG</address>
+          <p><a href="tel:+41552108640">055 210 86 40</a><br><a href="mailto:sonja_fasswald@gmx.at">sonja_fasswald@gmx.at</a></p>
+        </div>
+        <div class="anfahrt__karte">
+          <a class="karte" href="https://www.google.com/maps/dir/?api=1&amp;destination=Engelplatz+8%2C+8640+Rapperswil" target="_blank" rel="noopener noreferrer">
+            <img src="img/karte-rapperswil-1200.webp" srcset="img/karte-rapperswil-600.webp 600w, img/karte-rapperswil-1200.webp 1200w" sizes="(min-width: 62em) 55vw, 100vw" width="1200" height="800" loading="lazy" alt="Kartenausschnitt der Altstadt Rapperswil mit dem Engelplatz">
+            <span class="karte__link"><span class="punkt" aria-hidden="true"></span>Route planen</span>
+          </a>
+          <p class="karte__quelle">Kartendaten © OpenStreetMap-Mitwirkende</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="leiste" aria-label="Schnellkontakt">
+    <a href="tel:+41552108640"><span class="punkt" aria-hidden="true"></span>Anrufen</a>
+    <a href="#reservieren">Reservieren</a>
+  </div>
+
+  <footer class="fuss">
+    <div class="fuss__innen">
+      <p class="fuss__marke">Engel <span>Café &amp; Aperitif</span></p>
+      <p>Engelplatz 8, 8640 Rapperswil SG<br><a href="tel:+41552108640">055 210 86 40</a> · <a href="mailto:sonja_fasswald@gmx.at">sonja_fasswald@gmx.at</a></p>
+      <ul class="fuss__links"><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul>
+      <p class="fuss__klein">© <span data-jahr>2026</span> Engel Café &amp; Aperitif · Demo-Entwurf, nicht die offizielle Website</p>
+    </div>
+  </footer>
+</body>
+</html>
