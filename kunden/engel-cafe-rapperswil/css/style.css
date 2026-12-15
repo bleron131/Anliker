@@ -44,6 +44,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* Marke */
 .marke { display: inline-flex; align-items: baseline; gap: 0.6rem; text-decoration: none; }
 .marke { align-items: center; }
+.marke__logo { display: block; height: 3.6rem; width: auto; overflow: visible; color: var(--gold); transition: color 0.3s; }
+.marke__text { font-family: var(--sans); }
+.kopf.ist-fest .marke__logo, .seite-recht .marke__logo { color: var(--kaffee); }
+.kopf.ist-fest .marke__engel, .seite-recht .marke__engel { color: var(--gold-tief); }
+.menu-offen .kopf .marke__logo { color: var(--gold); }
+.menu-offen .kopf .marke__engel { color: var(--gold); }
 .marke__wort { display: block; height: 1.55rem; width: auto; color: var(--gold); transition: color 0.3s; }
 .kopf.ist-fest .marke__wort, .seite-recht .marke__wort { color: var(--kaffee); }
 .menu-offen .kopf .marke__wort { color: var(--gold); }
@@ -51,7 +57,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* Kopf */
 .kopf { position: fixed; inset: 0 0 auto 0; z-index: 50; color: var(--weiss); transition: background-color 0.3s, color 0.3s; }
-.kopf__innen { display: flex; align-items: center; gap: 1.5rem; max-width: var(--breite); margin: 0 auto; padding: 0.9rem var(--rand); }
+.kopf__innen { display: flex; align-items: center; gap: 1.5rem; max-width: var(--breite); margin: 0 auto; padding: 0.55rem var(--rand); }
 .kopf.ist-fest { background: var(--creme); color: var(--kaffee); box-shadow: 0 1px 0 var(--linie); }
 .nav { display: none; margin-left: auto; }
 .nav ul { display: flex; gap: 1.75rem; }
@@ -70,7 +76,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .menu-offen .menu-knopf__striche::after { transform: rotate(-45deg); }
 .menu-offen .kopf { background: var(--gruen); color: var(--weiss); box-shadow: none; }
 .menu[hidden] { display: none; }
-.menu { position: fixed; inset: 4.6rem 0 0 0; background: var(--gruen); color: var(--weiss); padding: 2rem var(--rand) 3rem; display: flex; flex-direction: column; justify-content: space-between; opacity: 0; transform: translateY(-1rem); transition: opacity 0.35s, transform 0.35s var(--weich); overflow-y: auto; }
+.menu { position: fixed; inset: 4.7rem 0 0 0; background: var(--gruen); color: var(--weiss); padding: 2rem var(--rand) 3rem; display: flex; flex-direction: column; justify-content: space-between; opacity: 0; transform: translateY(-1rem); transition: opacity 0.35s, transform 0.35s var(--weich); overflow-y: auto; }
 .menu.ist-offen { opacity: 1; transform: none; }
 .menu__liste a { display: block; padding: 0.5rem 0; font-family: var(--serif); font-size: clamp(2.1rem, 9vw, 3rem); text-decoration: none; border-bottom: 1px solid rgba(255, 253, 249, 0.2); }
 .menu__fuss { margin-top: 2rem; color: #f1d9d6; }
@@ -222,6 +228,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .seite-recht .fuss { padding-bottom: 3.5rem; }
 
 @media (min-width: 48em) {
+  .marke__logo { height: 4.3rem; }
   .cafe__raster { grid-template-columns: repeat(12, 1fr); column-gap: 1.5rem; row-gap: 3rem; }
   .cafe__titel { grid-column: 1 / 8; }
   .cafe__text { grid-column: 7 / 13; }
@@ -265,7 +272,3 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .js .woche:not(.ist-gefuellt) .woche__band span[data-von] { transform: none; }
 }
 
-/* Rechtsseiten: auf schmalen Handys nur den Schriftzug zeigen */
-@media (max-width: 29.99em) {
-  .seite-recht .marke__zusatz { display: none; }
-}

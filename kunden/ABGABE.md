@@ -173,7 +173,7 @@ Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Sl
 - Öffnungszeiten als Wochenbalken auf einer Skala von 8 bis 20 Uhr, mit einer Markierung für die aktuelle Uhrzeit am heutigen Tag. Die Anzeige «Jetzt geschlossen» wurde auf Wunsch entfernt.
 - Slideshow «Am Tisch» mit Stimmungsbildern (klar als Stimmungsbilder gekennzeichnet).
 - Reservationsformular mit Prüfung: kein Datum in der Vergangenheit, Montag und Dienstag Ruhetag, Uhrzeit nur in den Öffnungszeiten. Der Betreff der Mail enthält Tag und Uhrzeit.
-- Logo: vom Nutzer geschicktes Foto des Schaufensters. Schriftzug «ENGEL» und Engel-Zeichnung daraus als Vektor nachgezeichnet (potrace), Ring und «CAFE & APERITIF» neu gesetzt. Als Datei in `img/logo-engel.svg`, auf der Seite oben (Schriftzug) und gross in der Fusszeile.
+- Logo: vom Nutzer geschicktes Foto des Schaufensters. Schriftzug «ENGEL» und Engel-Zeichnung daraus als Vektor nachgezeichnet (potrace), Ring und «CAFE & APERITIF» neu gesetzt. Als Datei in `img/logo-engel.svg`. In der Kopfzeile eine breite Version (ENGEL, CAFE & APERITIF, Engel rechts, ohne Ring), gross mit Ring in der Fusszeile, als Favicon der goldene Engel auf Grün.
 - Farben nach dem Logo: Gold #e0b688, Grün #304a3e (Ring), dazu Kaffee #2a1d17 und Creme #f6efe4. Schriften: Gloock (Titel), Albert Sans (Text).
 - Eigenes Foto: das Schaufenster mit Logo und roter Bank, im Abschnitt «Café».
 - Keine Speisekarte mit Preisen, weil keine Quelle sie nennt. Die Seite sagt ehrlich: «Was es gerade gibt, steht vor Ort auf der Karte.»
