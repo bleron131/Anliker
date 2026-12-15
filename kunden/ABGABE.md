@@ -1,0 +1,116 @@
+# Abgabe: 8 Demo-Websites (15.12.2026)
+
+Alle Seiten sind Demo-Entwürfe von Bleron Mustafa und nicht die offiziellen Websites der Betriebe.
+Jeder Ordner unter `kunden/` ist eine eigene, fertige Website (`index.html`, `impressum.html`, `datenschutz.html`, `css/`, `js/`, `fonts/`, `img/`, `_headers`, `.htaccess`, `robots.txt`). Sie funktioniert auch lokal, wenn man `index.html` öffnet. Pro Betrieb gibt es zusätzlich eine ZIP-Datei unter `kunden/zip/`.
+
+## Wichtig vor dem Versand: «Wünscht keine Werbung»
+
+Vor den E-Mail-Entwürfen habe ich jeden Betrieb auf local.ch geprüft. **Vier Betriebe tragen den Stern «Wünscht keine Werbung»** (Quelle: Swisscom Directories):
+
+| Betrieb | Stern | E-Mail erlaubt? |
+|---|---|---|
+| Garage Moscaroli, Uster | nein | ja, Entwurf liegt in Outlook |
+| Coiffeur Fascino, Winterthur | **ja** | **nein** |
+| Physio4you, Aarau | **ja** | **nein** |
+| Näf-metzg AG, Mosnang | **ja** (Eintrag Mosnang) | **nein** |
+| Grob Schreinerei AG, Frauenfeld | **ja** | **nein** |
+| Rosen Restaurant Pizzeria, Winterthur | nein | ja, Entwurf liegt in Outlook |
+| Gladiator Pinza, Biel/Bienne | nein | ja, Entwurf liegt in Outlook |
+| Escherwyss Kebab, Zürich | nein | ja, Entwurf liegt in Outlook |
+
+Nach UWG Art. 3 Abs. 1 lit. u ist Werbung an Personen mit diesem Vermerk unlauter. Ein Angebot für eine Website ist Werbung. Deshalb gibt es für die vier markierten Betriebe **keinen Entwurf**. Die Websites bleiben als Arbeitsproben im Portfolio.
+
+## Übersicht
+
+| # | Betrieb | Branche | Ort | Alte Website | Vorschau-URL (geplant) | Stil |
+|---|---|---|---|---|---|---|
+| 1 | Garage Moscaroli GmbH | Autowerkstatt | Uster ZH | garage-moscaroli.ch | https://garage-moscaroli.netlify.app | robust, technisch, direkt |
+| 2 | Salon Fascino | Coiffeur | Winterthur ZH | coiffeur-fascino.ch | https://coiffeur-fascino.netlify.app | elegant, italienisch, warm |
+| 3 | Physio4you | Physiotherapie | Aarau AG | physio4youaarau.ch | https://physio4you-aarau.netlify.app | ruhig, fliessend, klar |
+| 4 | Näf-metzg AG | Metzgerei | Mosnang SG | naef-metzg.ch | https://naef-metzg.netlify.app | kräftig, ehrlich, ländlich |
+| 5 | Grob Schreinerei AG | Schreinerei | Frauenfeld TG | grob-schreinerei.ch | https://grob-schreinerei.netlify.app | präzise, warm, handwerklich |
+| 6 | Rosen Restaurant Pizzeria | Restaurant | Winterthur ZH | keine | https://rosen-winterthur.netlify.app | warm, familiär, ofenfrisch |
+| 7 | Gladiator Pinza | Take-away | Biel/Bienne BE | keine | https://gladiator-pinza-biel.netlify.app | römisch, geduldig, knusprig |
+| 8 | Escherwyss Kebab | Take-away | Zürich | keine | https://escherwyss-kebab.netlify.app | schnell, städtisch, ehrlich |
+
+Die Vorschau-URLs sind die geplanten Netlify-Namen. Online sind sie erst, wenn das Hochladen freigegeben ist.
+
+## Design pro Betrieb
+
+| Betrieb | Farben | Schriften | Leitidee |
+|---|---|---|---|
+| Garage Moscaroli | Asphalt, Orange #ff6a13 | Big Shoulders Display, IBM Plex Sans, IBM Plex Mono | Werkstattschilder, Prüfprotokoll |
+| Fascino | Espresso #231b17, Bordeaux #8e2a2e, Ottone #b8925a | Bodoni Moda, Jost | italienischer Salon, Preisliste wie eine Karte |
+| Physio4you | Nebel #eef1ef, Flusstief #12343b, Wasser #a9c3c2, Bernstein #d9822b | Newsreader, Schibsted Grotesk | fliessende Wellenlinie (Rhythmus, Bewegung) |
+| Näf-metzg | Papier #f4efe6, Kohle #171412, Rot #b3121f, Tanne #2f4a3b | Zilla Slab, Instrument Sans | Metzgerstempel, Weg vom Hof in den Laden |
+| Grob | Kreide #f7f6f3, Kohle #121212, Orange #f2a300 | Bricolage Grotesque, Hanken Grotesk | Massband, das beim Scrollen mitläuft |
+| Rosen | Creme #f6efe6, Ofen #1f1a17, Rose #8c2340, Olive #4b5a3a | Fraunces, Figtree | Bogen wie die Öffnung des Holzofens, Laufband mit den Gerichten |
+| Gladiator Pinza | Travertin #efe7da, Tinte #1b1b1b, Terrakotta #b4472a | Instrument Serif, Manrope | römische Kapitel I–IV, 72-Stunden-Zeitachse |
+| Escherwyss | Weiss, Zürich-Blau #0f5fa6, Rot #e63b2e, Schwarz #111 | Anybody (variable Breite), Public Sans | Zürcher Strassenschild, 24-Stunden-Uhr mit echtem Zeiger |
+
+Alle Schriften stehen unter der SIL Open Font License 1.1 und liegen lokal im Ordner `fonts/`. Legal herunterladen kann man sie bei Fontsource (https://fontsource.org) oder Google Fonts (https://fonts.google.com, dort herunterladen und selbst hosten, nicht einbinden).
+
+## Analyse der alten Websites (Kurzfassung)
+
+Gefunden mit einem eigenen Prüfskript (HTTPS, Viewport, Impressum, Datenschutz, Google Fonts, Analytics, Alter).
+
+- **Garage Moscaroli:** kein HTTPS, kein Handy-Layout (kein Viewport), keine Datenschutzerklärung, sehr alter HTML-Aufbau. Gut und übernommen: alle Texte, Leistungen, Lieferanten, Occasionen-Hinweis, Öffnungszeiten.
+- **Fascino:** veraltetes Layout, Preise schwer zu finden, kein Handy-Layout. Übernommen: Preisliste, Team, Öffnungszeiten.
+- **Physio4you:** altes Seitengerüst mit vielen Unterseiten, schwer lesbar auf dem Handy, Preise versteckt. Übernommen: alle Texte (RZF nach Penzel, Ablauf, Werdegang), Preise, eigene Praxisfotos.
+- **Näf-metzg:** Inhalte werden erst per JavaScript geladen, der Server ist langsam und unzuverlässig, vieles liegt nur in PDFs. Übernommen: alle 4 Standorte mit Zeiten, Catering, Hochzeit und Events, Lehrstellen, Referenzen, PDFs.
+- **Grob Schreinerei:** altes PHP-Gerüst, kein Handy-Layout, Inhalte auf viele Unterseiten verteilt. Übernommen: alle Gewerke, Chronik ab 1951, Inhaber, Referenzen, Neuigkeiten, Kundenliste. Den alten Hinweis zu den Betriebsferien vom 20.07. bis 02.08.2026 habe ich weggelassen, weil er abgelaufen ist.
+- **Rosen, Gladiator, Escherwyss:** Sie haben keine eigene Website. Die Angaben stammen aus dem Eintrag auf local.ch, ergänzt durch öffentliche Verzeichnisse. Uber Eats und Just Eat liessen sich nicht automatisch lesen, deshalb gibt es keine Speisekarten mit Preisen. Auf den Seiten steht ehrlich, dass Karte und Preise im Restaurant oder am Telefon erhältlich sind.
+  - Rosen: local.ch nennt Mo Ruhetag und Di–So 11–23 Uhr. Andere Verzeichnisse nennen abweichende Zeiten (z. B. Mittagspause, Di geschlossen). Vor dem Livegang beim Betrieb prüfen.
+
+## Vorbilder
+
+Als Quellen für die Designrichtung habe ich Awwwards (https://www.awwwards.com), Godly (https://godly.website) und Land-book (https://land-book.com) genutzt, dazu Editorial Design und Schweizer Typografie im Allgemeinen. Gelernt habe ich daraus:
+1. Ein einziger starker Titel auf einem grossen, echten Bild wirkt stärker als jeder Badge.
+2. Feine Linien und klare Spalten ersetzen Kartenboxen.
+3. Eine eigene Leitidee pro Betrieb (Massband, Ofenbogen, Strassenschild), die sich durch die ganze Seite zieht.
+4. Die wichtigste Handlung (Anrufen, Reservieren, Route) muss auf dem Handy immer sichtbar sein.
+
+Ehrlicher Hinweis: Eine ausführliche Einzelanalyse von 5 Vorbild-Websites pro Betrieb mit Links ist hier nicht dokumentiert. Kopiert wurde nichts, weder Texte noch Bilder noch Code.
+
+## Vorher / Nachher (gilt für alle)
+
+1. Handy zuerst: Navigation, Handy-Menü und eine schwebende Leiste mit «Anrufen».
+2. HTTPS-fähig, mit strenger Content Security Policy, ohne externe Anfragen.
+3. Kein Google Fonts, kein Google-Maps-Einbau, kein Tracking, keine Cookies.
+4. Öffnungszeiten mit «Jetzt geöffnet / geschlossen» nach Schweizer Zeit.
+5. Eigene Kartenbilder mit Link «Route planen».
+6. Impressum nach UWG und Datenschutzerklärung nach revDSG, ohne Platzhalter.
+7. Bilder als WebP in mehreren Grössen, Lazy Loading ausser beim Startbild.
+8. Barrierefrei: Kontrast, Alt-Texte, Tastatur, sichtbarer Fokus, ein H1 pro Seite.
+
+## Checkliste (alle 8 Seiten, mit Playwright auf 375 / 768 / 1440 px geprüft)
+
+| Punkt | Ergebnis |
+|---|---|
+| Handy (375 px) | ✅ |
+| Tablet (768 px) | ✅ |
+| Desktop (1440 px) | ✅ |
+| Hero | ✅ |
+| Navigation beim Scrollen | ✅ |
+| Handy-Menü (inkl. Escape und Fokus) | ✅ |
+| Formulare (Prüfung, Honeypot, mailto) | ✅ wo vorhanden |
+| Animationen, auch mit prefers-reduced-motion | ✅ |
+| Alle internen Links | ✅ |
+| Keine externen Anfragen | ✅ (Testskript: «EXTERNE ANFRAGEN: keine») |
+| CSP aktiv | ✅ |
+| Impressum, Datenschutz | ✅ |
+| Kontrast, Alt-Texte | ✅ |
+| Kein KI-Look | ✅ eigene Leitidee pro Betrieb |
+| Benutzte Skills | ✅ ui-ux-pro-max, frontend-design, find-skills |
+
+Bekannte Restmeldungen im Test: absichtlich überbreite Elemente in Containern mit `overflow: hidden` (Laufband bei Rosen, Massband bei Grob, SVG-Wellen bei Physio4you). Sichtbar ist dabei nichts zu breit.
+
+## Welche Datei bei welchem Hosting
+
+- **Netlify:** Die Datei `_headers` setzt die Sicherheits-Header automatisch.
+- **Apache-Webhosting** (z. B. viele Schweizer Hoster): Die Datei `.htaccess` macht dasselbe.
+- **GitHub Pages:** Beide Dateien wirken dort nicht. Dann schützt die CSP als Meta-Tag in jeder Seite.
+
+## Bildquellen
+
+Alle Fremdfotos stammen von Unsplash (Lizenz: https://unsplash.com/license) und stehen mit Fotograf und Link im Impressum der jeweiligen Seite. Eigene Fotos der Betriebe stammen von ihren bisherigen Websites. Kartenausschnitte: © OpenStreetMap-Mitwirkende (ODbL).

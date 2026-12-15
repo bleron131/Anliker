@@ -24,3 +24,24 @@ Der Nutzer brauchte 4 Runden, bis es passte. Diese Punkte gleich in Version 1 um
 ### Arbeitsweise
 9. **Testskripte ohne fest eingebaute Pfade** schreiben (Wurzelordner als Variable), damit sie nach dem Umzug von Dateien weiterlaufen.
 10. **Screenshots erst nach dem Ende der Animationen** aufnehmen (z. B. Messskala), sonst sieht es fälschlich kaputt aus.
+
+## Aus dem Auftrag «8 Websites an einem Morgen» (15.12.2026)
+
+### Recht
+11. **Zuerst den Stern prüfen, dann bauen.** Auf local.ch zeigt der Stern «Wünscht keine Werbung» (im HTML `aria-label="Asterisk"`), dass der Betrieb keine Werbung will. Eine Angebots-Mail wäre dann nach UWG Art. 3 Abs. 1 lit. u unlauter. Das muss **vor** der Auswahl geprüft werden: Diesmal hatten 4 von 5 schon fertig gebauten Betrieben den Stern. Prüfskript: `scan/star.py ort/name`.
+12. Betriebe ohne Handelsregister-Eintrag (Zefix leer): Im Impressum nur Name, Adresse und Kontakt angeben, keine erfundenen Inhaber oder Rechtsformen.
+
+### Inhalte
+13. Uber Eats und Just Eat sperren automatisches Lesen (403). Speisekarten mit Preisen gibt es dann nicht. Ehrlich schreiben: «Karte und Preise im Restaurant oder am Telefon». In der Mail anbieten, die Karte nachzutragen.
+14. Seiten mit JavaScript-CMS (z. B. Näf) mit Playwright lesen, mit `waitUntil: 'load'` und einigen Sekunden Wartezeit.
+15. Bei abweichenden Öffnungszeiten in Verzeichnissen eine Quelle wählen (local.ch) und die Abweichung in der Abgabe nennen.
+
+### Technik
+16. `.menu[hidden] { display: none; }` immer setzen, sonst überschreibt `display: flex` das hidden-Attribut.
+17. Schriften nicht per `preload` laden, das scheitert bei file:// und erzeugt Konsolenfehler.
+18. Fontsource-Dateien `latin-wght-normal` enthalten nur die Stärke-Achse. Für die Breiten-Achse (z. B. Anybody) `latin-standard-normal.woff2` nehmen, sonst wirkt `font-stretch` nicht.
+19. Ein gemeinsamer JS-Kern (Kopfzeile, Menü, Einblenden, Öffnungszeiten, mailto-Formular) plus eine kleine `window.__seite`-Funktion pro Betrieb spart viel Zeit.
+20. Gemeinsame Generatoren für Impressum und Datenschutz (aus einer JSON-Datei) verhindern Platzhalter in den Rechtstexten.
+
+### Veröffentlichung
+21. Das Hochladen auf Netlify braucht die Freigabe des Nutzers. Früh fragen, damit die Links in den Mails beim Prüfen schon funktionieren.
