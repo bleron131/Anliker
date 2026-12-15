@@ -11,8 +11,8 @@
   <meta name="description" content="Fleisch, hausgemachte Saucen und Teigartikel der NÄF-metzg online zusammenstellen und in Mosnang oder Wil abholen.">
   <meta name="theme-color" content="#171412">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=2">
-  <script src="js/main.js?v=2"></script>
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <script src="js/main.js?v=3"></script>
 </head>
 <body class="seite-shop">
   <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -75,6 +75,7 @@
             </div>
             <details class="empfehlung">
               <summary>Für Tischgrill, Chinoise oder Bourguignonne bestellen</summary>
+              <p class="empfehlung__hinweis">Wir richten das Fleisch passend an, in der Schale oder auf der Platte. Beim Tischgrill gibt es zusätzlich Chipolata, Kalbs-Burgerli und Speck.</p>
               <div class="empfehlung__inhalt">
                 <div class="feld feld--hell">
                   <label for="b-menu">Empfehlungsmenü</label>
@@ -108,37 +109,43 @@
           <div class="schritt__kopf">
             <p class="schritt__nr">02</p>
             <h2 class="schritt__titel" id="fleisch-titel">Fleisch</h2>
-            <p class="schritt__text">Frisch zugeschnitten, in der Schale. Verrechnet wird das effektive Gewicht.</p>
+            <p class="schritt__text">Frisch zugeschnitten, in der Schale oder auf der Platte. Verrechnet wird das effektive Gewicht.</p>
           </div>
           <div class="schritt__inhalt">
+            <div class="wahl" data-wahl hidden>
+              <p><span class="wahl__name">Abholort</span> <strong data-wahl-ort>noch nicht gewählt</strong></p>
+              <p><span class="wahl__name">Abholtag</span> <strong data-wahl-tag>noch nicht gewählt</strong></p>
+              <p><span class="wahl__name">Bestellung für</span> <strong data-wahl-menu>Allgemeines Sortiment</strong></p>
+              <a class="wahl__aendern" href="#abholung">ändern</a>
+            </div>
 <ul class="sortiment__liste">
 <li class="artikel" data-artikel data-name="Rinds-Filet" data-preis="125" data-einheit="kg">
   <img src="img/shop/rinds-filet-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Rindsfilet in Scheiben, zur Blume gelegt, auf einer Schieferplatte">
-  <div class="artikel__text"><h3 class="artikel__name">Rinds-Filet</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Edles, zartes Rindsfilet mit Schweizer Qualität.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <div class="artikel__text"><h3 class="artikel__name">Rinds-Filet</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Edles, zartes Rindsfilet mit Schweizer Qualität.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
   <p class="artikel__preis">CHF 125.00 <span>pro kg</span></p>
   <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Rinds-Filet: weniger">−</button><label class="unsichtbar" for="m-rinds-filet">Rinds-Filet, Menge in Gramm</label><input id="m-rinds-filet" name="Rinds-Filet (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Rinds-Filet: mehr">+</button></div>
 </li>
 <li class="artikel" data-artikel data-name="Rinds-Huft" data-preis="90" data-einheit="kg">
   <img src="img/shop/rinds-huft-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Rindshuft in Scheiben, zur Blume gelegt, auf einer Schieferplatte">
-  <div class="artikel__text"><h3 class="artikel__name">Rinds-Huft</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Feinstes Rindfleisch mit Schweizer Qualität.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <div class="artikel__text"><h3 class="artikel__name">Rinds-Huft</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Feinstes Rindfleisch mit Schweizer Qualität.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
   <p class="artikel__preis">CHF 90.00 <span>pro kg</span></p>
   <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Rinds-Huft: weniger">−</button><label class="unsichtbar" for="m-rinds-huft">Rinds-Huft, Menge in Gramm</label><input id="m-rinds-huft" name="Rinds-Huft (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Rinds-Huft: mehr">+</button></div>
 </li>
 <li class="artikel" data-artikel data-name="Kalbfleisch" data-preis="95" data-einheit="kg">
   <img src="img/shop/kalbfleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Kalbfleisch in dünnen Scheiben, zur Blume gelegt, auf einer Schieferplatte">
-  <div class="artikel__text"><h3 class="artikel__name">Kalbfleisch</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Zartes Kalbfleisch, passend zugeschnitten.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <div class="artikel__text"><h3 class="artikel__name">Kalbfleisch</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Zartes Kalbfleisch, passend zugeschnitten.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
   <p class="artikel__preis">CHF 95.00 <span>pro kg</span></p>
   <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Kalbfleisch: weniger">−</button><label class="unsichtbar" for="m-kalbfleisch">Kalbfleisch, Menge in Gramm</label><input id="m-kalbfleisch" name="Kalbfleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Kalbfleisch: mehr">+</button></div>
 </li>
 <li class="artikel" data-artikel data-name="Schweins-Filet" data-preis="78" data-einheit="kg">
   <img src="img/shop/schweins-filet-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Schweinsfilet in dünnen Scheiben, zur Blume gelegt, auf einer Schieferplatte">
-  <div class="artikel__text"><h3 class="artikel__name">Schweins-Filet</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Bestes Schweinsfilet, passend zugeschnitten.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <div class="artikel__text"><h3 class="artikel__name">Schweins-Filet</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Bestes Schweinsfilet, passend zugeschnitten.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
   <p class="artikel__preis">CHF 78.00 <span>pro kg</span></p>
   <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Schweins-Filet: weniger">−</button><label class="unsichtbar" for="m-schweins-filet">Schweins-Filet, Menge in Gramm</label><input id="m-schweins-filet" name="Schweins-Filet (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Schweins-Filet: mehr">+</button></div>
 </li>
 <li class="artikel" data-artikel data-name="Schweinefleisch" data-preis="50" data-einheit="kg">
   <img src="img/shop/schweinefleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Schweinefleisch in dünnen Scheiben, zur Blume gelegt, auf einer Schieferplatte">
-  <div class="artikel__text"><h3 class="artikel__name">Schweinefleisch</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Schweinefleisch, passend zugeschnitten.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <div class="artikel__text"><h3 class="artikel__name">Schweinefleisch</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Schweinefleisch, passend zugeschnitten.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
   <p class="artikel__preis">CHF 50.00 <span>pro kg</span></p>
   <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Schweinefleisch: weniger">−</button><label class="unsichtbar" for="m-schweinefleisch">Schweinefleisch, Menge in Gramm</label><input id="m-schweinefleisch" name="Schweinefleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Schweinefleisch: mehr">+</button></div>
 </li>
@@ -156,21 +163,39 @@
 </li>
 <li class="artikel" data-artikel data-name="Lammfleisch" data-preis="79" data-einheit="kg">
   <img src="img/shop/lammfleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Lammfleisch in dünnen Scheiben, zur Blume gelegt, auf einer Schieferplatte">
-  <div class="artikel__text"><h3 class="artikel__name">Lammfleisch</h3><p class="artikel__herkunft">Herkunft: Australien, Irland</p><p>Lammnierstück mit australischer oder irischer Herkunft.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <div class="artikel__text"><h3 class="artikel__name">Lammfleisch</h3><p class="artikel__herkunft">Herkunft: Australien, Irland</p><p>Lammnierstück mit australischer oder irischer Herkunft.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
   <p class="artikel__preis">CHF 79.00 <span>pro kg</span></p>
   <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Lammfleisch: weniger">−</button><label class="unsichtbar" for="m-lammfleisch">Lammfleisch, Menge in Gramm</label><input id="m-lammfleisch" name="Lammfleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Lammfleisch: mehr">+</button></div>
 </li>
 <li class="artikel" data-artikel data-name="Pferdefleisch" data-preis="82" data-einheit="kg">
   <img src="img/shop/pferdefleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Pferdefilet in Würfeln auf einer Schieferplatte">
-  <div class="artikel__text"><h3 class="artikel__name">Pferdefleisch</h3><p class="artikel__herkunft">Herkunft: Import</p><p>Zartes Pferdefilet.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <div class="artikel__text"><h3 class="artikel__name">Pferdefleisch</h3><p class="artikel__herkunft">Herkunft: Import</p><p>Zartes Pferdefilet.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
   <p class="artikel__preis">CHF 82.00 <span>pro kg</span></p>
   <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Pferdefleisch: weniger">−</button><label class="unsichtbar" for="m-pferdefleisch">Pferdefleisch, Menge in Gramm</label><input id="m-pferdefleisch" name="Pferdefleisch (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Pferdefleisch: mehr">+</button></div>
 </li>
 <li class="artikel" data-artikel data-name="Rindsmeatballs" data-preis="39" data-einheit="kg">
   <img src="img/shop/rindsmeatballs-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Rohe Rindsmeatballs auf einer Schieferplatte">
-  <div class="artikel__text"><h3 class="artikel__name">Rindsmeatballs</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Magere Rindshackfleischbällchen à 25 g, aromatisch gewürzt. Passen perfekt zu Chinoise, Tischgrill und Bourguignonne.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g.</p></div>
+  <div class="artikel__text"><h3 class="artikel__name">Rindsmeatballs</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Magere Rindshackfleischbällchen à 25 g, aromatisch gewürzt. Passen perfekt zu Chinoise, Tischgrill und Bourguignonne.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
   <p class="artikel__preis">CHF 39.00 <span>pro kg</span></p>
   <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Rindsmeatballs: weniger">−</button><label class="unsichtbar" for="m-rindsmeatballs">Rindsmeatballs, Menge in Gramm</label><input id="m-rindsmeatballs" name="Rindsmeatballs (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Rindsmeatballs: mehr">+</button></div>
+</li>
+<li class="artikel artikel--extra" data-artikel data-nur="Tischgrill" data-name="Chipolata" data-preis="28" data-einheit="kg">
+  <img src="img/shop/chipolata-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Hausgemachte Chipolata-Würstchen auf einer Schieferplatte, daneben ein Tischgrill">
+  <div class="artikel__text"><p class="artikel__unterzeile">Nur für Tischgrill</p><h3 class="artikel__name">Chipolata</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Hausgemachte Chipolata-Würstchen à ca. 25 g, für den Tischgrill.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
+  <p class="artikel__preis">CHF 28.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Chipolata: weniger">−</button><label class="unsichtbar" for="m-chipolata">Chipolata, Menge in Gramm</label><input id="m-chipolata" name="Chipolata (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Chipolata: mehr">+</button></div>
+</li>
+<li class="artikel artikel--extra" data-artikel data-nur="Tischgrill" data-name="Kalbs-Burgerli" data-preis="45" data-einheit="kg">
+  <img src="img/shop/kalbs-burgerli-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Kalbs-Burgerli auf einer Schieferplatte vor einem Tischgrill">
+  <div class="artikel__text"><p class="artikel__unterzeile">Nur für Tischgrill</p><h3 class="artikel__name">Kalbs-Burgerli</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Magere Kalbshackfleisch-Burgerli à 25 g mit Rüebli und Peterli, herzhaft gewürzt.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 50 g. <span data-ausf-text>In der Schale</span>.</p></div>
+  <p class="artikel__preis">CHF 45.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Kalbs-Burgerli: weniger">−</button><label class="unsichtbar" for="m-kalbs-burgerli">Kalbs-Burgerli, Menge in Gramm</label><input id="m-kalbs-burgerli" name="Kalbs-Burgerli (g)" type="number" inputmode="numeric" min="0" max="10000" step="50" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Kalbs-Burgerli: mehr">+</button></div>
+</li>
+<li class="artikel artikel--extra" data-artikel data-nur="Tischgrill" data-name="Speck" data-preis="35" data-einheit="kg">
+  <img src="img/shop/speck-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Bratspeck am Stück und in gerollten Tranchen auf einer Schieferplatte">
+  <div class="artikel__text"><p class="artikel__unterzeile">Nur für Tischgrill</p><h3 class="artikel__name">Speck</h3><p class="artikel__herkunft">Herkunft: Schweiz</p><p>Bratspeck in Tranchen à ca. 20 g, für den Tischgrill.</p><p class="artikel__hinweis">Eingabe in Gramm, in Schritten von 40 g. <span data-ausf-text>In der Schale</span>.</p></div>
+  <p class="artikel__preis">CHF 35.00 <span>pro kg</span></p>
+  <div class="menge"><button class="menge__knopf" type="button" data-minus aria-label="Speck: weniger">−</button><label class="unsichtbar" for="m-speck">Speck, Menge in Gramm</label><input id="m-speck" name="Speck (g)" type="number" inputmode="numeric" min="0" max="10000" step="40" value="0" data-menge><span class="menge__einheit" aria-hidden="true">g</span><button class="menge__knopf" type="button" data-plus aria-label="Speck: mehr">+</button></div>
 </li>
 <li class="artikel artikel--wunsch" data-wunsch>
   <img src="img/shop/diverses-fleisch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Auswahl aus der Theke: Rindfleisch, Würste und Trockenfleisch">
@@ -352,6 +377,12 @@
           <div class="schritt__inhalt">
             <div class="korb" aria-labelledby="korb-titel">
               <h3 class="korb__titel" id="korb-titel">Ihre Auswahl</h3>
+              <div class="wahl wahl--korb" data-wahl hidden>
+                <p><span class="wahl__name">Abholort</span> <strong data-wahl-ort>noch nicht gewählt</strong></p>
+                <p><span class="wahl__name">Abholtag</span> <strong data-wahl-tag>noch nicht gewählt</strong></p>
+                <p><span class="wahl__name">Bestellung für</span> <strong data-wahl-menu>Allgemeines Sortiment</strong></p>
+                <a class="wahl__aendern" href="#abholung">ändern</a>
+              </div>
               <p class="korb__leer" data-korb-leer>Noch nichts ausgewählt. Wählen Sie oben die Menge mit + und −.</p>
               <ul class="korb__liste" data-korb-liste></ul>
               <p class="korb__summe" data-korb-summe-zeile hidden>Richtwert <strong data-korb-summe>CHF 0.00</strong></p>

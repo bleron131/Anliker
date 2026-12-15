@@ -438,6 +438,15 @@ body.menu-offen .kopf { background: var(--kohle); color: var(--papier); }
 .empfehlung__inhalt { display: grid; gap: 1rem; padding-bottom: 1.25rem; }
 @media (min-width: 48em) { .empfehlung__inhalt { grid-template-columns: repeat(3, 1fr); column-gap: 1.25rem; } }
 
+.empfehlung__hinweis { font-size: 0.92rem; color: var(--grau); margin-bottom: 1rem; max-width: 40rem; }
+.wahl { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1.75rem; padding: 0.9rem 1.1rem; margin-bottom: 1.5rem; border: 1px solid var(--kohle); border-radius: 14px; background: var(--weiss); font-size: 0.95rem; }
+.wahl[hidden] { display: none; }
+.wahl p { display: grid; gap: 0.1rem; }
+.wahl__name { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--rot); }
+.wahl__aendern { margin-left: auto; align-self: center; font-weight: 600; color: var(--rot); text-underline-offset: 4px; }
+.wahl--korb { margin: 0.25rem 0 0.5rem; border-color: var(--linie); background: none; padding: 0.75rem 0; border-width: 1px 0; border-radius: 0; }
+.artikel[hidden] { display: none; }
+.artikel--extra .artikel__unterzeile { color: var(--tanne); }
 .sortiment__liste { border-top: 2px solid var(--kohle); }
 .artikel { display: grid; grid-template-columns: 6rem minmax(0, 1fr); column-gap: 1rem; row-gap: 0.75rem; padding-block: 1.35rem; border-bottom: 1px solid var(--linie); align-items: start; }
 .artikel img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; grid-row: 1 / 3; }

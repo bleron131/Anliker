@@ -356,5 +356,37 @@ function shop(h) {
     }
   }, true);
 
+  /* Gewählte Abholung und Empfehlung überall anzeigen, wie im bisherigen Shop */
+  var menuWahl = document.getElementById("b-menu");
+  var ausfWahl = document.getElementById("b-ausf");
+  var persWahl = document.getElementById("b-pers");
+  var setzeText = function (sel, text) { h.alle(sel).forEach(function (el) { el.textContent = text; }); };
+  var wahlZeigen = function () {
+    tagSetzen();
+    var menu = menuWahl.value;
+    var ausf = ausfWahl.value;
+    var pers = parseInt(persWahl.value, 10);
+    var zusatz = [];
+    if (ausf) zusatz.push("Ausführung: " + ausf);
+    if (pers > 0) zusatz.push(pers + (pers === 1 ? " Person" : " Personen"));
+    setzeText("[data-wahl-ort]", ort.value ? ort.options[ort.selectedIndex].text : "noch nicht gewählt");
+    setzeText("[data-wahl-tag]", tagText.value || "noch nicht gewählt");
+    setzeText("[data-wahl-menu]", (menu || "Allgemeines Sortiment") + (zusatz.length ? " (" + zusatz.join(", ") + ")" : ""));
+    setzeText("[data-ausf-text]", ausf === "Platte" ? "Auf der Platte" : "In der Schale");
+    var geaendert = false;
+    artikel.forEach(function (a) {
+      var nur = a.getAttribute("data-nur");
+      if (!nur) return;
+      var zeigen = nur === menu;
+      a.hidden = !zeigen;
+      if (!zeigen && menge(a) > 0) { a.querySelector("[data-menge]").value = "0"; geaendert = true; }
+    });
+    if (geaendert) aktualisieren();
+  };
+  h.alle("[data-wahl]").forEach(function (el) { el.hidden = false; });
+  [ort, menuWahl, ausfWahl].forEach(function (el) { el.addEventListener("change", wahlZeigen); });
+  [tag, persWahl].forEach(function (el) { el.addEventListener("input", wahlZeigen); el.addEventListener("change", wahlZeigen); });
+  wahlZeigen();
+
   aktualisieren();
 }
