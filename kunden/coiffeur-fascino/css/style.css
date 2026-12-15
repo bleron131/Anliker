@@ -171,7 +171,7 @@ body.menu-offen .kopf { background: var(--espresso); color: var(--seta); }
 .streifen__liste { display: flex; gap: clamp(0.9rem, 1.8vw, 1.75rem); overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 var(--rand) 1.25rem; scrollbar-width: thin; scrollbar-color: var(--ottone) transparent; }
 .streifen__liste li { flex: 0 0 auto; width: clamp(15rem, 66vw, 23rem); scroll-snap-align: start; }
 .streifen__liste li:nth-child(even) { margin-top: 3rem; }
-.streifen__liste img { border-radius: 999px 999px 16px 16px; width: 100%; aspect-ratio: 9 / 14; object-fit: cover; }
+.streifen__liste img { border-radius: 4px; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 /* Mit JavaScript: der Streifen läuft langsam und endlos durch, wie eine Slideshow */
 .streifen--laeuft { overflow: hidden; }
 .streifen--laeuft .streifen__liste { width: max-content; overflow: visible; scroll-snap-type: none; padding: 0; animation: streifen-lauf var(--streifen-dauer, 70s) linear infinite; }
