@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Garage Moscaroli Uster – Service und Reparatur für alle Marken</title>
+  <meta name="description" content="Garage Moscaroli GmbH an der Steigstrasse 1 in Uster: Service nach Herstellervorgaben, Reparaturen aller Marken, Reifen, Klima, MFK-Vorbereitung, Ersatzwagen sowie Hol- und Bringservice.">
+  <meta name="theme-color" content="#141618">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/hero-mobil-960.webp" imagesrcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" imagesizes="100vw" media="(max-width: 47.99em)">
+  <link rel="preload" as="image" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" imagesizes="100vw" media="(min-width: 48em)">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" href="#top" aria-label="Garage Moscaroli, zum Seitenanfang">
+        <span class="marke__name">Garage Moscaroli</span>
+        <span class="marke__ort">Uster</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#leistungen">Leistungen</a></li>
+          <li><a href="#occasionen">Occasionen</a></li>
+          <li><a href="#werkstatt">Werkstatt</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__tel" href="tel:+41449403636">044 940 36 36</a>
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-knopf__text">Menü</span>
+        <span class="menu-knopf__striche" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <ul class="menu__liste">
+        <li><a href="#leistungen">Leistungen</a></li>
+        <li><a href="#occasionen">Occasionen</a></li>
+        <li><a href="#werkstatt">Werkstatt</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+      <div class="menu__fuss">
+        <a href="tel:+41449403636">044 940 36 36</a>
+        <a href="mailto:garage@moscaroli.ch">garage@moscaroli.ch</a>
+        <p>Steigstrasse 1, 8610 Uster</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top" aria-labelledby="hero-titel">
+      <picture class="hero__bild">
+        <source media="(max-width: 47.99em)" srcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" sizes="100vw">
+        <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" sizes="100vw" width="1920" height="1080" alt="Mechaniker in grauer Arbeitskleidung prüft den Motorraum eines Autos" fetchpriority="high">
+      </picture>
+      <div class="hero__inhalt">
+        <p class="hero__zeile">Steigstrasse 1 · Uster</p>
+        <h1 class="hero__titel" id="hero-titel">Fachwerkstatt für<br>alle Marken.</h1>
+        <a class="knopf knopf--orange" href="tel:+41449403636"><span class="knopf__punkt" aria-hidden="true"></span>044 940 36 36 anrufen</a>
+      </div>
+    </section>
+
+    <section class="intro" aria-labelledby="intro-titel">
+      <div class="raster">
+        <p class="etikett intro__etikett" data-zeige>Seit 2007 Garage Moscaroli</p>
+        <h2 class="intro__titel" id="intro-titel" data-zeige>Wartung, Service und Reparatur aus einer Hand. Mit Ersatzteilen in Erstausrüster&shy;qualität.</h2>
+        <div class="intro__text" data-zeige>
+          <p>Als Fachwerkstätte kennen wir Ihr Auto, egal welche Marke. Dank langjähriger Erfahrung gehen wir effizient auf Ihre Wünsche ein: kompetent, zuverlässig und schnell.</p>
+        </div>
+        <ol class="chronik" aria-label="Firmengeschichte" data-zeige>
+          <li><span class="chronik__jahr">bis 1989</span><span>Mobilelektrik Schneeberger &amp; Schoder</span></li>
+          <li><span class="chronik__jahr">1989</span><span>Die Diesel + Elektro AG Zürich (DEZAG), Bosch-Grosshändler, übernimmt die Filiale</span></li>
+          <li><span class="chronik__jahr">1992</span><span>Attilio Moscaroli wird Betriebsleiter</span></li>
+          <li><span class="chronik__jahr">2007</span><span>Im April wird aus der DEZAG-Filiale die Garage Moscaroli GmbH</span></li>
+        </ol>
+      </div>
+      <div class="achse" aria-hidden="true" data-zeige><span></span><span></span></div>
+    </section>
+
+    <section class="leistungen" id="leistungen" aria-labelledby="leistungen-titel">
+      <div class="raster">
+        <div class="leistungen__kopf">
+          <h2 class="gross" id="leistungen-titel" data-zeige>Leistungen</h2>
+          <figure class="leistungen__bild" data-zeige>
+            <img src="img/reifen-600.webp" srcset="img/reifen-600.webp 600w, img/reifen-1000.webp 1000w" sizes="(min-width: 62em) 30vw, 80vw" width="600" height="750" loading="lazy" decoding="async" alt="Mechaniker mit Handschuhen montiert ein Rad">
+          </figure>
+        </div>
+        <div class="gruppen">
+          <div class="gruppe" data-zeige>
+            <h3 class="gruppe__titel">Wartung</h3>
+            <ul class="liste">
+              <li>Inspektions-Service nach Herstellervorgaben</li>
+              <li>Öl-Service</li>
+              <li>Diesel-Service</li>
+              <li>Car-Check-Service</li>
+              <li>Abgaswartung und Vorbereitung für die Motorfahrzeugkontrolle (MFK)</li>
+            </ul>
+          </div>
+          <div class="gruppe" data-zeige>
+            <h3 class="gruppe__titel">Reparatur</h3>
+            <ul class="liste">
+              <li>Reparaturen aller Marken</li>
+              <li>Elektrik-Service</li>
+              <li>Bremsen-Service</li>
+              <li>Klima-Service</li>
+              <li>Car-Multimedia-Service</li>
+              <li>Smart Repair</li>
+            </ul>
+          </div>
+          <div class="gruppe" data-zeige>
+            <h3 class="gruppe__titel">Räder und Glas</h3>
+            <ul class="liste">
+              <li>Reifen-Service</li>
+              <li>4-Kopf-Achsvermessung</li>
+              <li>Einlagerung Ihrer Räder im Reifenhotel</li>
+              <li>Glas-Service, Reparatur und Ersatz</li>
+            </ul>
+          </div>
+          <div class="gruppe" data-zeige>
+            <h3 class="gruppe__titel">Mobil bleiben</h3>
+            <ul class="liste">
+              <li>Ersatzwagen</li>
+              <li>Hol- und Bringservice</li>
+              <li>24-Stunden-Auftragsannahme</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="glanz" aria-labelledby="glanz-titel">
+      <div class="glanz__tafel">
+        <div class="glanz__text">
+          <p class="etikett etikett--dunkel" data-zeige>Zusatz zum Service</p>
+          <h2 class="glanz__titel" id="glanz-titel" data-zeige><span class="glanz__wort">Lack&shy;aufbereitung</span></h2>
+          <p data-zeige>Auf Wunsch bringen wir Ihr Auto nach dem Service oder der Reparatur auch aussen wieder zum Glänzen: aufpolieren und aufwachsen mit der Profi-Linie von Meguiar’s, für den Werterhalt Ihres Wagens.</p>
+          <p class="preis" data-zeige><span>ab</span> CHF 250.– <span>exkl. MWST</span></p>
+        </div>
+        <figure class="glanz__bild" data-zeige>
+          <img src="img/oel-800.webp" srcset="img/oel-800.webp 800w, img/oel-1200.webp 1200w" sizes="(min-width: 62em) 40vw, 90vw" width="800" height="533" loading="lazy" decoding="async" alt="Motoröl wird mit einem Trichter in den Motor gefüllt">
+        </figure>
+      </div>
+    </section>
+
+    <section class="occasionen" id="occasionen" aria-labelledby="occ-titel">
+      <div class="raster">
+        <h2 class="gross" id="occ-titel" data-zeige>Occasionen</h2>
+        <div class="occasionen__text" data-zeige>
+          <p class="gross-text">Aktuelle Occasionen nennen wir Ihnen gerne persönlich. Rufen Sie an oder schreiben Sie uns.</p>
+          <p class="occasionen__wege">
+            <a class="linie-link" href="tel:+41449403636">044 940 36 36</a>
+            <a class="linie-link" href="mailto:garage@moscaroli.ch?subject=Anfrage%20Occasionen">garage@moscaroli.ch</a>
+          </p>
+        </div>
+        <ul class="fakten" aria-label="Weitere Leistungen beim Autokauf" data-zeige>
+          <li>Finanzierungen</li>
+          <li>Gebrauchtwagengarantie</li>
+          <li>Mobilitätsgarantie 12 oder 24 Monate</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Blick in eine Werkstatt">
+      <figure class="band__bild">
+        <img src="img/werkstatt-1600.webp" srcset="img/werkstatt-960.webp 960w, img/werkstatt-1600.webp 1600w, img/werkstatt-2400.webp 2400w" sizes="100vw" width="1600" height="800" loading="lazy" decoding="async" alt="Helle Werkstatt mit Hebebühnen und Autos im Service">
+      </figure>
+    </section>
+
+    <section class="werkstatt" id="werkstatt" aria-labelledby="werkstatt-titel">
+      <div class="raster">
+        <figure class="portrait" data-zeige>
+          <img src="img/attilio-190.webp" width="190" height="272" loading="lazy" decoding="async" alt="Portrait von Attilio Moscaroli">
+          <figcaption>Attilio Moscaroli<br><span>Geschäftsführer</span></figcaption>
+        </figure>
+        <div class="werkstatt__text">
+          <h2 class="gross" id="werkstatt-titel" data-zeige>Die Werkstatt</h2>
+          <p class="gross-text" data-zeige>Attilio Moscaroli kennt diese Werkstatt seit 1992: zuerst als Betriebsleiter der DEZAG-Filiale, seit 2007 als Geschäftsführer der Garage Moscaroli GmbH.</p>
+          <p data-zeige>Für die Mitarbeit in der Werkstatt ist zurzeit eine Stelle offen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="kontakt" id="kontakt" aria-labelledby="kontakt-titel">
+      <div class="raster">
+        <h2 class="gross" id="kontakt-titel" data-zeige>Kontakt</h2>
+
+        <div class="kontakt__direkt" data-zeige>
+          <a class="kontakt__tel" href="tel:+41449403636">044 940 36 36</a>
+          <a class="linie-link linie-link--hell" href="mailto:garage@moscaroli.ch">garage@moscaroli.ch</a>
+          <p class="kontakt__adresse">Garage Moscaroli GmbH<br>Steigstrasse 1<br>8610 Uster</p>
+          <p class="klein">Fax 044 940 36 38</p>
+        </div>
+
+        <div class="zeiten" data-zeige data-zeiten='{"1":[["07:30","12:00"],["13:30","18:00"]],"2":[["07:30","12:00"],["13:30","18:00"]],"3":[["07:30","12:00"],["13:30","18:00"]],"4":[["07:30","12:00"],["13:30","18:00"]],"5":[["07:30","12:00"],["13:30","17:00"]]}'>
+          <h3 class="etikett">Öffnungszeiten</h3>
+          <p class="zeiten__status" data-status aria-live="polite"></p>
+          <table class="zeiten__tabelle">
+            <caption class="unsichtbar">Öffnungszeiten der Werkstatt</caption>
+            <tbody>
+              <tr data-tag="1"><th scope="row">Montag</th><td>07.30–12.00</td><td>13.30–18.00</td></tr>
+              <tr data-tag="2"><th scope="row">Dienstag</th><td>07.30–12.00</td><td>13.30–18.00</td></tr>
+              <tr data-tag="3"><th scope="row">Mittwoch</th><td>07.30–12.00</td><td>13.30–18.00</td></tr>
+              <tr data-tag="4"><th scope="row">Donnerstag</th><td>07.30–12.00</td><td>13.30–18.00</td></tr>
+              <tr data-tag="5"><th scope="row">Freitag</th><td>07.30–12.00</td><td>13.30–17.00</td></tr>
+              <tr data-tag="6"><th scope="row">Samstag</th><td colspan="2">nach Vereinbarung</td></tr>
+              <tr data-tag="0"><th scope="row">Sonntag</th><td colspan="2">geschlossen</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <a class="karte" href="https://www.google.com/maps/dir/?api=1&amp;destination=Garage+Moscaroli+Steigstrasse+1+8610+Uster" target="_blank" rel="noopener noreferrer" data-zeige>
+          <img src="img/karte-uster-600.webp" srcset="img/karte-uster-600.webp 600w, img/karte-uster-1200.webp 1200w" sizes="(min-width: 62em) 45vw, 92vw" width="600" height="400" loading="lazy" decoding="async" alt="Kartenausschnitt von Uster mit Standort Steigstrasse 1">
+          <span class="karte__text">Route planen <span aria-hidden="true">↗</span></span>
+        </a>
+        <p class="karte__quelle">Karte: © OpenStreetMap-Mitwirkende</p>
+
+        <form class="formular" data-mailto="garage@moscaroli.ch" data-betreff="Terminanfrage über die Website" data-zeige>
+          <h3 class="formular__titel">Termin anfragen</h3>
+          <p class="klein">Das Formular öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht. Es werden keine Daten über diese Website gespeichert.</p>
+          <div class="feld">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="80" data-mail-feld="Name" aria-describedby="f-name-fehler">
+            <span class="feld__fehler" id="f-name-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-tel">Telefon</label>
+            <input id="f-tel" name="telefon" type="tel" autocomplete="tel" required maxlength="20" data-mail-feld="Telefon" aria-describedby="f-tel-fehler">
+            <span class="feld__fehler" id="f-tel-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-auto">Auto (Marke und Modell)</label>
+            <input id="f-auto" name="auto" type="text" maxlength="80" data-mail-feld="Auto" aria-describedby="f-auto-fehler">
+            <span class="feld__fehler" id="f-auto-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-art">Worum geht es?</label>
+            <select id="f-art" name="art" data-mail-feld="Anliegen" aria-describedby="f-art-fehler">
+              <option>Service</option>
+              <option>Reparatur</option>
+              <option>Reifen</option>
+              <option>MFK-Vorbereitung</option>
+              <option>Lackaufbereitung</option>
+              <option>Occasion</option>
+              <option>Anderes</option>
+            </select>
+            <span class="feld__fehler" id="f-art-fehler"></span>
+          </div>
+          <div class="feld feld--breit">
+            <label for="f-text">Nachricht <span class="optional">(freiwillig)</span></label>
+            <textarea id="f-text" name="nachricht" rows="4" maxlength="1200" data-mail-feld="Nachricht" aria-describedby="f-text-fehler"></textarea>
+            <span class="feld__fehler" id="f-text-fehler"></span>
+          </div>
+          <div class="falle" aria-hidden="true">
+            <label for="f-web">Website</label>
+            <input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off" data-falle>
+          </div>
+          <div class="feld feld--breit feld--check">
+            <input id="f-ok" name="ok" type="checkbox" required aria-describedby="f-ok-fehler">
+            <label for="f-ok">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label>
+            <span class="feld__fehler" id="f-ok-fehler"></span>
+          </div>
+          <button class="knopf knopf--orange" type="submit"><span class="knopf__punkt" aria-hidden="true"></span>Anfrage vorbereiten</button>
+          <p class="formular__meldung" data-meldung role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <div class="raster">
+      <p class="fuss__marke">Garage Moscaroli</p>
+      <p>Steigstrasse 1, 8610 Uster<br><a href="tel:+41449403636">044 940 36 36</a> · <a href="mailto:garage@moscaroli.ch">garage@moscaroli.ch</a></p>
+      <ul class="fuss__links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+      <p class="fuss__klein">© <span data-jahr>2026</span> Garage Moscaroli GmbH · Demo-Entwurf, nicht die offizielle Website</p>
+    </div>
+  </footer>
+
+  <div class="leiste" aria-label="Schnellkontakt">
+    <a class="leiste__haupt" href="tel:+41449403636"><span class="knopf__punkt" aria-hidden="true"></span>Anrufen</a>
+    <a class="leiste__neben" href="#kontakt">Termin</a>
+  </div>
+</body>
+</html>
