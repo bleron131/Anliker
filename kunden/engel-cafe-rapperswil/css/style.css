@@ -89,9 +89,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .js .hero__ort, .js .hero__titel { opacity: 0; transform: translateY(1.5rem); transition: opacity 1s var(--weich), transform 1s var(--weich); }
 .js .hero__titel { transition-delay: 0.15s; }
 .hero.ist-da .hero__ort, .hero.ist-da .hero__titel { opacity: 1; transform: none; }
-.hero__status { position: absolute; z-index: 2; left: var(--rand); bottom: clamp(2.5rem, 7vh, 4rem); display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; font-size: 0.95rem; background: rgba(30, 20, 15, 0.55); padding: 0.5rem 1rem; border-radius: 999px; }
-.hero__punkt { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: #c9b8ac; }
-.hero__status.ist-offen .hero__punkt { background: #7fd19b; animation: puls 2.4s ease-in-out infinite; }
 @keyframes puls { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.45); opacity: 0.6; } }
 
 /* Einblenden */
@@ -141,9 +138,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .zeiten { padding: clamp(4.5rem, 11vw, 9rem) var(--rand); }
 .zeiten__raster { max-width: var(--breite); margin: 0 auto; display: grid; gap: 2rem; }
 .zeiten__kopf { display: grid; gap: 1rem; }
-.zeiten__status { font-weight: 600; display: inline-flex; align-items: center; }
-.zeiten__status::before { content: ""; width: 0.65rem; height: 0.65rem; border-radius: 50%; background: var(--stein); margin-right: 0.6rem; flex: none; }
-.zeiten__raster.ist-offen .zeiten__status::before { background: #2e7d4f; }
 .woche { border-top: 1px solid var(--kaffee); }
 .woche li { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "tag zeit" "band band"; gap: 0.35rem 1rem; padding: 0.85rem 0; border-bottom: 1px solid var(--linie); align-items: center; }
 .woche__tag { grid-area: tag; font-weight: 600; }

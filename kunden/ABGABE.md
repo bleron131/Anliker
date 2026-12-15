@@ -144,7 +144,7 @@ Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Sl
 | Betrieb | Mail | Stand |
 |---|---|---|
 | Häller Schreiner AG | Angebot mit Link und Preis, mit Telefonnummer, an schreiner_haeller@hotmail.com | Entwurf in Outlook, nicht gesendet |
-| Engel Café | Angebot mit Link und Preis, ohne Telefonnummer, an sonja_fasswald@gmx.at (einzige Adresse bei local.ch) | Entwurf in Outlook, nicht gesendet |
+| Engel Café | Angebot mit Link und Preis, ohne Telefonnummer, an sonja_fasswald@gmx.at (einzige Adresse bei local.ch). Hinweis: Speisekarte und Fotos werden ersetzt, sobald der Betrieb einverstanden ist und sie liefert | Entwurf in Outlook, nicht gesendet |
 
 ## Häller Schreiner AG, Schaffhausen
 
@@ -160,7 +160,7 @@ Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Sl
 **Konzept und Ideen**
 - Werkstatt-Slideshow «Arbeiten»: 21 echte Fotos laufen als Band durch, mit Filter nach Küchen, Schränken, Türen, Innenausbau und Möbeln. Jedes Foto öffnet sich gross in einer Lupe mit Pfeiltasten.
 - Leistungsverzeichnis: Beim Zeigen auf eine Leistung wechselt das Vorschaubild, ein Klick filtert die Slideshow.
-- Sicherheit: roter Abschnitt mit einem Riegel, der beim Scrollen zuschiebt.
+- Sicherheit: Text von der alten Seite neben einem echten Türfoto aus den Arbeiten (Riegel-Grafik auf Wunsch entfernt).
 - Fortschrittslinie oben, Team mit allen 9 Personen von der alten Seite, Kartenausschnitt mit Link «Route planen».
 - Farben: nur zwei Flächen, Kalk #f4f1ec (hell) und Graphit #18181a (dunkel); Rot #d40a1e nur als Akzent (Knöpfe, Linien, Riegel). Schriften: Familjen Grotesk (Titel und Text), Martian Mono (Zahlen, Masse).
 - Quellen: Texte, Fotos und Team von der alten Website, Bürozeiten von local.ch, Firmendaten aus dem Handelsregister (Zefix, CHE-260.034.096).
@@ -170,8 +170,7 @@ Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Sl
 **Ausgangslage:** keine Website. Daten von local.ch (Öffnungszeiten, Telefon, E-Mail, Merkmale: Terrasse mit Blick auf Engelplatz und Schloss, hausgemachte Kuchen, Apfelstrudel, Kaffee, Hunde willkommen) und Reiseportalen (Weinbar, Aperitif). Kein Handelsregistereintrag.
 
 **Konzept und Ideen**
-- Hero mit «Jetzt offen / Jetzt geschlossen» aus den echten Öffnungszeiten.
-- Öffnungszeiten als Wochenbalken auf einer Skala von 8 bis 20 Uhr, mit einer Markierung für die aktuelle Uhrzeit am heutigen Tag.
+- Öffnungszeiten als Wochenbalken auf einer Skala von 8 bis 20 Uhr, mit einer Markierung für die aktuelle Uhrzeit am heutigen Tag. Die Anzeige «Jetzt geschlossen» wurde auf Wunsch entfernt.
 - Slideshow «Am Tisch» mit Stimmungsbildern (klar als Stimmungsbilder gekennzeichnet).
 - Reservationsformular mit Prüfung: kein Datum in der Vergangenheit, Montag und Dienstag Ruhetag, Uhrzeit nur in den Öffnungszeiten. Der Betreff der Mail enthält Tag und Uhrzeit.
 - Logo: vom Nutzer geschicktes Foto des Schaufensters. Schriftzug «ENGEL» und Engel-Zeichnung daraus als Vektor nachgezeichnet (potrace), Ring und «CAFE & APERITIF» neu gesetzt. Als Datei in `img/logo-engel.svg`, auf der Seite oben (Schriftzug) und gross in der Fusszeile.

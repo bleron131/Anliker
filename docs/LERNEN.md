@@ -58,3 +58,6 @@ Der Nutzer brauchte 4 Runden, bis es passte. Diese Punkte gleich in Version 1 um
 30. Wenige Hintergrundfarben: eine helle und eine dunkle Fläche reichen. Die Markenfarbe nur als Akzent (Knöpfe, Linien), nicht als weitere Fläche (Rückmeldung zu Häller: «zu viele verschiedene Hintergrundfarben»).
 31. Bei Betrieben ohne Website zuerst Instagram, TikTok und Facebook nach eigenen Fotos suchen (per Websuche mit allowed_domains). Fotos von Gästen auf Tripadvisor oder Google nicht verwenden.
 32. Wenn der Nutzer ein Foto mit Logo schickt: Logo mit potrace nachzeichnen (Farbmaske für Schrift, lokaler Kontrast für feine Linien, kleine Teile per scipy.ndimage.label entfernen) und die Seitenfarben ans Logo anpassen. Das Foto selbst als echtes Bild einsetzen und im Impressum als Foto des Betriebs nennen.
+33. Keine abstrakten Grafiken als Bildersatz (Riegel bei Häller wirkte «reingeschissen»). Lieber ein echtes Foto des Betriebs passend zum Thema.
+34. Keine «Jetzt geschlossen»-Anzeige im Startbild: wirkt abweisend. Öffnungszeiten genügen.
+35. In Mails an Betriebe ohne Website schreiben, dass Platzhalter (Speisekarte, Fotos) ersetzt werden, wenn der Betrieb mit der Website einverstanden ist und die Inhalte liefert.
