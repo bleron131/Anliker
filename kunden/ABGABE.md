@@ -45,8 +45,8 @@ Alle 8 Seiten sind auf Netlify online. Der Name «rosen-winterthur» war bei Net
 | Fascino | nur Anfrage (Stern) | gesendet |
 | Physio4you | nur Anfrage (Stern) | gesendet |
 | Näf-metzg | nur Anfrage (Stern) | gesendet nach Prüfung des Shops (Entwurf war gelöscht, gleicher Text neu gesendet, Shop ergänzt) |
-| Escherwyss Kebab | Angebot | nicht gesendet, auf Wunsch des Nutzers |
-| Grob Schreinerei | nur Anfrage (Stern) | nicht gesendet, auf Wunsch des Nutzers |
+| Escherwyss Kebab | Angebot | vom Nutzer selbst gesendet (15.12.2026) |
+| Grob Schreinerei | nur Anfrage (Stern) | vom Nutzer selbst gesendet (15.12.2026) |
 
 ## Design pro Betrieb
 
@@ -211,8 +211,8 @@ In den Mails steht: «Die Vorschau bleibt eine Woche lang online.» Alle Mails g
 | coiffeur-fascino.netlify.app | nur Anfrage, kein Link | ohne Antwort **22.12.2026**; bei einem Ja: Link schicken, dann eine Woche ab diesem Tag |
 | physio4you-aarau.netlify.app | nur Anfrage, kein Link | wie Fascino |
 | naef-metzg.netlify.app | nur Anfrage, kein Link | wie Fascino |
-| escherwyss-kebab.netlify.app | keine Mail | jederzeit |
-| grob-schreinerei.netlify.app | keine Mail | jederzeit |
+| escherwyss-kebab.netlify.app | Angebot mit Link (vom Nutzer selbst gesendet) | **22.12.2026** |
+| grob-schreinerei.netlify.app | nur Anfrage, kein Link (vom Nutzer selbst gesendet) | wie Fascino |
 
 Ausnahme: Hat ein Betrieb zugesagt oder um mehr Zeit gebeten, bleibt seine Seite online.
 
