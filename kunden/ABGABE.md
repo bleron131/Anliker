@@ -44,7 +44,7 @@ Alle 8 Seiten sind auf Netlify online. Der Name «rosen-winterthur» war bei Net
 | Gladiator Pinza | Angebot mit Link und Preis, ohne Telefonnummer | gesendet |
 | Fascino | nur Anfrage (Stern) | gesendet |
 | Physio4you | nur Anfrage (Stern) | gesendet |
-| Näf-metzg | nur Anfrage (Stern) | zurückgehalten, bis der eingebaute Shop geprüft ist |
+| Näf-metzg | nur Anfrage (Stern) | gesendet nach Prüfung des Shops (Entwurf war gelöscht, gleicher Text neu gesendet, Shop ergänzt) |
 | Escherwyss Kebab | Angebot | nicht gesendet, Entwurf wurde in Outlook gelöscht |
 | Grob Schreinerei | nur Anfrage (Stern) | nicht gesendet, Entwurf wurde in Outlook gelöscht |
 
