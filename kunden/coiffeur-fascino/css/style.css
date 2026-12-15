@@ -170,7 +170,6 @@ body.menu-offen .kopf { background: var(--espresso); color: var(--seta); }
 @media (min-width: 62em) { .salon .titel { grid-column: 1 / 8; } .salon__text { grid-column: 9 / 13; align-self: end; margin-bottom: 3rem; } }
 .streifen__liste { display: flex; gap: clamp(0.9rem, 1.8vw, 1.75rem); overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 var(--rand) 1.25rem; scrollbar-width: thin; scrollbar-color: var(--ottone) transparent; }
 .streifen__liste li { flex: 0 0 auto; width: clamp(15rem, 66vw, 23rem); scroll-snap-align: start; }
-.streifen__liste li:nth-child(even) { margin-top: 3rem; }
 .streifen__liste img { border-radius: 4px; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 /* Mit JavaScript: der Streifen läuft langsam und endlos durch, wie eine Slideshow */
 .streifen--laeuft { overflow: hidden; }
@@ -180,7 +179,6 @@ body.menu-offen .kopf { background: var(--espresso); color: var(--seta); }
 .streifen__steuerung { margin-top: 1.5rem; }
 .streifen__knopf { justify-self: start; background: none; border: 1px solid var(--linie); border-radius: 999px; padding: 0.55rem 1.2rem; min-height: 2.75rem; font-size: 0.9rem; cursor: pointer; color: var(--espresso, inherit); }
 .streifen__knopf:hover { border-color: currentColor; }
-@media (min-width: 62em) { .streifen__liste li:nth-child(even) { margin-top: 4.5rem; } }
 
 /* Team-Wochenplan */
 .team { padding-block: clamp(3rem, 7vw, 6rem) clamp(5rem, 11vw, 9rem); }
