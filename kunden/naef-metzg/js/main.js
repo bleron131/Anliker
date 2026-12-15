@@ -188,7 +188,8 @@
           if (w) zeilen.push(f.getAttribute("data-mail-feld") + ": " + w);
         });
         var betreff = form.getAttribute("data-betreff") || "Anfrage über die Website";
-        var link = "mailto:" + form.getAttribute("data-mailto") + "?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(zeilen.join("\n") + "\n");
+        var text = typeof form.__mailText === "function" ? form.__mailText() : zeilen.join("\n") + "\n";
+        var link = "mailto:" + form.getAttribute("data-mailto") + "?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(text);
         zeigen("Ihr E-Mail-Programm öffnet sich mit der fertigen Nachricht. Bitte dort auf «Senden» klicken.", true);
         window.location.href = link;
       });
@@ -356,6 +357,50 @@ function shop(h) {
     }
   }, true);
 
+  /* Übersichtliche Bestell-Mail mit Abschnitten */
+  var wert = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ""; };
+  form.__mailText = function () {
+    var z = [];
+    var name = wert("b-name");
+    z.push("Guten Tag", "", "ich möchte gerne folgende Bestellung aufgeben.", "");
+    z.push("ABHOLUNG");
+    z.push("Ort: " + (ort.value ? ort.options[ort.selectedIndex].text : ""));
+    z.push("Tag: " + tagText.value);
+    var menu = document.getElementById("b-menu").value;
+    var ausf = document.getElementById("b-ausf").value;
+    var pers = wert("b-pers");
+    var zusatz = [];
+    if (ausf) zusatz.push("Ausführung: " + ausf);
+    if (pers) zusatz.push(pers + (pers === "1" ? " Person" : " Personen"));
+    z.push("Bestellung für: " + (menu || "Allgemeines Sortiment") + (zusatz.length ? " (" + zusatz.join(", ") + ")" : ""));
+    var gruppen = [["fleisch", "FLEISCH"], ["saucen", "SAUCEN (je 150 g)"], ["teig", "TEIGARTIKEL"]];
+    var total = 0;
+    gruppen.forEach(function (g) {
+      var teil = [];
+      artikel.forEach(function (a) {
+        var m = menge(a);
+        if (!m || !a.closest("#" + g[0])) return;
+        var kg = a.getAttribute("data-einheit") === "kg";
+        var preis = parseFloat(a.getAttribute("data-preis"));
+        var betrag = kg ? preis * m / 1000 : preis * m;
+        total += betrag;
+        var n = a.getAttribute("data-name").replace(/^Sauce /, "");
+        teil.push("- " + (kg ? m + " g " : m + " × ") + n + " – ca. " + chf(betrag));
+      });
+      if (g[0] === "fleisch") {
+        var w = wunsch ? wunsch.value.trim().replace(/\s*\n\s*/g, ", ") : "";
+        if (w) teil.push("- Diverses Fleisch: " + w + " – nach Gewicht");
+      }
+      if (teil.length) { z.push("", g[1]); z = z.concat(teil); }
+    });
+    if (total > 0) z.push("", "Richtwert total: ca. " + chf(total), "(Fleisch wird nach effektivem Gewicht verrechnet.)");
+    var bem = wert("b-text");
+    if (bem) z.push("", "BEMERKUNG", bem);
+    z.push("", "KONTAKT", "Name: " + name, "Telefon: " + wert("b-tel"), "E-Mail: " + wert("b-mail"));
+    z.push("", "Vielen Dank und freundliche Grüsse", name, "");
+    return z.join("\n");
+  };
+
   /* Gewählte Abholung und Empfehlung überall anzeigen, wie im bisherigen Shop */
   var menuWahl = document.getElementById("b-menu");
   var ausfWahl = document.getElementById("b-ausf");
@@ -373,6 +418,9 @@ function shop(h) {
     setzeText("[data-wahl-tag]", tagText.value || "noch nicht gewählt");
     setzeText("[data-wahl-menu]", (menu || "Allgemeines Sortiment") + (zusatz.length ? " (" + zusatz.join(", ") + ")" : ""));
     setzeText("[data-ausf-text]", ausf === "Platte" ? "Auf der Platte" : "In der Schale");
+    var betreff = "Bestellung Online-Shop";
+    if (ort.value) betreff += " – Abholung " + ort.value.split(",")[0] + (tagText.value ? ", " + tagText.value : "");
+    form.setAttribute("data-betreff", betreff);
     var geaendert = false;
     artikel.forEach(function (a) {
       var nur = a.getAttribute("data-nur");
