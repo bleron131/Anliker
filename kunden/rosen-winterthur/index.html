@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Rosen Restaurant Pizzeria Winterthur – Kebab, Pide, Falafel und Pizza</title>
+  <meta name="description" content="Rosen Restaurant Pizzeria an der Loorstrasse 31 in Winterthur: türkische und italienische Küche, Taschenbrot frisch gebacken, hausgemachte Falafel, Pizza. Terrasse, Take-away, Parkplätze. Di–So 11–23 Uhr.">
+  <meta name="theme-color" content="#1f1a17">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/hero-mobil-960.webp" imagesrcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" imagesizes="100vw" media="(max-width: 47.99em)">
+  <link rel="preload" as="image" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" imagesizes="100vw" media="(min-width: 48em)">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" href="#top" aria-label="Rosen Restaurant Pizzeria, zum Seitenanfang">
+        <span class="marke__name">Rosen</span>
+        <span class="marke__zusatz">Restaurant<br>Pizzeria</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#kueche">Küche</a></li>
+          <li><a href="#haus">Bei uns</a></li>
+          <li><a href="#zeiten">Zeiten</a></li>
+          <li><a href="#tisch">Reservieren</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__knopf" href="tel:+41783230333">078 323 03 33</a>
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-knopf__text">Menü</span>
+        <span class="menu-knopf__striche" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <ul class="menu__liste">
+        <li><a href="#kueche">Küche</a></li>
+        <li><a href="#haus">Bei uns</a></li>
+        <li><a href="#zeiten">Zeiten</a></li>
+        <li><a href="#tisch">Reservieren</a></li>
+      </ul>
+      <div class="menu__fuss">
+        <a href="tel:+41783230333">078 323 03 33</a>
+        <p>Loorstrasse 31, 8400 Winterthur</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top" aria-labelledby="hero-titel">
+      <picture class="hero__bild">
+        <source media="(max-width: 47.99em)" srcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" sizes="100vw">
+        <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" sizes="100vw" width="1920" height="1080" alt="Gedeckter Tisch mit Fladenbrot, Spiessen, Köfte, Salat und türkischem Tee" fetchpriority="high">
+      </picture>
+      <div class="hero__inhalt">
+        <h1 class="hero__titel" id="hero-titel">Jedes Brot<br><em>frisch gebacken.</em></h1>
+        <p class="hero__zeile">Türkische und italienische Küche an der Loorstrasse&nbsp;31 in Winterthur</p>
+      </div>
+    </section>
+
+    <div class="band" aria-hidden="true">
+      <p class="band__lauf"><span>Kebab</span><span>Pide</span><span>Falafel</span><span>Pizza</span><span>Döner</span><span>Baklava</span><span>Kebab</span><span>Pide</span><span>Falafel</span><span>Pizza</span><span>Döner</span><span>Baklava</span></p>
+    </div>
+
+    <section class="intro" aria-labelledby="intro-titel">
+      <div class="raster">
+        <p class="etikett" data-zeige>Rosen an der Loorstrasse</p>
+        <h2 class="intro__titel" id="intro-titel" data-zeige>Das Taschenbrot backen wir für jeden Kebab frisch.</h2>
+        <div class="intro__text" data-zeige>
+          <p class="gross-text">Warm aus dem Ofen und gleich gefüllt. Das schmecken Sie beim ersten Biss.</p>
+          <p>Dazu Falafel, die wir selbst machen, Pide und Pizza. Zwei Küchen unter einem Dach, in einer warmen, familiären Stimmung.</p>
+        </div>
+        <figure class="intro__bild bogen" data-zeige>
+          <img src="img/teller-700.webp" srcset="img/teller-700.webp 700w, img/teller-1200.webp 1200w" sizes="(min-width: 62em) 34vw, 90vw" width="700" height="525" loading="lazy" alt="Teller mit zwei gegrillten Adana-Spiessen, Tomate, Peperoni und Sauce, daneben Reis">
+        </figure>
+      </div>
+    </section>
+
+    <section class="kueche" id="kueche" aria-labelledby="kueche-titel">
+      <div class="raster">
+        <h2 class="titel" id="kueche-titel" data-zeige>Zwei Küchen,<br><em>ein Ofen.</em></h2>
+        <div class="seite seite--tr" data-zeige>
+          <p class="seite__kopf"><span class="seite__nr">01</span>Aus der türkischen Küche</p>
+          <ul class="gericht-liste">
+            <li><strong>Kebab</strong><span>im frisch gebackenen Taschenbrot</span></li>
+            <li><strong>Döner</strong><span>vom Spiess</span></li>
+            <li><strong>Pide</strong><span>das türkische Schiffchen aus dem Ofen</span></li>
+            <li><strong>Falafel</strong><span>hausgemacht</span></li>
+            <li><strong>Baklava</strong><span>zum Schluss, süss</span></li>
+          </ul>
+        </div>
+        <figure class="kueche__pizza bogen" data-zeige>
+          <img src="img/pizza-600.webp" srcset="img/pizza-600.webp 600w, img/pizza-1000.webp 1000w" sizes="(min-width: 62em) 26vw, 70vw" width="600" height="600" loading="lazy" alt="Pizza mit Tomaten, Oliven und Wurstscheiben auf einem Holzbrett">
+        </figure>
+        <div class="seite seite--it" data-zeige>
+          <p class="seite__kopf"><span class="seite__nr">02</span>Aus der italienischen Küche</p>
+          <ul class="gericht-liste">
+            <li><strong>Pizza</strong><span>aus dem Ofen, zum Hieressen oder Mitnehmen</span></li>
+          </ul>
+          <p class="kueche__hinweis">Die ganze Karte mit Preisen bekommen Sie bei uns im Restaurant oder am Telefon unter <a href="tel:+41783230333">078 323 03 33</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="haus" id="haus" aria-labelledby="haus-titel">
+      <div class="haus__tafel">
+        <div class="raster">
+          <h2 class="titel titel--hell" id="haus-titel" data-zeige>Schnell zu Mittag.<br><em>In Ruhe am Abend.</em></h2>
+          <p class="haus__text" data-zeige>Ob Sie über Mittag nur kurz Zeit haben oder abends mit der Familie lange sitzen bleiben: Bei uns geht beides. Die Stimmung ist warm und familiär.</p>
+          <dl class="haus__liste">
+            <div data-zeige><dt>Terrasse</dt><dd>Im Sommer essen Sie draussen.</dd></div>
+            <div data-zeige><dt>Take-away</dt><dd>Anrufen, bestellen, abholen.</dd></div>
+            <div data-zeige><dt>Parkplätze</dt><dd>Sie finden einen Platz fürs Auto.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="besuch" id="zeiten" aria-labelledby="zeiten-titel">
+      <div class="raster">
+        <h2 class="titel" id="zeiten-titel" data-zeige>Kommen Sie<br><em>vorbei.</em></h2>
+        <div class="zeiten" data-zeige data-zeiten='{"0":[["11:00","23:00"]],"2":[["11:00","23:00"]],"3":[["11:00","23:00"]],"4":[["11:00","23:00"]],"5":[["11:00","23:00"]],"6":[["11:00","23:00"]]}'>
+          <p class="zeiten__status" data-status role="status"></p>
+          <table class="zeiten__tabelle">
+            <caption class="unsichtbar">Öffnungszeiten</caption>
+            <tbody>
+              <tr data-tag="1"><th scope="row">Montag</th><td>Ruhetag</td></tr>
+              <tr data-tag="2"><th scope="row">Dienstag</th><td>11.00 – 23.00</td></tr>
+              <tr data-tag="3"><th scope="row">Mittwoch</th><td>11.00 – 23.00</td></tr>
+              <tr data-tag="4"><th scope="row">Donnerstag</th><td>11.00 – 23.00</td></tr>
+              <tr data-tag="5"><th scope="row">Freitag</th><td>11.00 – 23.00</td></tr>
+              <tr data-tag="6"><th scope="row">Samstag</th><td>11.00 – 23.00</td></tr>
+              <tr data-tag="0"><th scope="row">Sonntag</th><td>11.00 – 23.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="adresse" data-zeige>
+          <p class="adresse__gross">Loorstrasse 31<br>8400 Winterthur</p>
+          <p><a class="telefon" href="tel:+41783230333">078 323 03 33</a></p>
+          <p><a class="linie-link" href="mailto:rosenrestaurant@gmail.com">rosenrestaurant@gmail.com</a></p>
+        </div>
+        <a class="karte" data-zeige href="https://www.google.com/maps/dir/?api=1&amp;destination=Loorstrasse+31%2C+8400+Winterthur" target="_blank" rel="noopener noreferrer">
+          <img src="img/karte-loorstrasse-600.webp" srcset="img/karte-loorstrasse-600.webp 600w, img/karte-loorstrasse-1200.webp 1200w" sizes="(min-width: 62em) 40vw, 100vw" width="600" height="400" loading="lazy" alt="Kartenausschnitt mit der Loorstrasse 31 in Winterthur">
+          <span class="karte__text">Route planen<span class="unsichtbar"> (öffnet Google Maps in neuem Fenster)</span></span>
+        </a>
+        <p class="karte__quelle">Karte: © OpenStreetMap-Mitwirkende</p>
+      </div>
+    </section>
+
+    <section class="tisch" id="tisch" aria-labelledby="tisch-titel">
+      <div class="raster">
+        <div class="tisch__kopf" data-zeige>
+          <h2 class="titel" id="tisch-titel">Einen Tisch<br><em>reservieren.</em></h2>
+          <p>Am schnellsten per Telefon: <a href="tel:+41783230333">078 323 03 33</a>. Oder hier ausfüllen, dann öffnet sich Ihr E-Mail-Programm mit einer fertigen Nachricht an uns.</p>
+        </div>
+        <form class="formular" data-mailto="rosenrestaurant@gmail.com" data-betreff="Reservation über die Website" data-zeige>
+          <div class="feld feld--breit">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="80" data-mail-feld="Name" aria-describedby="f-name-fehler">
+            <span class="feld__fehler" id="f-name-fehler"></span>
+          </div>
+          <div class="feld feld--breit">
+            <label for="f-tel">Telefon</label>
+            <input id="f-tel" name="telefon" type="tel" autocomplete="tel" required maxlength="20" data-mail-feld="Telefon" aria-describedby="f-tel-fehler">
+            <span class="feld__fehler" id="f-tel-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-datum">Datum</label>
+            <input id="f-datum" name="datum" type="date" required data-mail-feld="Datum" aria-describedby="f-datum-fehler">
+            <span class="feld__fehler" id="f-datum-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-zeit">Uhrzeit</label>
+            <input id="f-zeit" name="zeit" type="time" min="11:00" max="22:30" required data-mail-feld="Uhrzeit" aria-describedby="f-zeit-fehler">
+            <span class="feld__fehler" id="f-zeit-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-personen">Personen</label>
+            <input id="f-personen" name="personen" type="number" min="1" max="40" inputmode="numeric" required data-mail-feld="Personen" aria-describedby="f-personen-fehler">
+            <span class="feld__fehler" id="f-personen-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-ort">Wo</label>
+            <select id="f-ort" name="ort" data-mail-feld="Platz">
+              <option>Egal</option>
+              <option>Drinnen</option>
+              <option>Terrasse</option>
+            </select>
+          </div>
+          <div class="falle" aria-hidden="true">
+            <label for="f-web">Website</label>
+            <input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off" data-falle>
+          </div>
+          <div class="feld feld--breit feld--check">
+            <input id="f-ok" name="ok" type="checkbox" required aria-describedby="f-ok-fehler">
+            <label for="f-ok">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label>
+            <span class="feld__fehler" id="f-ok-fehler"></span>
+          </div>
+          <button class="knopf" type="submit">Reservation vorbereiten</button>
+          <p class="formular__meldung" data-meldung role="status"></p>
+          <p class="formular__klein">Die Reservation gilt, sobald wir sie bestätigt haben. Am Montag ist Ruhetag.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <div class="raster">
+      <p class="fuss__marke">Rosen <span>Restaurant Pizzeria</span></p>
+      <p>Loorstrasse 31, 8400 Winterthur<br><a href="tel:+41783230333">078 323 03 33</a> · <a href="mailto:rosenrestaurant@gmail.com">rosenrestaurant@gmail.com</a></p>
+      <ul class="fuss__links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+      <p class="fuss__klein">© <span data-jahr>2026</span> Rosen Restaurant Pizzeria · Demo-Entwurf, nicht die offizielle Website</p>
+    </div>
+  </footer>
+
+  <div class="leiste" aria-label="Schnellkontakt">
+    <a class="leiste__haupt" href="tel:+41783230333">Anrufen</a>
+    <a class="leiste__neben" href="#tisch">Reservieren</a>
+  </div>
+</body>
+</html>
