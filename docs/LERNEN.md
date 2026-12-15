@@ -61,3 +61,7 @@ Der Nutzer brauchte 4 Runden, bis es passte. Diese Punkte gleich in Version 1 um
 33. Keine abstrakten Grafiken als Bildersatz (Riegel bei Häller wirkte «reingeschissen»). Lieber ein echtes Foto des Betriebs passend zum Thema.
 34. Keine «Jetzt geschlossen»-Anzeige im Startbild: wirkt abweisend. Öffnungszeiten genügen.
 35. In Mails an Betriebe ohne Website schreiben, dass Platzhalter (Speisekarte, Fotos) ersetzt werden, wenn der Betrieb mit der Website einverstanden ist und die Inhalte liefert.
+
+### Netlify-Kosten (Gratis-Plan)
+36. Jeder Produktions-Upload kostet 15 von 300 Credits pro Monat. Am 15.12.2026 waren nach rund 18 Uploads nur noch 29 Credits übrig, danach sperrt Netlify neue Uploads bis zum nächsten Abrechnungsmonat. Deshalb: Änderungen sammeln, lokal fertig testen und erst dann einmal hochladen. Live-Seiten nicht unnötig automatisch testen, Besuche kosten auch Credits (20 pro GB, 2 pro 10 000 Anfragen).
+37. Sind die Credits ganz aufgebraucht, gehen alle Seiten des Teams offline («Site not available») bis zum nächsten Abrechnungsmonat.
