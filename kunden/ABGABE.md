@@ -143,8 +143,8 @@ Auftrag: 1 Betrieb mit veralteter Website, 1 Betrieb ohne Website, kein Shop, Sl
 
 | Betrieb | Mail | Stand |
 |---|---|---|
-| Häller Schreiner AG | Angebot mit Link und Preis, mit Telefonnummer, an schreiner_haeller@hotmail.com | Entwurf in Outlook, nicht gesendet |
-| Engel Café | Angebot mit Link und Preis, ohne Telefonnummer, an sonja_fasswald@gmx.at (einzige Adresse bei local.ch). Hinweis: Speisekarte und Fotos werden ersetzt, sobald der Betrieb einverstanden ist und sie liefert | Entwurf in Outlook, nicht gesendet |
+| Häller Schreiner AG | Angebot mit Link und Preis, mit Telefonnummer, an schreiner_haeller@hotmail.com | gesendet 15.12.2026 |
+| Engel Café | Angebot mit Link und Preis, ohne Telefonnummer, an sonja_fasswald@gmx.at (einzige Adresse bei local.ch). Hinweis: Speisekarte und Fotos werden ersetzt, sobald der Betrieb einverstanden ist und sie liefert | gesendet 15.12.2026 |
 
 ## Häller Schreiner AG, Schaffhausen
 
