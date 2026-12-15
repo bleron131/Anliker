@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>NÄF-metzg Mosnang und Wil – Metzgerei, Catering, Hochzeit und Events</title>
+  <meta name="description" content="Familienbetrieb seit über 65 Jahren: Metzgerei in Mosnang und Wil, Stadt Imbiss Wil, Catering mit Spiessli- und Hamburgergrill, Hochzeits- und Eventplanung, Hausschlachtungen. Fleisch aus dem Mosliger Gebirge.">
+  <meta name="theme-color" content="#171412">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/hero-mobil-960.webp" imagesrcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" imagesizes="100vw" media="(max-width: 47.99em)">
+  <link rel="preload" as="image" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" imagesizes="100vw" media="(min-width: 48em)">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" href="#top" aria-label="NÄF-metzg, zum Seitenanfang">
+        <span class="marke__name">NÄF<span>-metzg</span></span>
+        <span class="marke__zusatz">Gutes aus der Region</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#metzg">Metzg</a></li>
+          <li><a href="#catering">Catering</a></li>
+          <li><a href="#hochzeit">Hochzeit &amp; Events</a></li>
+          <li><a href="#standorte">Standorte</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__shop" href="https://shop.naef-metzg.ch/" target="_blank" rel="noopener noreferrer">Online bestellen</a>
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-knopf__text">Menü</span>
+        <span class="menu-knopf__striche" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <ul class="menu__liste">
+        <li><a href="#familie">Familie</a></li>
+        <li><a href="#metzg">Metzg</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#hochzeit">Hochzeit &amp; Events</a></li>
+        <li><a href="#standorte">Standorte</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+      <div class="menu__fuss">
+        <a href="https://shop.naef-metzg.ch/" target="_blank" rel="noopener noreferrer">Online bestellen ↗</a>
+        <a href="tel:+41719831504">071 983 15 04</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top" aria-labelledby="hero-titel">
+      <picture class="hero__bild">
+        <source media="(max-width: 47.99em)" srcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" sizes="100vw">
+        <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" sizes="100vw" width="1920" height="1080" alt="Metzger hinter einer langen Fleisch- und Wursttheke" fetchpriority="high">
+      </picture>
+      <div class="hero__inhalt">
+        <h1 class="hero__titel" id="hero-titel"><span>Gutes aus</span> <span>der Region.</span></h1>
+        <p class="hero__zeile">Metzgerei, Catering und Events aus Mosnang im Toggenburg</p>
+      </div>
+    </section>
+
+    <section class="familie" id="familie" aria-labelledby="familie-titel">
+      <div class="raster">
+        <div class="stempel" aria-hidden="true">
+          <svg viewBox="0 0 200 200" focusable="false">
+            <defs><path id="kreis" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0" /></defs>
+            <text><textPath href="#kreis">FAMILIE NÄF · MOSNANG · SEIT ÜBER 65 JAHREN ·</textPath></text>
+          </svg>
+          <span>3.<br>Gen.</span>
+        </div>
+        <p class="etikett" data-zeige>Familienbetrieb</p>
+        <h2 class="titel" id="familie-titel" data-zeige>Seit mehr als 65&nbsp;Jahren in der Familie.</h2>
+        <p class="familie__lead" data-zeige>Die drei Brüder Andreas, Thomas und Sandro haben die NÄF-metzg 2022 als 3.&nbsp;Generation von ihren Eltern Albert und Edith übernommen.</p>
+        <figure class="familie__laden" data-zeige>
+          <img src="img/laden-438.webp" width="438" height="400" loading="lazy" decoding="async" alt="Eingang der NÄF-metzg mit roter Fassade, Blumen und Kreidetafel «Jetzt sonnige Grill-Hits»">
+          <figcaption>Der Laden an der Bütschwilerstrasse in Mosnang</figcaption>
+        </figure>
+        <ul class="leute" data-zeige>
+          <li><h3>Andreas</h3><p>Kümmert sich um das kulinarische Wohl an Hochzeiten, Weihnachtsfeiern, Jubiläen und allen anderen Festen. Mit seiner Weiterbildung als Eventmanager sorgt er für einen reibungslosen Ablauf.</p></li>
+          <li><h3>Thomas</h3><p>Berät Sie im Verkaufsladen mit viel Fachwissen und sorgt dafür, dass das Buffet stets mit Spezialitäten gefüllt ist.</p></li>
+          <li><h3>Sandro</h3><p>Arbeitet in der Produktion und sorgt mit Sorgfalt und Können für eine grosse Auswahl an regionalen Wurstwaren und Fleischspezialitäten.</p></li>
+          <li><h3>Edith und Albert</h3><p>Haben in ihren Söhnen die Begeisterung für den Beruf geweckt und helfen weiterhin mit Erfahrung und Wissen mit.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="metzg" id="metzg" aria-labelledby="metzg-titel">
+      <div class="raster">
+        <p class="etikett etikett--hell" data-zeige>Metzg</p>
+        <h2 class="titel titel--hell" id="metzg-titel" data-zeige>Vom Mosliger Gebirge direkt in den Laden.</h2>
+        <figure class="metzg__albert" data-zeige>
+          <img src="img/albert-259.webp" width="259" height="400" loading="lazy" decoding="async" alt="Albert Näf in Toggenburger Tracht mit einem Bauern und einer Kuh vor dem Stall">
+          <figcaption>Für Herkunft und Tierhaltung bürgt Albert Näf.</figcaption>
+        </figure>
+        <div class="metzg__text" data-zeige>
+          <p class="gross-text">Wir beziehen die Tiere ausschliesslich vom Mosliger Gebirge, aus enger Zusammenarbeit mit den Bauern der Region.</p>
+          <p>Artgerechte Tierhaltung, kurze Transportwege und die sorgfältige Schlachtung im eigenen Haus ergeben eine ausgezeichnete Fleischqualität. Nach optimaler Lagerung und Verarbeitung kommt das Fleisch direkt in unsere Verkaufsgeschäfte. Die Wurst- und Schinkenspezialitäten entstehen nach bewährten Rezepturen aus bestem Rohmaterial in unserem Betrieb im Toggenburg.</p>
+        </div>
+        <ol class="weg" data-zeige>
+          <li><span>01</span>Bauernhof im Mosliger Gebirge</li>
+          <li><span>02</span>Kurzer Transportweg</li>
+          <li><span>03</span>Schlachtung im eigenen Haus</li>
+          <li><span>04</span>Lagerung und Verarbeitung</li>
+          <li><span>05</span>Laden in Mosnang und Wil</li>
+        </ol>
+
+        <div class="metzg__block metzg__block--culinarium" data-zeige>
+          <h3>Culinarium</h3>
+          <p>Wir wollen Einheimische und Feriengäste für regionale Produkte und lokale Gerichte begeistern und das Bewusstsein für Saisonalität wecken. Das Gütesiegel Culinarium garantiert Ihnen:</p>
+          <ol class="zahlen">
+            <li>Hochwertige landwirtschaftliche Erzeugnisse aus der Region</li>
+            <li>Gesicherte Wertschöpfung in der Region, für die Region</li>
+            <li>Kurze Transportwege</li>
+            <li>Unabhängige Kontrolle und Produktezertifizierung</li>
+            <li>Mindestens 50&nbsp;% der Zutaten aus regionaler Herkunft</li>
+            <li>Rückverfolgbarkeit der Zutaten bis zum Ursprungsproduzenten</li>
+          </ol>
+        </div>
+        <div class="metzg__block metzg__block--schlacht" data-zeige>
+          <h3>Hausschlachtungen</h3>
+          <p>Für Privatpersonen und Jäger schlachten wir für den Eigenbedarf: Kühe, Kälber, Rinder, Schweine, Lamm, Truten oder Wildtiere. Das Fleisch wird fachgerecht in passende Einheiten zerlegt, verarbeitet und vakuumiert, Edelstücke besonders sorgfältig.</p>
+          <p>Sie möchten eigene Wurstwaren, Rohfleisch- und Rohwurstspezialitäten kreieren? Wir helfen von der Beratung bis zur Umsetzung. Stressfreie Schlachtung, traditionelle Toggenburger Qualität und ein attraktiver Preis.</p>
+          <ul class="dateien">
+            <li><a href="https://naef-metzg.ch/download" target="_blank" rel="noopener noreferrer">Lohnschlachtung Kaninchen <span>Downloads</span></a></li>
+            <li><a href="https://naef-metzg.ch/files/documents/Lohnschlachtung_Truten.pdf" target="_blank" rel="noopener noreferrer">Lohnschlachtung Truten <span>PDF</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop" aria-labelledby="shop-titel">
+      <div class="shop__tafel">
+        <figure class="shop__bild">
+          <img src="img/steak-600.webp" srcset="img/steak-600.webp 600w, img/steak-1000.webp 1000w" sizes="(min-width: 62em) 30vw, 60vw" width="600" height="750" loading="lazy" decoding="async" alt="Rohes Tomahawk-Steak auf Metzgerpapier">
+        </figure>
+        <div class="shop__text">
+          <h2 class="shop__titel" id="shop-titel" data-zeige>Online bestellen, in Mosnang oder Wil abholen.</h2>
+          <p data-zeige>Stellen Sie Ihr Wunschmenü aus Fleisch, Saucen und Teigartikeln im Online-Shop zusammen. Auch alles für die Feiertage.</p>
+          <a class="knopf knopf--hell" href="https://shop.naef-metzg.ch/" target="_blank" rel="noopener noreferrer" data-zeige><span class="knopf__punkt" aria-hidden="true"></span>Zum Online-Shop</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catering" id="catering" aria-labelledby="catering-titel">
+      <div class="raster">
+        <p class="etikett" data-zeige>Catering</p>
+        <h2 class="titel" id="catering-titel" data-zeige>Feste soll man feiern, wie sie <em>fallen.</em></h2>
+        <div class="catering__lead" data-zeige>
+          <p class="gross-text">Ob Apéro, Geburtstag, Hochzeit oder Firmenessen: Wir verwöhnen Sie und Ihre Gäste, ohne Sorgen und Umtriebe.</p>
+          <p>In der Partybroschüre finden Sie unsere Spezialitäten. Das Angebot stellen wir nach Ihren Wünschen zusammen, auch Sonderwünsche erfüllen wir gerne. Wir beraten Sie persönlich: <a href="tel:+41719831504">071 983 15 04</a>.</p>
+          <a class="linie-link" href="https://naef-metzg.ch/files/documents/Menukarte_web_0425.pdf" target="_blank" rel="noopener noreferrer">Partybroschüre als PDF</a>
+        </div>
+
+        <div class="angebot">
+          <article class="angebot__eintrag" data-zeige>
+            <h3>Spiessligrill</h3>
+            <p>Holzkohle-Spiessligrill mit elektronischem Antrieb, klappbar und leicht im Auto transportierbar. Sie grillieren selber, familiär und gemütlich.</p>
+            <ul>
+              <li>Komplettpaket mit Kohlebriketts, Gasbrenner, Metallspiessen, Gewürzen, Einweghandschuhen und Reinigung</li>
+              <li>Beilagen, Salate, Brot und Saucen auf Wunsch</li>
+            </ul>
+            <p class="angebot__preis"><span>Fleischpaket</span> CHF 19.50 pro Person</p>
+          </article>
+          <article class="angebot__eintrag" data-zeige>
+            <h3>Hamburgergrill</h3>
+            <p>Näf-Hamburger, minutenschnell zubereitet, mit frisch getoasteten Brötli. «Eifach zum driii biesse!»</p>
+            <ul>
+              <li>Automatischer Hamburgergrill oder Kontaktgrill mit Brötlitoaster</li>
+              <li>Komplettpaket inklusive Grillset</li>
+              <li>Hamburger und Brötli, Tomaten, Zwiebeln, Salat, Grillsauce und BBQ-Sauce Hot</li>
+            </ul>
+          </article>
+          <article class="angebot__eintrag" data-zeige>
+            <h3>Infrastruktur</h3>
+            <p>Vom Zelt über Hamburgermaschine und Spiessligrill bis zu Gläsern, Geschirr und Kaffeemaschine, alles aus einer Hand. Wir helfen auch bei der Suche nach dem passenden Lokal, bis hin zu Deko und Ausstattung.</p>
+            <ul class="dateien">
+              <li><a href="https://naef-metzg.ch/files/documents/Inventarliste-Catering.pdf" target="_blank" rel="noopener noreferrer">Inventarliste Catering <span>PDF</span></a></li>
+              <li><a href="https://naef-metzg.ch/files/documents/Inventarliste-Festbelieferung.pdf" target="_blank" rel="noopener noreferrer">Inventarliste Festbelieferung <span>PDF</span></a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="hochzeit" id="hochzeit" aria-labelledby="hochzeit-titel">
+      <div class="raster">
+        <p class="etikett" data-zeige>Hochzeit &amp; Events</p>
+        <h2 class="titel" id="hochzeit-titel" data-zeige>Ihr feiert. <em>Wir planen.</em></h2>
+        <blockquote class="hochzeit__zitat" data-zeige>
+          <p>«Liebe ist nicht das, was man erwartet zu bekommen, sondern das, was man bereit ist zu geben.»</p>
+          <footer>Katharine Hepburn</footer>
+        </blockquote>
+        <figure class="hochzeit__portrait" data-zeige>
+          <img src="img/sabrina-400.webp" width="400" height="485" loading="lazy" decoding="async" alt="Sabrina Näf, lächelnd, mit Blume im Haar">
+          <figcaption>Sabrina Näf<br>dipl. Hochzeitsplanerin AWEE</figcaption>
+        </figure>
+        <div class="hochzeit__text" data-zeige>
+          <p class="gross-text">Zeit ist Luxus. Ihr sollt die Planung geniessen und am grossen Tag einfach mit euren Liebsten feiern.</p>
+          <p>Sabrina Näf ist gelernte Detailhandelsfachfrau und hat bei unzähligen Catering-Anlässen der NÄF-metzg mitgeholfen. Im Januar 2020 hat sie das Diplom als Hochzeitsplanerin an der AWEE in Wädenswil erhalten. Mit einem Team mit langjähriger Erfahrung im Eventbereich begleitet sie euch durch die Planung und ist am Hochzeitstag immer an eurer Seite. Ob Gesamtorganisation oder nur Zeremonienleitung: (fast) alles ist machbar.</p>
+          <a class="linie-link" href="mailto:sabrina@naef-metzg.ch">sabrina@naef-metzg.ch</a>
+        </div>
+
+        <div class="pakete" data-zeige>
+          <h3 class="pakete__titel">Angebot Hochzeitsplanung</h3>
+          <p class="pakete__hinweis">Das Kennenlerngespräch ist unverbindlich und kostenlos. Stundenansatz Fr. 90.00.</p>
+          <details class="paket">
+            <summary><span>Gesamtorganisation</span><em>nach Aufwand</em></summary>
+            <div class="paket__inhalt">
+              <p>Vollständige Planung mit Logistik, Design und Styling, ab der Verlobung. Gemeinsam entwickeln wir eine klare Vision für euren Hochzeitstag.</p>
+              <ul>
+                <li>Location für Zeremonie und Empfang suchen oder die Koordination mit euren Orten übernehmen</li>
+                <li>Seriöse lokale Anbieter finden, passend zu Budget, Stil und Vorlieben</li>
+                <li>Verträge und Buchungen aller Anbieter koordinieren und verwalten</li>
+                <li>Laufende Kommunikation mit Anbietern und mit euch</li>
+                <li>Zeitpläne mit Lieferanten und Dienstleistern sichern</li>
+                <li>Vollständiger Tagesplan (Drehbuch) für alle Beteiligten</li>
+                <li>Ankünfte, Lieferungen und Einrichtung koordinieren</li>
+                <li>Begleitung und Koordination des ganzen Hochzeitstags, Ansprechperson vor Ort</li>
+              </ul>
+            </div>
+          </details>
+          <details class="paket">
+            <summary><span>Koordinierungsservice</span><em>Besprechung à 3 h ca. Fr. 350.00</em></summary>
+            <div class="paket__inhalt">
+              <p>Für Paare, die ihren Tag gut geplant haben und für den letzten Feinschliff eine erfahrene Fachperson möchten. Etwa einen Monat vor der Hochzeit werden alle offenen Fragen geklärt, die Lieferanten kontaktiert und das Drehbuch erstellt. Am Hochzeitstag koordiniert Sabrina Logistik, Einrichtung und Zeitplan. Der Hochzeitstag wird nach Aufwand berechnet.</p>
+            </div>
+          </details>
+          <details class="paket">
+            <summary><span>Beratung</span><em>ca. 2–4 h nach Aufwand</em></summary>
+            <div class="paket__inhalt">
+              <p>Ihr habt selber geplant und braucht noch etwas Hilfe? Empfohlen sind ein bis zwei Beratungsgespräche von etwa 2 Stunden. Gemeinsam entstehen Konzept und Drehbuch.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="events" data-zeige>
+          <h3>Dein Event: wir planen, du feierst.</h3>
+          <p>Weihnachtsfeier, Neueröffnung, Firmenevent oder Vereinsfeier? Andreas Näf hat einen Abschluss als Eventplaner. Er unterstützt dich bei der Planung oder übernimmt die ganze Organisation, individuell und kreativ.</p>
+          <p>Unverbindliche Beratung: <a href="tel:+41719831504">071 983 15 04</a> oder <a href="mailto:andreas@naef-metzg.ch">andreas@naef-metzg.ch</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stimmen" aria-labelledby="stimmen-titel">
+      <div class="raster">
+        <h2 class="titel titel--klein" id="stimmen-titel" data-zeige>Das sagen unsere Kunden</h2>
+        <p class="stimmen__quelle" data-zeige>Rückmeldungen nach Hochzeiten, wie sie auf der bisherigen Website stehen.</p>
+        <blockquote class="stimme stimme--1" data-zeige>
+          <p lang="gsw">«Liabä Andreas, merci viiu mai für di grandios Iisatz. As isch für üs äs unvergäslächs Fest gsi, u äs hettsäch jedi Sekundä glohnt womer z'Mosnang si gsi!»</p>
+          <footer>C. &amp; Ä.</footer>
+        </blockquote>
+        <blockquote class="stimme stimme--2" data-zeige>
+          <p>«Die Leistung war vom ersten Kontakt bis zur Saalabgabe ausgezeichnet. Jedes Detail habt ihr beachtet, motiviert und ganzheitlich das Fest gestaltet.»</p>
+          <footer>M. &amp; M.</footer>
+        </blockquote>
+        <blockquote class="stimme stimme--3" data-zeige>
+          <p lang="gsw">«Mir händ än wunderschöne und unvergessliche Tag dörfe erlebe. Danke viel mol für das feine Obigesse und super Catering a üsem Hochziit.»</p>
+          <footer>B. &amp; M.</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="standorte" id="standorte" aria-labelledby="standorte-titel">
+      <div class="raster">
+        <p class="etikett etikett--hell" data-zeige>Standorte und Öffnungszeiten</p>
+        <h2 class="titel titel--hell" id="standorte-titel" data-zeige>Zweimal Metzg, einmal Imbiss.</h2>
+
+        <article class="ort" data-zeige data-zeiten='{"1":[["07:00","12:00"],["14:00","18:30"]],"2":[["07:00","12:00"],["14:00","18:30"]],"4":[["07:00","12:00"],["14:00","18:30"]],"5":[["07:00","12:00"],["14:00","18:30"]],"6":[["07:00","12:00"]]}'>
+          <h3 class="ort__name">Metzg Mosnang</h3>
+          <p class="ort__adresse">Bütschwilerstrasse 2, 9607 Mosnang<br><a href="tel:+41719831504">071 983 15 04</a></p>
+          <p class="ort__status" data-status aria-live="polite"></p>
+          <table class="ort__zeiten">
+            <caption class="unsichtbar">Öffnungszeiten Metzg Mosnang</caption>
+            <tbody>
+              <tr data-tag="1"><th scope="row">Mo</th><td>7.00–12.00 · 14.00–18.30</td></tr>
+              <tr data-tag="2"><th scope="row">Di</th><td>7.00–12.00 · 14.00–18.30</td></tr>
+              <tr data-tag="3"><th scope="row">Mi</th><td>geschlossen</td></tr>
+              <tr data-tag="4"><th scope="row">Do</th><td>7.00–12.00 · 14.00–18.30</td></tr>
+              <tr data-tag="5"><th scope="row">Fr</th><td>7.00–12.00 · 14.00–18.30</td></tr>
+              <tr data-tag="6"><th scope="row">Sa</th><td>7.00–12.00</td></tr>
+              <tr data-tag="0"><th scope="row">So</th><td>geschlossen</td></tr>
+            </tbody>
+          </table>
+          <a class="ort__route" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bütschwilerstrasse+2+9607+Mosnang" target="_blank" rel="noopener noreferrer">Route planen ↗</a>
+        </article>
+
+        <article class="ort ort--lade" data-zeige data-zeiten='{"1":[["05:00","07:00"],["12:00","14:00"],["18:30","22:00"]],"2":[["05:00","07:00"],["12:00","14:00"],["18:30","22:00"]],"3":[["05:00","22:00"]],"4":[["05:00","07:00"],["12:00","14:00"],["18:30","22:00"]],"5":[["05:00","07:00"],["12:00","14:00"],["18:30","22:00"]],"6":[["05:00","07:00"],["12:00","22:00"]],"0":[["05:00","22:00"]]}'>
+          <h3 class="ort__name">dä Lade im Lade</h3>
+          <p class="ort__adresse">Bütschwilerstrasse 2, 9607 Mosnang<br>Offen, wenn die Metzg zu ist, auch am Sonntag.</p>
+          <p class="ort__status" data-status aria-live="polite"></p>
+          <table class="ort__zeiten">
+            <caption class="unsichtbar">Öffnungszeiten dä Lade im Lade</caption>
+            <tbody>
+              <tr data-tag="1"><th scope="row">Mo</th><td>5.00–7.00 · 12.00–14.00 · 18.30–22.00</td></tr>
+              <tr data-tag="2"><th scope="row">Di</th><td>5.00–7.00 · 12.00–14.00 · 18.30–22.00</td></tr>
+              <tr data-tag="3"><th scope="row">Mi</th><td>5.00–22.00</td></tr>
+              <tr data-tag="4"><th scope="row">Do</th><td>5.00–7.00 · 12.00–14.00 · 18.30–22.00</td></tr>
+              <tr data-tag="5"><th scope="row">Fr</th><td>5.00–7.00 · 12.00–14.00 · 18.30–22.00</td></tr>
+              <tr data-tag="6"><th scope="row">Sa</th><td>5.00–7.00 · 12.00–22.00</td></tr>
+              <tr data-tag="0"><th scope="row">So</th><td>5.00–22.00</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="ort" data-zeige data-zeiten='{"2":[["08:00","12:15"],["15:00","18:30"]],"3":[["08:00","12:15"]],"4":[["08:00","12:15"],["15:00","18:30"]],"5":[["08:00","12:15"],["14:00","18:30"]],"6":[["08:00","15:00"]]}'>
+          <h3 class="ort__name">Metzg Wil</h3>
+          <p class="ort__adresse">Toggenburgerstrasse 55, 9500 Wil<br><a href="tel:+41719122920">071 912 29 20</a></p>
+          <p class="ort__status" data-status aria-live="polite"></p>
+          <table class="ort__zeiten">
+            <caption class="unsichtbar">Öffnungszeiten Metzg Wil</caption>
+            <tbody>
+              <tr data-tag="1"><th scope="row">Mo</th><td>geschlossen</td></tr>
+              <tr data-tag="2"><th scope="row">Di</th><td>8.00–12.15 · 15.00–18.30</td></tr>
+              <tr data-tag="3"><th scope="row">Mi</th><td>8.00–12.15 · Nachmittag geschlossen</td></tr>
+              <tr data-tag="4"><th scope="row">Do</th><td>8.00–12.15 · 15.00–18.30</td></tr>
+              <tr data-tag="5"><th scope="row">Fr</th><td>8.00–12.15 · 14.00–18.30</td></tr>
+              <tr data-tag="6"><th scope="row">Sa</th><td>8.00–15.00</td></tr>
+              <tr data-tag="0"><th scope="row">So</th><td>geschlossen</td></tr>
+            </tbody>
+          </table>
+          <a class="ort__route" href="https://www.google.com/maps/dir/?api=1&amp;destination=Toggenburgerstrasse+55+9500+Wil" target="_blank" rel="noopener noreferrer">Route planen ↗</a>
+        </article>
+
+        <article class="ort" data-zeige data-zeiten='{"2":[["10:30","14:00"]],"3":[["10:30","14:00"]],"4":[["10:30","14:00"]],"5":[["10:30","15:00"]],"6":[["10:30","15:00"]]}'>
+          <h3 class="ort__name">Stadt Imbiss Wil</h3>
+          <p class="ort__adresse">Obere Bahnhofstrasse 43, 9500 Wil<br><a href="tel:+41719113250">071 911 32 50</a></p>
+          <p class="ort__status" data-status aria-live="polite"></p>
+          <table class="ort__zeiten">
+            <caption class="unsichtbar">Öffnungszeiten Stadt Imbiss Wil</caption>
+            <tbody>
+              <tr data-tag="1"><th scope="row">Mo</th><td>geschlossen</td></tr>
+              <tr data-tag="2"><th scope="row">Di</th><td>10.30–14.00</td></tr>
+              <tr data-tag="3"><th scope="row">Mi</th><td>10.30–14.00</td></tr>
+              <tr data-tag="4"><th scope="row">Do</th><td>10.30–14.00</td></tr>
+              <tr data-tag="5"><th scope="row">Fr</th><td>10.30–15.00</td></tr>
+              <tr data-tag="6"><th scope="row">Sa</th><td>10.30–15.00</td></tr>
+              <tr data-tag="0"><th scope="row">So</th><td>geschlossen</td></tr>
+            </tbody>
+          </table>
+          <a class="ort__route" href="https://www.google.com/maps/dir/?api=1&amp;destination=Obere+Bahnhofstrasse+43+9500+Wil" target="_blank" rel="noopener noreferrer">Route planen ↗</a>
+        </article>
+
+        <a class="karte" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bütschwilerstrasse+2+9607+Mosnang" target="_blank" rel="noopener noreferrer" data-zeige>
+          <img src="img/karte-mosnang-600.webp" srcset="img/karte-mosnang-600.webp 600w, img/karte-mosnang-1200.webp 1200w" sizes="(min-width: 62em) 50vw, 92vw" width="600" height="400" loading="lazy" decoding="async" alt="Kartenausschnitt von Mosnang mit dem Standort Bütschwilerstrasse 2">
+          <span class="karte__text">Route nach Mosnang ↗</span>
+        </a>
+        <p class="karte__quelle">Karte: © OpenStreetMap-Mitwirkende</p>
+      </div>
+    </section>
+
+    <section class="lehre" aria-labelledby="lehre-titel">
+      <div class="raster">
+        <h2 class="titel titel--klein" id="lehre-titel" data-zeige>Berufe mit Zukunft</h2>
+        <div class="lehre__text" data-zeige>
+          <p class="gross-text">Mit Lehrbeginn 2027 bieten wir drei Lehrstellen an.</p>
+          <ul class="lehre__liste">
+            <li>Fleischfachmann/-frau, Fachrichtung Verarbeitung <span>3 Jahre</span></li>
+            <li>Fleischfachmann/-frau, Fachrichtung Veredelung <span>3 Jahre</span></li>
+            <li>Fleischfachmann/-frau, Fachrichtung Gewinnung <span>3 Jahre</span></li>
+          </ul>
+          <p>Interesse? Nehmt mit uns Kontakt auf. Mehr zu den Berufen beim Amt für Berufsbildung des Kantons St.&nbsp;Gallen und auf <a href="https://www.berufsberatung.ch/" target="_blank" rel="noopener noreferrer">berufsberatung.ch</a>.</p>
+        </div>
+        <div class="lehre__downloads" data-zeige>
+          <h3>Downloads</h3>
+          <ul class="dateien">
+            <li><a href="https://naef-metzg.ch/files/documents/Menukarte_web_0425.pdf" target="_blank" rel="noopener noreferrer">Broschüre Catering-Angebote <span>PDF</span></a></li>
+            <li><a href="https://naef-metzg.ch/download" target="_blank" rel="noopener noreferrer">Mietmobiliar, Logos und Inserate <span>Seite</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="kontakt" id="kontakt" aria-labelledby="kontakt-titel">
+      <div class="raster">
+        <h2 class="titel" id="kontakt-titel" data-zeige>Kontakt</h2>
+        <div class="kontakt__direkt" data-zeige>
+          <a class="kontakt__tel" href="tel:+41719831504">071 983 15 04</a>
+          <a class="kontakt__mail" href="mailto:info@naef-metzg.ch">info@naef-metzg.ch</a>
+          <p>NÄF-metzg AG<br>Bütschwilerstrasse 2<br>9607 Mosnang</p>
+        </div>
+
+        <form class="formular" id="anfrage" data-mailto="info@naef-metzg.ch" data-betreff="Anfrage über die Website" data-zeige>
+          <h3 class="formular__titel">Anfrage</h3>
+          <p class="klein">Das Formular öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht. Es werden keine Daten über die Website verschickt.</p>
+          <div class="feld feld--breit">
+            <label for="f-an">Geht an</label>
+            <select id="f-an" name="an" data-mail-feld="Geht an" aria-describedby="f-an-fehler">
+              <option>Catering</option>
+              <option>Metzgerei Mosnang</option>
+              <option>Metzgerei Wil</option>
+              <option>Hochzeit oder Event</option>
+            </select>
+            <span class="feld__fehler" id="f-an-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="80" data-mail-feld="Name" aria-describedby="f-name-fehler">
+            <span class="feld__fehler" id="f-name-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-tel">Telefon</label>
+            <input id="f-tel" name="telefon" type="tel" autocomplete="tel" required maxlength="20" data-mail-feld="Telefon" aria-describedby="f-tel-fehler">
+            <span class="feld__fehler" id="f-tel-fehler"></span>
+          </div>
+          <div class="feld feld--breit">
+            <label for="f-text">Ihre Nachricht</label>
+            <textarea id="f-text" name="nachricht" rows="4" required maxlength="1000" placeholder="z. B. Spiessligrill für 30 Personen am 20. Juni" data-mail-feld="Nachricht" aria-describedby="f-text-fehler"></textarea>
+            <span class="feld__fehler" id="f-text-fehler"></span>
+          </div>
+          <div class="falle" aria-hidden="true">
+            <label for="f-web">Website</label>
+            <input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off" data-falle>
+          </div>
+          <div class="feld feld--breit feld--check">
+            <input id="f-ok" name="ok" type="checkbox" required aria-describedby="f-ok-fehler">
+            <label for="f-ok">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label>
+            <span class="feld__fehler" id="f-ok-fehler"></span>
+          </div>
+          <button class="knopf" type="submit"><span class="knopf__punkt" aria-hidden="true"></span>Anfrage vorbereiten</button>
+          <p class="formular__meldung" data-meldung role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <div class="raster">
+      <p class="fuss__marke">NÄF<span>-metzg</span></p>
+      <p>Bütschwilerstrasse 2, 9607 Mosnang<br><a href="tel:+41719831504">071 983 15 04</a> · <a href="mailto:info@naef-metzg.ch">info@naef-metzg.ch</a></p>
+      <ul class="fuss__links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+      <p class="fuss__klein">© <span data-jahr>2026</span> NÄF-metzg AG · Demo-Entwurf, nicht die offizielle Website</p>
+    </div>
+  </footer>
+
+  <div class="leiste" aria-label="Schnellkontakt">
+    <a class="leiste__haupt" href="tel:+41719831504"><span class="knopf__punkt" aria-hidden="true"></span>Anrufen</a>
+    <a class="leiste__neben" href="https://shop.naef-metzg.ch/" target="_blank" rel="noopener noreferrer">Shop ↗</a>
+  </div>
+</body>
+</html>
