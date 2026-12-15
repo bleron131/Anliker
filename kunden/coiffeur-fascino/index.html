@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Coiffeur Fascino Winterthur – Schnitt, Farbe und Bart an der Wartstrasse</title>
+  <meta name="description" content="Coiffeur Fascino an der Wartstrasse 4 in Winterthur: Damen, Herren und Kinder, Farbe, Mèches, Keratin, Brautfrisuren und Bartpflege. Dienstag bis Samstag geöffnet.">
+  <meta name="theme-color" content="#231b17">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/hero-mobil-960.webp" imagesrcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" imagesizes="100vw" media="(max-width: 47.99em)">
+  <link rel="preload" as="image" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" imagesizes="100vw" media="(min-width: 48em)">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" href="#top" aria-label="Coiffeur Fascino, zum Seitenanfang">
+        <span class="marke__klein">Coiffeur</span>
+        <span class="marke__name">Fascino</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#preise">Preise</a></li>
+          <li><a href="#bart">Bart</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__termin" href="#termin">Termin</a>
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-knopf__text">Menü</span>
+        <span class="menu-knopf__striche" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <ul class="menu__liste">
+        <li><a href="#preise">Preise</a></li>
+        <li><a href="#bart">Bart</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="#termin">Termin</a></li>
+      </ul>
+      <div class="menu__fuss">
+        <a href="tel:+41522122933">052 212 29 33</a>
+        <p>Wartstrasse 4, 8400 Winterthur</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top" aria-labelledby="hero-titel">
+      <picture class="hero__bild">
+        <source media="(max-width: 47.99em)" srcset="img/hero-mobil-640.webp 640w, img/hero-mobil-960.webp 960w" sizes="100vw">
+        <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2400.webp 2400w" sizes="100vw" width="1920" height="1080" alt="Coiffeuse wäscht einer Kundin am Waschbecken die Haare" fetchpriority="high">
+      </picture>
+      <div class="hero__inhalt">
+        <span class="hero__schnitt" aria-hidden="true"></span>
+        <h1 class="hero__titel" id="hero-titel">Der <em>perfekte</em><br>Haarschnitt.</h1>
+        <p class="hero__zeile">Wartstrasse 4 · Winterthur · Dienstag bis Samstag</p>
+      </div>
+    </section>
+
+    <section class="intro" aria-labelledby="intro-titel">
+      <div class="raster">
+        <h2 class="unsichtbar" id="intro-titel">Über den Salon</h2>
+        <p class="intro__anrede" data-zeige>Liebe Kundinnen und Kunden</p>
+        <p class="intro__gross" data-zeige>Ein Salon als kleine Oase vor der Hektik des Alltags. Wir bedienen Damen, Herren und Kinder: seriös, individuell und aufmerksam.</p>
+        <figure class="intro__bild" data-zeige>
+          <img src="img/schere-600.webp" srcset="img/schere-600.webp 600w, img/schere-1000.webp 1000w" sizes="(min-width: 62em) 26vw, 70vw" width="600" height="750" loading="lazy" decoding="async" alt="Nahaufnahme: Schere schneidet nasse, dunkle Haare">
+        </figure>
+        <div class="intro__text" data-zeige>
+          <p>Neben Schneiden, Waschen, Styling, Kopfhautmassage, Dauerwelle und Färben bieten wir Brautfrisuren, Haarverlängerungen, Keratin-Behandlungen sowie Modellieren und Färben von Augenbrauen und Wimpern.</p>
+          <p>Ein Fotoshooting oder ein besonderer Anlass? Wir schminken Sie gerne dazu.</p>
+        </div>
+        <blockquote class="motto" data-zeige>
+          <p lang="it">Entra ottimista, uscirai soddisfatto.</p>
+          <footer>Treten Sie ein und lassen Sie sich begeistern.</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="preise" id="preise" aria-labelledby="preise-titel">
+      <div class="raster">
+        <h2 class="titel" id="preise-titel" data-zeige>Preise</h2>
+        <p class="preise__hinweis" data-zeige>Alle Preise in CHF. «ab» je nach Haarlänge und Aufwand.</p>
+
+        <div class="listino listino--sie" data-zeige>
+          <h3 class="listino__titel">Für Sie</h3>
+          <dl>
+            <div><dt>Waschen, föhnen</dt><dd>ab 46</dd></div>
+            <div><dt>Waschen, legen</dt><dd>ab 45</dd></div>
+            <div><dt>Waschen, legen, aufstecken</dt><dd>ab 75</dd></div>
+            <div><dt>Waschen, schneiden, föhnen</dt><dd>ab 68 / 75 / 90</dd></div>
+            <div><dt>Schneiden</dt><dd>ab 33</dd></div>
+            <div><dt>Dauerwellen ohne Schneiden*</dt><dd>ab 110</dd></div>
+            <div><dt>Färben ohne Schneiden*</dt><dd>ab 90</dd></div>
+            <div><dt>Folie-Mèche ohne Schneiden*</dt><dd>ab 160</dd></div>
+            <div><dt>Farbe mit Folie-Mèche ohne Schneiden*</dt><dd>ab 199</dd></div>
+            <div><dt>Hauben-Mèche ohne Schneiden*</dt><dd>ab 99</dd></div>
+            <div><dt>Strecken ohne Schneiden*</dt><dd>ab 90</dd></div>
+            <div><dt>Bleichen ohne Schneiden</dt><dd>ab 99</dd></div>
+            <div><dt>Keratin-Behandlung</dt><dd>ab 300</dd></div>
+            <div><dt>Augenbrauen zupfen und Korrektur</dt><dd>15</dd></div>
+            <div><dt>Wimpern färben</dt><dd>25</dd></div>
+            <div><dt>Schminken</dt><dd>auf Anfrage</dd></div>
+            <div><dt>Haarverlängerung</dt><dd>auf Anfrage</dd></div>
+            <div><dt>Brautfrisur</dt><dd>auf Anfrage</dd></div>
+          </dl>
+          <p class="listino__fuss">* inklusive Waschen und Föhnen</p>
+        </div>
+
+        <div class="preise__rechts">
+        <div class="listino listino--ihn" data-zeige>
+          <h3 class="listino__titel">Für Ihn</h3>
+          <dl>
+            <div><dt>Schneiden</dt><dd>ab 39 / 45 / 53</dd></div>
+            <div><dt>mit Waschen, Zuschlag</dt><dd>12</dd></div>
+            <div><dt>Bart rasieren</dt><dd>ab 20</dd></div>
+            <div><dt>Bart-Ritual</dt><dd>auf Anfrage</dd></div>
+            <div><dt>Kaschieren</dt><dd>ab 26</dd></div>
+            <div><dt>Mèche</dt><dd>ab 50</dd></div>
+            <div><dt>Augenbrauen zupfen und Korrektur</dt><dd>15</dd></div>
+          </dl>
+        </div>
+
+        <div class="listino listino--jung" data-zeige>
+          <h3 class="listino__titel">Kinder bis 12 Jahre</h3>
+          <dl>
+            <div><dt>Schneiden, föhnen</dt><dd>ab 32 / 35</dd></div>
+            <div><dt>mit Waschen, Zuschlag</dt><dd>12</dd></div>
+          </dl>
+          <h3 class="listino__titel">Jugendliche 13 bis 17 Jahre</h3>
+          <dl>
+            <div><dt>Schneiden, föhnen</dt><dd>ab 37–41</dd></div>
+            <div><dt>mit Waschen, Zuschlag</dt><dd>12</dd></div>
+          </dl>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bart" id="bart" aria-labelledby="bart-titel">
+      <div class="bart__tafel">
+        <figure class="bart__bild" data-zeige>
+          <img src="img/bart-800.webp" srcset="img/bart-800.webp 800w, img/bart-1400.webp 1400w" sizes="(min-width: 62em) 48vw, 92vw" width="800" height="533" loading="lazy" decoding="async" alt="Barbier rasiert einem Kunden den Bart mit dem Messer">
+        </figure>
+        <div class="bart__text">
+          <h2 class="titel titel--hell" id="bart-titel" data-zeige>Der <em>Bart</em></h2>
+          <p class="gross-text" data-zeige>Selten war der Bart so modisch wie heute. Um Ihren Bart kümmert sich Franco persönlich.</p>
+          <p data-zeige>Schneiden, modellieren, Konturen ziehen, mit Schere, Clipper oder Klinge. Und selbstverständlich die klassische Rasur mit professionellen Produkten. Dazu gehört ein ungezwungener Schwatz.</p>
+          <p class="bart__preis" data-zeige>Bart rasieren ab CHF 20 · Bart-Ritual auf Anfrage</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="salon" aria-labelledby="salon-titel">
+      <div class="raster">
+        <h2 class="titel" id="salon-titel" data-zeige>Aus dem <em>Salon</em></h2>
+        <p class="salon__text" data-zeige>Frisuren, die im Salon an der Wartstrasse entstanden sind, fotografiert vom Team.</p>
+      </div>
+      <div class="streifen" data-zeige>
+        <ul class="streifen__liste" tabindex="0" aria-label="Fotos aus dem Salon, seitlich scrollbar">
+          <li><img src="img/salon-1-360.webp" width="360" height="560" loading="lazy" decoding="async" alt="Herrenschnitt mit kurzen Seiten und langem Deckhaar, blond"></li>
+          <li><img src="img/salon-3-360.webp" width="360" height="560" loading="lazy" decoding="async" alt="Junger Mann mit gepflegtem Vollbart nach dem Schnitt"></li>
+          <li><img src="img/salon-7-360.webp" width="360" height="560" loading="lazy" decoding="async" alt="Coiffeuse trägt einer Kundin Farbe auf"></li>
+          <li><img src="img/salon-10-360.webp" width="360" height="560" loading="lazy" decoding="async" alt="Kurzhaarschnitt in Grau mit Undercut"></li>
+          <li><img src="img/salon-20-360.webp" width="360" height="560" loading="lazy" decoding="async" alt="Bob mit Kupfertönen, von hinten"></li>
+          <li><img src="img/salon-11-360.webp" width="360" height="560" loading="lazy" decoding="async" alt="Grauer Kurzhaarschnitt, seitlich fotografiert"></li>
+          <li><img src="img/salon-16-360.webp" width="360" height="560" loading="lazy" decoding="async" alt="Blonde Strähnen nach dem Färben"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="team" id="team" aria-labelledby="team-titel">
+      <div class="raster">
+        <h2 class="titel" id="team-titel" data-zeige>Wer ist <em>wann</em> da?</h2>
+        <p class="team__text" data-zeige>So wissen Sie schon vor dem Anruf, wann Ihre Coiffeuse oder Ihr Coiffeur im Salon ist. Auf Anfrage sind auch Termine ausserhalb dieser Zeiten möglich.</p>
+        <div class="plan" data-zeige>
+          <table class="plan__tabelle">
+            <caption class="unsichtbar">Arbeitszeiten des Teams von Dienstag bis Samstag</caption>
+            <thead>
+              <tr><th scope="col"><span class="unsichtbar">Name</span></th><th scope="col" abbr="Dienstag">Di</th><th scope="col" abbr="Mittwoch">Mi</th><th scope="col" abbr="Donnerstag">Do</th><th scope="col" abbr="Freitag">Fr</th><th scope="col" abbr="Samstag">Sa</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Franco<span>Der Chef</span></th><td class="an">8–18.30</td><td class="an">8–18.30</td><td class="an">8–18.30</td><td class="an">8–18.30</td><td class="an">7.30–16</td></tr>
+              <tr><th scope="row">Monica<span>Stellvertreterin</span></th><td class="aus"><span class="unsichtbar">nicht da</span></td><td class="aus"><span class="unsichtbar">nicht da</span></td><td class="an">8–18.30</td><td class="an">8–18.30</td><td class="an">7.30–16</td></tr>
+              <tr><th scope="row">Madeleine<span>Coiffeuse</span></th><td class="halb">8–13</td><td class="an">8–18.30</td><td class="halb">8–13</td><td class="an">8–18.30</td><td class="halb">8–13</td></tr>
+              <tr><th scope="row">Marco<span>Coiffeur</span></th><td class="an">8–18.30</td><td class="an">8–18.30</td><td class="an">8–18.30</td><td class="aus">Papitag</td><td class="an">7.30–16</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="montag" aria-labelledby="montag-titel">
+      <div class="raster">
+        <p class="etikett" data-zeige>Wisst ihr, weshalb?</p>
+        <h2 class="montag__titel" id="montag-titel" data-zeige>Warum die meisten Coiffeursalons <em>montags</em> geschlossen haben.</h2>
+        <div class="montag__text" data-zeige>
+          <p>Die Tradition entsteht in Florenz im Jahr 1742, aus nicht wirklich sympathischen Gründen. An einem heissen Junitag wird im Quartier Santa Croce eine junge Frau tot aufgefunden. Die «Birri», die damalige Polizei, finden nach langen Ermittlungen einen jungen Coiffeur, der die Tat aus Eifersucht gesteht.</p>
+          <p>Am folgenden Montag wird er vor einer grossen Menschenmenge gehängt. Die meisten Zuschauer sind Berufskollegen, die dafür ihr Geschäft geschlossen haben. Seit diesem Tag bleiben die meisten Salons am Montag zu.</p>
+          <p class="montag__it" lang="it">Da quel giorno il lunedì la maggior parte dei parrucchieri ha chiuso.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="kontakt" id="kontakt" aria-labelledby="kontakt-titel">
+      <div class="raster">
+        <h2 class="titel titel--hell" id="kontakt-titel" data-zeige>Kontakt</h2>
+        <div class="kontakt__direkt" data-zeige>
+          <a class="kontakt__tel" href="tel:+41522122933">052 212 29 33</a>
+          <a class="kontakt__mail" href="mailto:fascino@coiffeur-fascino.ch">fascino@coiffeur-fascino.ch</a>
+          <p>Coiffeur Fascino<br>Wartstrasse 4<br>8400 Winterthur</p>
+        </div>
+        <div class="zeiten" data-zeige data-zeiten='{"2":[["08:00","18:30"]],"3":[["08:00","18:30"]],"4":[["08:00","18:30"]],"5":[["08:00","18:30"]],"6":[["07:30","16:00"]]}'>
+          <h3 class="etikett etikett--hell">Öffnungszeiten</h3>
+          <p class="zeiten__status" data-status aria-live="polite"></p>
+          <table class="zeiten__tabelle">
+            <caption class="unsichtbar">Öffnungszeiten des Salons</caption>
+            <tbody>
+              <tr data-tag="1"><th scope="row">Montag</th><td>geschlossen</td></tr>
+              <tr data-tag="2"><th scope="row">Dienstag</th><td>8.00–18.30</td></tr>
+              <tr data-tag="3"><th scope="row">Mittwoch</th><td>8.00–18.30</td></tr>
+              <tr data-tag="4"><th scope="row">Donnerstag</th><td>8.00–18.30</td></tr>
+              <tr data-tag="5"><th scope="row">Freitag</th><td>8.00–18.30</td></tr>
+              <tr data-tag="6"><th scope="row">Samstag</th><td>7.30–16.00</td></tr>
+              <tr data-tag="0"><th scope="row">Sonntag</th><td>geschlossen</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <a class="karte" href="https://www.google.com/maps/dir/?api=1&amp;destination=Coiffeur+Fascino+Wartstrasse+4+8400+Winterthur" target="_blank" rel="noopener noreferrer" data-zeige>
+          <img src="img/karte-winterthur-600.webp" srcset="img/karte-winterthur-600.webp 600w, img/karte-winterthur-1200.webp 1200w" sizes="(min-width: 62em) 40vw, 92vw" width="600" height="400" loading="lazy" decoding="async" alt="Kartenausschnitt von Winterthur mit Standort Wartstrasse 4">
+          <span class="karte__text">Route planen <span aria-hidden="true">↗</span></span>
+        </a>
+        <p class="karte__quelle">Karte: © OpenStreetMap-Mitwirkende</p>
+
+        <form class="formular" id="termin" data-mailto="fascino@coiffeur-fascino.ch" data-betreff="Terminwunsch über die Website" data-zeige>
+          <h3 class="formular__titel">Termin<em>wunsch</em></h3>
+          <p class="klein">Das Formular öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht. Wir bestätigen den Termin danach per Telefon oder E-Mail. Am schnellsten geht es telefonisch.</p>
+          <div class="feld">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="80" data-mail-feld="Name" aria-describedby="f-name-fehler">
+            <span class="feld__fehler" id="f-name-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-tel">Telefon</label>
+            <input id="f-tel" name="telefon" type="tel" autocomplete="tel" required maxlength="20" data-mail-feld="Telefon" aria-describedby="f-tel-fehler">
+            <span class="feld__fehler" id="f-tel-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-was">Was dürfen wir machen?</label>
+            <select id="f-was" name="was" data-mail-feld="Dienstleistung" aria-describedby="f-was-fehler">
+              <option>Schneiden</option>
+              <option>Farbe oder Mèches</option>
+              <option>Bart</option>
+              <option>Kinder- oder Jugendschnitt</option>
+              <option>Brautfrisur oder Anlass</option>
+              <option>Keratin oder Haarverlängerung</option>
+              <option>Anderes</option>
+            </select>
+            <span class="feld__fehler" id="f-was-fehler"></span>
+          </div>
+          <div class="feld">
+            <label for="f-wer">Bei wem?</label>
+            <select id="f-wer" name="wer" data-mail-feld="Bei" aria-describedby="f-wer-fehler">
+              <option>egal</option>
+              <option>Franco</option>
+              <option>Monica</option>
+              <option>Madeleine</option>
+              <option>Marco</option>
+            </select>
+            <span class="feld__fehler" id="f-wer-fehler"></span>
+          </div>
+          <div class="feld feld--breit">
+            <label for="f-wann">Wunschtag und Zeit</label>
+            <input id="f-wann" name="wann" type="text" required maxlength="80" placeholder="z. B. Samstag, Vormittag" data-mail-feld="Wunschtermin" aria-describedby="f-wann-fehler">
+            <span class="feld__fehler" id="f-wann-fehler"></span>
+          </div>
+          <div class="falle" aria-hidden="true">
+            <label for="f-web">Website</label>
+            <input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off" data-falle>
+          </div>
+          <div class="feld feld--breit feld--check">
+            <input id="f-ok" name="ok" type="checkbox" required aria-describedby="f-ok-fehler">
+            <label for="f-ok">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label>
+            <span class="feld__fehler" id="f-ok-fehler"></span>
+          </div>
+          <button class="knopf" type="submit"><span class="knopf__punkt" aria-hidden="true"></span>Terminwunsch vorbereiten</button>
+          <p class="formular__meldung" data-meldung role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <div class="raster">
+      <p class="fuss__marke">Coiffeur <em>Fascino</em></p>
+      <p>Wartstrasse 4, 8400 Winterthur<br><a href="tel:+41522122933">052 212 29 33</a> · <a href="mailto:fascino@coiffeur-fascino.ch">fascino@coiffeur-fascino.ch</a></p>
+      <ul class="fuss__links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+      <p class="fuss__klein">© <span data-jahr>2026</span> Salon Fascino, F. Pizzulo · Demo-Entwurf, nicht die offizielle Website</p>
+    </div>
+  </footer>
+
+  <div class="leiste" aria-label="Schnellkontakt">
+    <a class="leiste__haupt" href="tel:+41522122933"><span class="knopf__punkt" aria-hidden="true"></span>Anrufen</a>
+    <a class="leiste__neben" href="#termin">Termin</a>
+  </div>
+</body>
+</html>
