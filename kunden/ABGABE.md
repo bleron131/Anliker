@@ -224,7 +224,7 @@ So geht es: app.netlify.com → Projekt öffnen → «Project configuration» �
 
 Eigene Repos, Hosting über GitHub Pages (Netlify hat keine Credits mehr).
 
-| Betrieb | Repo | Vorschau (nach Freischaltung von Pages) | Mail |
+| Betrieb | Repo | Vorschau (online seit 16.12.2026) | Mail |
 |---|---|---|---|
 | Restaurant Obstmühle, Schwyz (alte Website von 2016, ohne Impressum und Datenschutz, Google-Maps-Einbau) | bleron131/Obstmuehle | https://bleron131.github.io/Obstmuehle/ | Entwurf in Outlook, nicht gesendet |
 | Coiffeur Viktoria, Frauenfeld (keine Website) | bleron131/Coiffeur-Viktoria | https://bleron131.github.io/Coiffeur-Viktoria/ | Entwurf in Outlook, ohne Telefonnummer, nicht gesendet |
