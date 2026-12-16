@@ -83,3 +83,7 @@ Der Nutzer brauchte 4 Runden, bis es passte. Diese Punkte gleich in Version 1 um
 51. In der Mail nur Mängel nennen, die der Kunde selbst sofort sieht. Technische Messwerte (z. B. ein 404-Status im Test) wirken falsch, wenn die Seite beim Kunden normal lädt. Besser: zeigen, was die neue Seite ihm bringt (Preise direkt sichtbar, Termin in Sekunden, sein Foto, Recht sauber).
 52. Wenn der Betrieb eine Website hat: Logo, eigene Fotos, Preisliste und Social-Media-Links von dort übernehmen und in der neuen Seite verlinken (Instagram, TikTok).
 53. Bilder aus TikTok: öffentliche Videos lassen sich ohne Login mit yt-dlp laden (aus Agent Reach), Standbilder mit ffmpeg. Instagram geht ohne Login nicht. Standbilder ohne eingeblendetes Logo wählen oder das Logo wegschneiden.
+54. Bei einem Umbau nach Vorbildern zuerst Entwurfsbilder zeigen (Desktop, Handy-Start, ganze Handy-Seite), erst nach dem OK programmieren. Bei der Obstmühle hat der Nutzer so das unscharfe Braten-Bild vor dem Bauen bemerkt.
+55. Auf der alten Website nach grösseren Bildern suchen (Ordner `images/`, Banner, Hintergründe). Oft gibt es das gleiche Foto in 1600 px, während die Seite nur einen kleinen Ausschnitt zeigt.
+56. Umriss-Titel mit `-webkit-text-stroke` immer in `@supports` setzen und die Farbe für Browser ohne Unterstützung davor; sonst überschreibt eine spätere Regel `color: transparent` und der Titel wird voll statt Umriss.
+57. Keine Schrift-Preloads mit `crossorigin` für Seiten, die auch per `file://` laufen müssen: Chrome blockiert sie dort.
