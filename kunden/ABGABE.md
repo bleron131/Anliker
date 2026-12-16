@@ -217,3 +217,16 @@ In den Mails steht: «Die Vorschau bleibt eine Woche lang online.» Alle Mails g
 Ausnahme: Hat ein Betrieb zugesagt oder um mehr Zeit gebeten, bleibt seine Seite online.
 
 So geht es: app.netlify.com → Projekt öffnen → «Project configuration» → ganz unten «Delete project».
+
+---
+
+# Runde 3: 2 weitere Demo-Websites (16.12.2026)
+
+Eigene Repos, Hosting über GitHub Pages (Netlify hat keine Credits mehr).
+
+| Betrieb | Repo | Vorschau (nach Freischaltung von Pages) | Mail |
+|---|---|---|---|
+| Restaurant Obstmühle, Schwyz (alte Website von 2016, ohne Impressum und Datenschutz, Google-Maps-Einbau) | bleron131/Obstmuehle | https://bleron131.github.io/Obstmuehle/ | Entwurf in Outlook, nicht gesendet |
+| Coiffeur Viktoria, Frauenfeld (keine Website) | bleron131/Coiffeur-Viktoria | https://bleron131.github.io/Coiffeur-Viktoria/ | Entwurf in Outlook, ohne Telefonnummer, nicht gesendet |
+
+Beide ohne Stern «Wünscht keine Werbung» auf local.ch. Preise laut neuer Vorlage: 690 / gratis / 90.

@@ -65,3 +65,12 @@ Der Nutzer brauchte 4 Runden, bis es passte. Diese Punkte gleich in Version 1 um
 ### Netlify-Kosten (Gratis-Plan)
 36. Jeder Produktions-Upload kostet 15 von 300 Credits pro Monat. Am 15.12.2026 waren nach rund 18 Uploads nur noch 29 Credits übrig, danach sperrt Netlify neue Uploads bis zum nächsten Abrechnungsmonat. Deshalb: Änderungen sammeln, lokal fertig testen und erst dann einmal hochladen. Live-Seiten nicht unnötig automatisch testen, Besuche kosten auch Credits (20 pro GB, 2 pro 10 000 Anfragen).
 37. Sind die Credits ganz aufgebraucht, gehen alle Seiten des Teams offline («Site not available») bis zum nächsten Abrechnungsmonat.
+
+### Runde 3 (16.12.2026: Obstmühle Schwyz, Coiffeur Viktoria Frauenfeld)
+38. Kandidaten-Suche: Die meisten wirklich veralteten Websites haben auf local.ch den Stern «Wünscht keine Werbung». Deshalb gleich viele Betriebe prüfen (Stern zuerst) und nur die ohne Stern vorschlagen. Shops ausschliessen, wenn der Nutzer keinen will.
+39. Jeder Kunde bekommt ein eigenes Repo aus der Vorlage. Die Vorlage hat neue Preise: Website einmalig CHF 690.–, online stellen gratis, Hosting freiwillig CHF 90.–/Monat. Immer die `vorlage-email.md` im Kunden-Repo lesen, sie kann neuer sein als frühere Mails.
+40. Netlify ohne Credits: stattdessen GitHub Pages (Dateien im Hauptordner, `.nojekyll`). Erst fragen, bevor auf `main` gepusht und Pages eingeschaltet wird.
+41. Pexels-Suchseiten liefern 403. Foto-IDs über die Websuche (nur pexels.com) finden, dann direkt `images.pexels.com/photos/ID/pexels-photo-ID.jpeg` laden.
+42. Bestell- und Reservations-Mails aus Formularen immer als Brief aufbauen: Anrede, Abschnitte, Datum als «Freitag, 18.12.2026» statt «2026-12-18», Gruss mit Namen. Gilt für jedes mailto-Formular (gemeinsamer Kern: `form.__mailText`).
+43. Langen Wörtern im Hero-Titel (z. B. «Thundorferstrasse.») auf 375 px Platz geben: Schriftgrösse mit vw so wählen, dass das längste Wort passt, und `overflow-wrap: break-word` setzen.
+44. Gibt es im Hero keinen Firmennamen, muss das Logo in der Kopfzeile von Anfang an sichtbar sein (bei der Obstmühle war es nur ausgeblendet, weil das grosse Logo im Hero steht).
