@@ -213,10 +213,13 @@ In den Mails steht: «Die Vorschau bleibt eine Woche lang online.» Alle Mails g
 | naef-metzg.netlify.app | nur Anfrage, kein Link | wie Fascino |
 | escherwyss-kebab.netlify.app | Angebot mit Link (vom Nutzer selbst gesendet) | **22.12.2026** |
 | grob-schreinerei.netlify.app | nur Anfrage, kein Link (vom Nutzer selbst gesendet) | wie Fascino |
+| bleron131.github.io/Obstmuehle (GitHub Pages) | Angebot mit Link (vom Nutzer selbst gesendet am 16.12.) | **23.12.2026** |
+| bleron131.github.io/Coiffeur-Viktoria (GitHub Pages) | Angebot mit Link (vom Nutzer selbst gesendet am 16.12.) | **23.12.2026** |
 
 Ausnahme: Hat ein Betrieb zugesagt oder um mehr Zeit gebeten, bleibt seine Seite online.
 
 So geht es: app.netlify.com → Projekt öffnen → «Project configuration» → ganz unten «Delete project».
+Bei GitHub Pages: Repo auf github.com öffnen → «Settings» → «Pages» → «Unpublish site» (oder das Repo auf privat stellen).
 
 ---
 
@@ -226,7 +229,7 @@ Eigene Repos, Hosting über GitHub Pages (Netlify hat keine Credits mehr).
 
 | Betrieb | Repo | Vorschau (online seit 16.12.2026) | Mail |
 |---|---|---|---|
-| Restaurant Obstmühle, Schwyz (alte Website von 2016, ohne Impressum und Datenschutz, Google-Maps-Einbau) | bleron131/Obstmuehle | https://bleron131.github.io/Obstmuehle/ | Entwurf in Outlook, nicht gesendet |
-| Coiffeur Viktoria, Frauenfeld (keine Website) | bleron131/Coiffeur-Viktoria | https://bleron131.github.io/Coiffeur-Viktoria/ | Entwurf in Outlook, ohne Telefonnummer, nicht gesendet |
+| Restaurant Obstmühle, Schwyz (alte Website von 2016, ohne Impressum und Datenschutz, Google-Maps-Einbau) | bleron131/Obstmuehle | https://bleron131.github.io/Obstmuehle/ | vom Nutzer selbst gesendet am 16.12.2026 |
+| Coiffeur Viktoria, Frauenfeld (hat eine Website: coiffeur-viktoria.ch) | bleron131/Coiffeur-Viktoria | https://bleron131.github.io/Coiffeur-Viktoria/ | vom Nutzer selbst gesendet am 16.12.2026 |
 
 Beide ohne Stern «Wünscht keine Werbung» auf local.ch. Preise laut neuer Vorlage: 690 / gratis / 90.

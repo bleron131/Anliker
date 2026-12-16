@@ -35,6 +35,7 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 
 Für Anfragen an Betriebe immer `vorlage-email.md` verwenden und nur wenig anpassen.
 Nie anbieten, persönlich vorbeizukommen.
+Mails an Betriebe nur senden, wenn der Nutzer es ausdrücklich sagt. Sonst nur Entwürfe in Outlook anlegen, der Nutzer sendet oft selbst.
 
 ## Kunde
 
