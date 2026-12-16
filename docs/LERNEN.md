@@ -74,3 +74,5 @@ Der Nutzer brauchte 4 Runden, bis es passte. Diese Punkte gleich in Version 1 um
 42. Bestell- und Reservations-Mails aus Formularen immer als Brief aufbauen: Anrede, Abschnitte, Datum als «Freitag, 18.12.2026» statt «2026-12-18», Gruss mit Namen. Gilt für jedes mailto-Formular (gemeinsamer Kern: `form.__mailText`).
 43. Langen Wörtern im Hero-Titel (z. B. «Thundorferstrasse.») auf 375 px Platz geben: Schriftgrösse mit vw so wählen, dass das längste Wort passt, und `overflow-wrap: break-word` setzen.
 44. Gibt es im Hero keinen Firmennamen, muss das Logo in der Kopfzeile von Anfang an sichtbar sein (bei der Obstmühle war es nur ausgeblendet, weil das grosse Logo im Hero steht).
+45. Keine Punkte (farbige Kreise) in Knöpfen, in der Handy-Leiste, bei «Route planen» oder vor Statuszeilen. Keine Marke «heute» bei den Öffnungszeiten. Der Nutzer will das nie mehr sehen.
+46. Hat der Betrieb WhatsApp, einen gut sichtbaren WhatsApp-Knopf bauen (grün #25D366, Zeichen von Simple Icons, CC0) und WhatsApp auch in die Handy-Leiste nehmen. Nicht nur als Textlink in einer Liste.
